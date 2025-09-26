@@ -1,0 +1,304 @@
+id	Type	originPrice	Price	USDPrice	Coin	Diamond	extraDiamond	Material	PriceLabel	text	sku	name	text1	currencyCode	desc	text2	PngName	youYiExtendParams	marIOS	LoongcheerGP	meituanSku
+ID	类型	原价(礼包)	价格	美元	金币	钻石	额外赠送钻石	材料	价格标签	价格标签	sku(sdk需求字段+_金钱)	商品名(sdk需求字段)	商品名(sdk需求字段)	货币编码（sdk需求字段）	描述（sdk需求字段，选填）	描述（sdk需求字段，选填）	图片名字	游逸通用sku()	易美iossku	龙锐GPsku	美团sku
+int	int	int	int	int	int	int	int	long[]	string	string	string	string	string	string	string	string	string	string	string	string	string
+2001	1					20															
+2002	2		6	99		60	6		gkey_6445	￥0.06	diamond_60	gkey_2747	6元钻石礼包	CNY	gkey_2747	6元钻石礼包	diamond_1	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_6	ai_package_099	4
+2003	2		30	499		300	30		gkey_6446	￥0.3	diamond_300	gkey_2748	30元钻石礼包	CNY	gkey_2748	30元钻石礼包	diamond_2	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_30	ai_package_499	9
+2004	2		68	999		680	68		gkey_6447	￥0.68	diamond_680	gkey_2749	68元钻石礼包	CNY	gkey_2749	68元钻石礼包	diamond_3	mchyd.68yuan.pid	com.martian.dwlmdx.prompt_68	ai_package_999	12
+2005	2		98	1499		980	98		gkey_6448	￥0.98	diamond_980	gkey_2750	98元钻石礼包	CNY	gkey_2750	98元钻石礼包	diamond_4	mchyd.98yuan.pid	com.martian.dwlmdx.prompt_98	ai_package_1499	13
+2006	2		128	1999		1280	128		gkey_6449	￥1.28	diamond_1280	gkey_2751	128元钻石礼包	CNY	gkey_2751	128元钻石礼包	diamond_5	mchyd.128yuan.pid	com.martian.dwlmdx.prompt_128	ai_package_1999	15
+2007	2		198	2999		1980	198		gkey_6450	￥1.98	diamond_1980	gkey_2752	198元钻石礼包	CNY	gkey_2752	198元钻石礼包	diamond_6	mchyd.198yuan.pid	com.martian.dwlmdx.prompt_198	ai_package_2999	18
+2008	2		328	4999		3280	328		gkey_6451	￥3.28	diamond_3280	gkey_2753	328元钻石礼包	CNY	gkey_2753	328元钻石礼包	diamond_7	mchyd.328yuan.pid	com.martian.dwlmdx.prompt_328	ai_package_4999	20
+2009	2		648	9999		6480	648		gkey_6452	￥6.48	diamond_6480	gkey_2754	648元钻石礼包	CNY	gkey_2754	648元钻石礼包	diamond_8	mchyd.648yuan.pid	com.martian.dwlmdx.prompt_648	ai_package_9999	22
+2010	3		198	2999					gkey_6450	￥1.98	clear_ad	gkey_2755	去广告礼包	CNY	gkey_2870	可以跳过广告直接获取奖励		mchyd.98yuan.pid	com.martian.dwlmdx.prompt_303	ai_package_1499	13
+2011	4	128	98	99	0	980		30001|1200|30002|1200|30003|1200|30004|1200	gkey_6448	￥0.98	pack_material_normal	gkey_2756	普通材料礼包	CNY	gkey_2756	普通材料礼包	b	mchyd.6yuan.pid		ai_package_099	4
+2012	4	128	98	99	0	980		30005|1200|30006|1200|30007|1200|30008|1200|30009|1200	gkey_6448	￥0.98	pack_material_special	gkey_2757	特殊材料礼包	CNY	gkey_2757	特殊材料礼包	c	mchyd.6yuan.pid		ai_package_099	4
+2013	4	328	198	499	0	1980		30010|1000|30013|120	gkey_6450	￥1.98	pack_upgrade_employee	gkey_2758	角色直升礼包	CNY	gkey_2758	角色直升礼包	a	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_316	ai_package_499	9
+2014	4	328	198	499	0	1980		30011|120|30012|120	gkey_6450	￥1.98	pack_upgrade_facility	gkey_2759	建筑直升礼包	CNY	gkey_2759	建筑直升礼包	d	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_317	ai_package_499	9
+2016	5		648	1999					gkey_6452	￥6.48	fund_198	gkey_2760	超值投资	CNY	gkey_2871	通行证		mchyd.128yuan.pid	com.martian.dwlmdx.prompt_304	ai_package_1999	15
+2017	6		18	299			180		gkey_6458	￥0.18	card_18	gkey_2761	超值月卡	CNY	gkey_2872	月卡		mchyd.18yuan.pid	com.martian.dwlmdx.prompt_18	ai_package_299	7
+2018	6		30	499			300		gkey_6446	￥0.3	card_30	gkey_2762	至尊月卡	CNY	gkey_2872	月卡		mchyd.30yuan.pid	com.martian.dwlmdx.prompt_302	ai_package_499	9
+2019	221	328	128	1999	0	0	0	14006|1|30010|1500|30013|240	gkey_6449	￥1.28	employees_68	gkey_2763	限时员工礼包	CNY	gkey_2873	绝版员工礼包	nurse	mchyd.68yuan.pid	com.martian.dwlmdx.prompt_315	ai_package_999	12
+2020	201	100	12	199	0	0	0	30010|1000|30013|120	gkey_6456	￥0.12	time_role_12	gkey_2764	限时角色升级礼包	CNY	gkey_2874	限时角色直升礼包	upgrade	mchyd.12yuan.pid	com.martian.dwlmdx.prompt_314	ai_package_199	6
+2021	4		98	99		980		30001|1200	gkey_6448	￥0.98	pack_material_normal_30001	gkey_2765	猫粑粑材料礼包	CNY	gkey_2756	普通材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_305	ai_package_099	4
+2022	4		98	99		980		30002|1200	gkey_6448	￥0.98	pack_material_normal_30002	gkey_2766	生鱼片材料礼包	CNY	gkey_2756	普通材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_306	ai_package_099	4
+2023	4		98	99		980		30003|1200	gkey_6448	￥0.98	pack_material_normal_30003	gkey_2767	水材料礼包	CNY	gkey_2756	普通材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_307	ai_package_099	4
+2024	4		98	99		980		30004|1200	gkey_6448	￥0.98	pack_material_normal_30004	gkey_2768	果汁材料礼包	CNY	gkey_2756	普通材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_308	ai_package_099	4
+2025	4		98	99		980		30005|1200	gkey_6448	￥0.98	pack_material_special_30005	gkey_2769	铁材料礼包	CNY	gkey_2757	特殊材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_309	ai_package_099	4
+2026	4		98	99		980		30006|1200	gkey_6448	￥0.98	pack_material_special_30006	gkey_2770	碳材料礼包	CNY	gkey_2757	特殊材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_310	ai_package_099	4
+2027	4		98	99		980		30007|1200	gkey_6448	￥0.98	pack_material_special_30007	gkey_2771	辣椒材料礼包	CNY	gkey_2757	特殊材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_311	ai_package_099	4
+2028	4		98	99		980		30008|1200	gkey_6448	￥0.98	pack_material_special_30008	gkey_2772	野菜材料礼包	CNY	gkey_2757	特殊材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_312	ai_package_099	4
+2029	4		98	99		980		30009|1200	gkey_6448	￥0.98	pack_material_special_30009	gkey_2773	动物皮材料礼包	CNY	gkey_2757	特殊材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_313	ai_package_099	4
+2030	8	128	98	99		980		30019|1	gkey_6448	￥0.98	pack_daily	gkey_2774	每日礼包	CNY	gkey_2774	每日礼包		mchyd.6yuan.pid		ai_package_099	4
+2031	9	168	30	499		300			gkey_6446	￥0.3	pack_weekly	gkey_2775	每周礼包	CNY	gkey_2775	每周礼包		mchyd.30yuan.pid		ai_package_499	9
+2032	201	98	68	99		680	2	30019|5	gkey_6447	￥0.68	time_level_2	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_318	ai_package_099	4
+2033	201	98	68	99		680	3	30019|2	gkey_6447	￥0.68	time_level_3	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_319	ai_package_099	4
+2034	201	168	128	199		1280	4	30019|4	gkey_6449	￥1.28	time_level_4	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.12yuan.pid	com.martian.dwlmdx.prompt_320	ai_package_199	6
+2035	201	168	128	199		1280	5	30019|4	gkey_6449	￥1.28	time_level_5	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.12yuan.pid	com.martian.dwlmdx.prompt_321	ai_package_199	6
+2036	201	648	328	499		3280	6	30019|10	gkey_6451	￥3.28	time_level_6	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_322	ai_package_499	9
+2037	201	648	328	499		3280	7	30019|10	gkey_6451	￥3.28	time_level_7	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_323	ai_package_499	9
+2038	201	648	328	499		3280	8	30019|10	gkey_6451	￥3.28	time_level_8	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_324	ai_package_499	9
+2039	201	30	6	99		60	100		gkey_6445	￥0.06	time_mine_500	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_325	ai_package_099	4
+2040	201	30	6	99		60	200		gkey_6445	￥0.06	time_mine_700	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_326	ai_package_099	4
+2041	201	60	12	199		120	500		gkey_6456	￥0.12	time_mine_1000	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.12yuan.pid	com.martian.dwlmdx.prompt_327	ai_package_199	6
+2042	201	60	12	199		120	1000		gkey_6456	￥0.12	time_mine_1500	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.12yuan.pid	com.martian.dwlmdx.prompt_329	ai_package_199	6
+2043	201	180	30	499		300	1500		gkey_6446	￥0.3	time_mine_2000	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_330	ai_package_499	9
+2044	201	180	30	499		300	2000		gkey_6446	￥0.3	time_mine_2500	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_331	ai_package_499	9
+2045	201	648	328	499		3280	15	30020|10	gkey_6451	￥3.28	time_skill_reset	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_332	ai_package_499	9
+2046	201	648	328	499		3280	6	30019|10	gkey_6451	￥3.28	time_challenge	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_333	ai_package_499	9
+2047	5		128	1999					gkey_6449	￥1.28	time_fund_128	gkey_2778	虎年投资	CNY	gkey_2871	通行证		mchyd.128yuan.pid	com.martian.dwlmdx.prompt_369	ai_package_1999	15
+2048	201	98	68	99		680	6	30019|2	gkey_6447	￥0.68	time_challenge_6	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_334	ai_package_099	4
+2049	201	168	128	499		1280	6	30019|10	gkey_6449	￥1.28	time_challenge_30	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_335	ai_package_499	9
+2050	201	328	198	999		1980	6	30019|20	gkey_6450	￥1.98	time_challenge_68	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.68yuan.pid	com.martian.dwlmdx.prompt_336	ai_package_999	12
+2051	201	648	328	1999		3280	6	30019|30	gkey_6451	￥3.28	time_challenge_128	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.128yuan.pid	com.martian.dwlmdx.prompt_337	ai_package_1999	15
+2052	201	999	648	2999		6480	6	30019|60	gkey_6452	￥6.48	time_challenge_198	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.198yuan.pid	com.martian.dwlmdx.prompt_338	ai_package_2999	18
+2053	201	1980	1280	4999		12800	6	30019|100	gkey_6515	￥12.8	time_challenge_328	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.328yuan.pid	com.martian.dwlmdx.prompt_339	ai_package_4999	20
+2054	201	3280	2560	9999		25600	6	30019|200	gkey_6519	￥25.6	time_challenge_648	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.648yuan.pid	com.martian.dwlmdx.prompt_340	ai_package_9999	22
+2055	201	168	6	99		60			gkey_6445	￥0.06	time_mine_6	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_341	ai_package_099	4
+2056	201	168	30	499		300			gkey_6446	￥0.3	time_mine_30	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_342	ai_package_499	9
+2057	201	328	68	999		680			gkey_6447	￥0.68	time_mine_68	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.68yuan.pid	com.martian.dwlmdx.prompt_343	ai_package_999	12
+2058	201	648	128	1999		1280			gkey_6449	￥1.28	time_mine_128	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.128yuan.pid	com.martian.dwlmdx.prompt_344	ai_package_1999	15
+2059	201	999	198	2999		1980			gkey_6450	￥1.98	time_mine_198	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.198yuan.pid	com.martian.dwlmdx.prompt_345	ai_package_2999	18
+2060	201	1588	328	4999		3280			gkey_6451	￥3.28	time_mine_328	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.328yuan.pid	com.martian.dwlmdx.prompt_346	ai_package_4999	20
+2061	201	2088	648	9999		6480			gkey_6452	￥6.48	time_mine_648	gkey_0109	SS碎片礼包	CNY	gkey_0109	SS碎片礼包	ssFrag	mchyd.648yuan.pid	com.martian.dwlmdx.prompt_347	ai_package_9999	22
+2062	201	98	68	99		680	15	30020|2	gkey_6447	￥0.68	time_skill_6	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_348	ai_package_099	4
+2063	201	648	328	499		3280	15	30020|10	gkey_6451	￥3.28	time_skill_30	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_349	ai_package_499	9
+2064	201	1280	648	999		6480	15	30020|20	gkey_6452	￥6.48	time_skill_68	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.68yuan.pid	com.martian.dwlmdx.prompt_350	ai_package_999	12
+2065	201	1980	1280	1999		12800	15	30020|40	gkey_6515	￥12.8	time_skill_128	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.128yuan.pid	com.martian.dwlmdx.prompt_351	ai_package_1999	15
+2066	201	3280	1980	2999		19800	15	30020|60	gkey_6516	￥19.8	time_skill_198	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.198yuan.pid	com.martian.dwlmdx.prompt_352	ai_package_2999	18
+2067	201	6480	3280	4999		32800	15	30020|100	gkey_6517	￥32.8	time_skill_328	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.328yuan.pid	com.martian.dwlmdx.prompt_353	ai_package_4999	20
+2068	201	12800	6480	9999		64800	15	30020|200	gkey_6518	￥64.8	time_skill_648	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.648yuan.pid	com.martian.dwlmdx.prompt_354	ai_package_9999	22
+2069	221	648	328	4999		0	0	1|3840|24013|120|30013|120|30019|20	gkey_6451	￥3.28	reshop_snowman	gkey_2779	返场礼包	CNY	gkey_2779	返场礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt_355	ai_package_1999	15
+2070	14	1	68	99		680	0	30060|120	gkey_6447	￥0.68	time_gold_6	gkey_2780	微量金矿镐	CNY	gkey_2780	微量金矿镐		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_370	ai_package_099	4
+2071	14	1	300	499		3000	0	30060|600	gkey_3519	￥3	time_gold_30	gkey_2781	少量金矿镐	CNY	gkey_2781	少量金矿镐		mchyd.30yuan.pid	com.martian.dwlmdx.prompt_371	ai_package_499	9
+2072	14	1	648	999		6480	0	30060|1300	gkey_6452	￥6.48	time_gold_68	gkey_2782	中量金矿镐	CNY	gkey_2782	中量金矿镐		mchyd.68yuan.pid	com.martian.dwlmdx.prompt_372	ai_package_999	12
+2073	14	1	1280	1999		12800	0	30060|2500	gkey_6515	￥12.8	time_gold_128	gkey_2783	大量金矿镐	CNY	gkey_2783	大量金矿镐		mchyd.128yuan.pid	com.martian.dwlmdx.prompt_373	ai_package_1999	15
+2074	15	98	68	99	0	680	0		gkey_6447	￥0.68	time_tager_6	gkey_2784	七天任务	CNY	gkey_2784	七天任务		mchyd.6yuan.pid	com.martian.dwlmdx.prompt_374	ai_package_099	4
+2075	15	648	328	499	0	3280	0		gkey_6451	￥3.28	time_tager_30	gkey_2784	七天任务	CNY	gkey_2784	七天任务		mchyd.30yuan.pid	com.martian.dwlmdx.prompt_375	ai_package_499	9
+2076	15	1280	648	999	0	6480	0		gkey_6452	￥6.48	time_tager_68	gkey_2784	七天任务	CNY	gkey_2784	七天任务		mchyd.68yuan.pid	com.martian.dwlmdx.prompt_376	ai_package_999	12
+2077	201	30	68	99		680		30013|24	gkey_6447	￥0.68	time_break_6	gkey_2785	员工突破礼包	CNY	gkey_2785	员工突破礼包	break	mchyd.6yuan.pid	com.martian.dwlmdx.prompt_356	ai_package_099	4
+2078	201	168	328	499		3280		30013|120	gkey_6451	￥3.28	time_break_30	gkey_2785	员工突破礼包	CNY	gkey_2785	员工突破礼包	break	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_357	ai_package_499	9
+2079	201	328	648	999		6480		30013|240	gkey_6452	￥6.48	time_break_68	gkey_2785	员工突破礼包	CNY	gkey_2785	员工突破礼包	break	mchyd.68yuan.pid	com.martian.dwlmdx.prompt_358	ai_package_999	12
+2080	201	648	1280	1999		12800		30013|480	gkey_6515	￥12.8	time_break_128	gkey_2785	员工突破礼包	CNY	gkey_2785	员工突破礼包	break	mchyd.128yuan.pid	com.martian.dwlmdx.prompt_359	ai_package_1999	15
+2081	201	999	1980	2999		19800		30013|720	gkey_6516	￥19.8	time_break_198	gkey_2785	员工突破礼包	CNY	gkey_2785	员工突破礼包	break	mchyd.198yuan.pid	com.martian.dwlmdx.prompt_360	ai_package_2999	18
+2082	201	1588	3280	4999		3280		30013|1200	gkey_6517	￥32.8	time_break_328	gkey_2785	员工突破礼包	CNY	gkey_2785	员工突破礼包	break	mchyd.328yuan.pid	com.martian.dwlmdx.prompt_361	ai_package_4999	20
+2083	201	2088	6480	9999		64800		30013|2400	gkey_6518	￥64.8	time_break_648	gkey_2785	员工突破礼包	CNY	gkey_2785	员工突破礼包	break	mchyd.648yuan.pid	com.martian.dwlmdx.prompt_362	ai_package_9999	22
+2084	201	648	328	499	0	3280		30011|200|30012|200	gkey_6451	￥3.28	pack_upgrade_facility_30	gkey_2759	建筑直升礼包	CNY	gkey_2759	建筑直升礼包	facility	mchyd.30yuan.pid	com.martian.dwlmdx.prompt_363	ai_package_499	9
+2085	201	980	680	999	0	6800		30011|450|30012|450	gkey_6520	￥6.8	pack_upgrade_facility_68	gkey_2759	建筑直升礼包	CNY	gkey_2759	建筑直升礼包	facility	mchyd.68yuan.pid	com.martian.dwlmdx.prompt_364	ai_package_999	12
+2086	201	1280	980	1499	0	9800		30011|700|30012|700	gkey_6504	￥9.8	pack_upgrade_facility_98	gkey_2759	建筑直升礼包	CNY	gkey_2759	建筑直升礼包	facility	mchyd.98yuan.pid	com.martian.dwlmdx.prompt_365	ai_package_1499	13
+2087	3		1	49					gkey_6453	￥0.01	clear_ad_1	gkey_2755	去广告礼包	CNY	gkey_2870	可以跳过广告直接获取奖励		mchyd.1yuan.pid	com.martian.dwlmdx.prompt_366	ai_package_049	1
+2088	3		18	299					gkey_6458	￥0.18	clear_ad_18	gkey_2755	去广告礼包	CNY	gkey_2870	可以跳过广告直接获取奖励		mchyd.18yuan.pid	com.martian.dwlmdx.prompt_367	ai_package_299	7
+2089	16	198	30	499					gkey_6446	￥0.3	NewbieTask_30	gkey_2786	新人助力	CNY	gkey_2786	新人助力		mchyd.30yuan.pid	com.martian.dwlmdx.prompt_368	ai_package_499	9
+2090	221	1288	648	9999		0	0	1|5040|24020|120|30013|120|30019|20	gkey_6452	￥6.48	reshop_wukong	gkey_2787	大圣返场礼包	CNY	gkey_2787	大圣返场礼包		mchyd.168yuan.pid	com.martian.dwlmdx.prompt_377	ai_package_2499	42
+2091	5		68	999		0	0	0	gkey_6447	￥0.68	fund_68	gkey_2788	新人投资	CNY	gkey_2788	新人投资		mchyd.68yuan.pid	com.martian.dwlmdx.prompt_378	ai_package_999	12
+2092	14	2	68	99		680	0	30056|100	gkey_6447	￥0.68	time_radar_6	gkey_2789	微量小雷达	CNY	gkey_2789	微量小雷达		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.379	ai_package_099	4
+2093	14	2	328	499		3280	0	30056|500	gkey_6451	￥3.28	time_radar_30	gkey_2790	少量小雷达	CNY	gkey_2790	少量小雷达		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.380	ai_package_499	9
+2094	14	2	648	999		6480	0	30056|1050	gkey_6452	￥6.48	time_radar_68	gkey_2791	中量小雷达	CNY	gkey_2791	中量小雷达		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.381	ai_package_999	12
+2095	14	2	1280	1999		12800	0	30056|2050	gkey_6515	￥12.8	time_radar_128	gkey_2792	大量小雷达	CNY	gkey_2792	大量小雷达		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.382	ai_package_1999	15
+2096	102		68	999					gkey_6447	￥0.68	fund_new_player_68	gkey_6481	建筑基金_0.68	CNY	gkey_2875	建筑养成投资		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.383	ai_package_999	12
+2097	221	1688	648	9999				1|1980|24017|240|30013|240	gkey_6452	￥6.48	fund_new_player_198	gkey_6482	厨师长到访_648	CNY	gkey_2876	鱿鱼厨师长投资		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.384	ai_package_2999	18
+2098	15	98	68	99	0	680	0		gkey_6447	￥0.68	time_Dragan_Boat_6	gkey_2795	小型端午礼包	CNY	gkey_2877	端午活动		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.385	ai_package_099	4
+2099	15	648	328	499	0	3280	0		gkey_6451	￥3.28	time_Dragan_Boat_30	gkey_2796	中型端午礼包	CNY	gkey_2877	端午活动		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.386	ai_package_499	9
+2100	15	1280	648	999	0	6480	0		gkey_6452	￥6.48	time_Dragan_Boat_68	gkey_2797	大型端午礼包	CNY	gkey_2877	端午活动		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.387	ai_package_999	12
+2101	111	6	1	49	0	10	0	30010|50|30011|20|30019|1	gkey_6453	￥0.01	time_cheap_1	gkey_2798	超值礼包I	CNY	gkey_2878	小额付费		mchyd.1yuan.pid	com.martian.dwlmdx.prompt.388	ai_package_049	1
+2102	111	18	3	49	0	30	0	30012|20|30925|2|30020|1	gkey_6454	￥0.03	time_cheap_3	gkey_2799	超值礼包II	CNY	gkey_2878	小额付费		mchyd.3yuan.pid	com.martian.dwlmdx.prompt.390	ai_package_049	2
+2103	111	30	6	99	0	60	0	40020|1|30926|3	gkey_6445	￥0.06	time_cheap_6	gkey_2800	超值礼包III	CNY	gkey_2878	小额付费		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.391	ai_package_099	4
+2104	112	55	8	149	0	100	0		gkey_6455	￥0.08	time_cheap_8	gkey_2801	所有超值礼包	CNY	gkey_2878	小额付费		mchyd.8yuan.pid	com.martian.dwlmdx.prompt.392	ai_package_149	42
+2105	113	30	3	49				30019|10	gkey_6454	￥0.03	sales_challenge_3	gkey_2802	招募促销礼包	CNY	gkey_2802	招募促销礼包		mchyd.3yuan.pid	com.martian.dwlmdx.prompt.393	ai_package_049	2
+2106	114	30	3	49				30011|120|30012|120	gkey_6454	￥0.03	sales_upgrade_3	gkey_2803	建筑促销礼包	CNY	gkey_2803	建筑促销礼包		mchyd.3yuan.pid	com.martian.dwlmdx.prompt.394	ai_package_049	2
+2107	102		648	1999					gkey_6452	￥6.48	fund_new_player_128	gkey_2804	招聘投资	CNY	gkey_2804	招聘投资		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.395	ai_package_1999	15
+2108	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	challenge_128	gkey_2805	挑战战令	CNY	gkey_2805	挑战战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.396	ai_package_1999	15
+2109	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	mine_128	gkey_2806	古井战令	CNY	gkey_2806	古井战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.397	ai_package_1999	15
+2110	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	Radar_128	gkey_2807	雷达战令	CNY	gkey_2807	雷达战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.398	ai_package_1999	15
+2111	115	30	12	199				30010|6000	gkey_6456	￥0.12	week_role_12	gkey_2808	经验石礼包	CNY	gkey_2808	经验石礼包		mchyd.12yuan.pid	com.martian.dwlmdx.prompt.399	ai_package_199	6
+2112	115	98	30	499				30011|300|30012|300	gkey_6446	￥0.3	week_build_30	gkey_2741	建筑礼包	CNY	gkey_2741	建筑礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.400	ai_package_499	9
+2113	115	198	68	999				30019|40	gkey_6447	￥0.68	week_challenge_68	gkey_0108	招聘礼包	CNY	gkey_0108	招聘礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.401	ai_package_999	12
+2114	115	198	128	1999					gkey_6449	￥1.28	week_mine_128	gkey_2809	员工升星礼包	CNY	gkey_2809	员工升星礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.402	ai_package_1999	15
+2115	115	198	128	1999				30020|80	gkey_6449	￥1.28	week_skill_128	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.403	ai_package_1999	15
+2116	115	328	198	2999				30068|500000|30067|12	gkey_6450	￥1.98	week_Surmount_198	gkey_2810	员工进化礼包	CNY	gkey_2810	员工进化礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.404	ai_package_2999	18
+2117	102		68	999					gkey_6447	￥0.68	fund_time_facility_68	gkey_6483	限时建筑基金_0.68	CNY	gkey_2875	建筑养成投资		mchyd.68yuan.pid	com.martian.dwlmdx.prompt_405	ai_package_999	12
+2118	15	98	68	99	0	680	0		gkey_6447	￥0.68	time_bajie_6	gkey_2812	小型瓶盖礼包	CNY	gkey_2879	七月活动		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.406	ai_package_099	4
+2119	15	648	328	499	0	3280	0		gkey_6451	￥3.28	time_bajie_30	gkey_2813	中型瓶盖礼包	CNY	gkey_2879	七月活动		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.407	ai_package_499	9
+2120	15	1280	648	999	0	6480	0		gkey_6452	￥6.48	time_bajie_68	gkey_2814	大型瓶盖礼包	CNY	gkey_2879	七月活动		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.408	ai_package_999	12
+2121	211		68	99		680			gkey_6447	￥0.68	seven_new_6	gkey_2815	新手七天乐礼包	CNY	gkey_2880	新人七天乐		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.409	ai_package_099	4
+2122	211		128	199		1280			gkey_6449	￥1.28	seven_new_12	gkey_2815	新手七天乐礼包	CNY	gkey_2880	新人七天乐		mchyd.12yuan.pid	com.martian.dwlmdx.prompt.410	ai_package_199	6
+2123	211		198	299		1980			gkey_6450	￥1.98	seven_new_18	gkey_2815	新手七天乐礼包	CNY	gkey_2880	新人七天乐		mchyd.18yuan.pid	com.martian.dwlmdx.prompt.411	ai_package_299	7
+2124	211		328	499		3280			gkey_6451	￥3.28	seven_new_30	gkey_2815	新手七天乐礼包	CNY	gkey_2880	新人七天乐		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.412	ai_package_499	9
+2125	211		648	999		6480			gkey_6452	￥6.48	seven_new_68	gkey_2815	新手七天乐礼包	CNY	gkey_2880	新人七天乐		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.413	ai_package_999	12
+2126	211		980	1499		9800			gkey_6504	￥9.8	seven_new_98	gkey_2815	新手七天乐礼包	CNY	gkey_2880	新人七天乐		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.414	ai_package_1499	13
+2127	211		1280	1999		12800			gkey_6515	￥12.8	seven_new_128	gkey_2815	新手七天乐礼包	CNY	gkey_2880	新人七天乐		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.415	ai_package_1999	15
+2128	211		98	499		980			gkey_6448	￥0.98	seven_happy_30	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.416	ai_package_499	9
+2129	211		128	999		1280			gkey_6449	￥1.28	seven_happy_68	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.417	ai_package_999	12
+2130	211		198	1499		1980			gkey_6450	￥1.98	seven_happy_98	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.418	ai_package_1499	13
+2131	211		328	1999		3280			gkey_6451	￥3.28	seven_happy_128	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.419	ai_package_1999	15
+2132	211		648	2999		6480			gkey_6452	￥6.48	seven_happy_198	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.420	ai_package_2999	18
+2133	211		980	4999		9800			gkey_6504	￥9.8	seven_happy_328	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.421	ai_package_4999	20
+2134	211		1280	9999		12800			gkey_6515	￥12.8	seven_happy_648	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.422	ai_package_9999	22
+2135	221	98	68	99		680		30019|5	gkey_6447	￥0.68	welcome_player_6	gkey_2817	初级招聘礼包	CNY	gkey_0108	招聘礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.423	ai_package_099	4
+2136	221	168	128	199		1280		30010|2000|30013|120	gkey_6449	￥1.28	welcome_player_12	gkey_2818	迎新成长礼包	CNY	gkey_2740	成长礼包		mchyd.12yuan.pid	com.martian.dwlmdx.prompt.424	ai_package_199	6
+2137	221	648	328	499		3280		30011|300|30012|300	gkey_6451	￥3.28	welcome_player_30	gkey_2819	迎新建筑礼包	CNY	gkey_2741	建筑礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.425	ai_package_499	9
+2138	221	1280	980	1499		9800		30019|60	gkey_6504	￥9.8	welcome_player_98	gkey_2820	高级招聘礼包	CNY	gkey_2743	招聘礼盒		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.426	ai_package_1499	13
+2139	231	98	30	499					gkey_6446	￥0.3	level_package_01_30	gkey_2821	财大气粗礼包_01	CNY	gkey_2285	财大气粗礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2140	231	98	30	499					gkey_6446	￥0.3	level_package_02_30	gkey_2822	财大气粗礼包_02	CNY	gkey_2285	财大气粗礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2141	231	98	30	499					gkey_6446	￥0.3	level_package_03_30	gkey_2823	财大气粗礼包_03	CNY	gkey_2285	财大气粗礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2142	231	98	30	499					gkey_6446	￥0.3	level_package_04_30	gkey_2824	成功人士礼包_01	CNY	gkey_2286	成功人士礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2143	231	98	30	499					gkey_6446	￥0.3	level_package_05_30	gkey_2825	成功人士礼包_02	CNY	gkey_2286	成功人士礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2144	231	98	30	499					gkey_6446	￥0.3	level_package_06_30	gkey_2826	成功人士礼包_03	CNY	gkey_2286	成功人士礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2145	231	198	68	999					gkey_6447	￥0.68	level_package_07_68	gkey_2827	财富自由礼包_01	CNY	gkey_2287	财富自由礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2146	231	198	68	999					gkey_6447	￥0.68	level_package_08_68	gkey_2828	财富自由礼包_02	CNY	gkey_2287	财富自由礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2147	231	198	68	999					gkey_6447	￥0.68	level_package_09_68	gkey_2829	财富自由礼包_03	CNY	gkey_2287	财富自由礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2148	231	288	98	1499					gkey_6448	￥0.98	level_package_10_98	gkey_2830	富甲一方礼包_01	CNY	gkey_2288	富甲一方礼包		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2149	231	288	98	1499					gkey_6448	￥0.98	level_package_11_98	gkey_2831	富甲一方礼包_02	CNY	gkey_2288	富甲一方礼包		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2150	231	288	98	1499					gkey_6448	￥0.98	level_package_12_98	gkey_2832	富甲一方礼包_03	CNY	gkey_2288	富甲一方礼包		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2151	231	328	198	2999					gkey_6450	￥1.98	level_package_13_198	gkey_2833	富可敌国礼包_01	CNY	gkey_2289	富可敌国礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2152	231	328	198	2999					gkey_6450	￥1.98	level_package_14_198	gkey_2834	富可敌国礼包_02	CNY	gkey_2289	富可敌国礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2153	231	328	198	2999					gkey_6450	￥1.98	level_package_15_198	gkey_2835	富可敌国礼包_03	CNY	gkey_2289	富可敌国礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2154	231	1088	328	4999					gkey_6451	￥3.28	level_package_16_328	gkey_2836	富甲天下礼包_01	CNY	gkey_2290	富甲天下礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2155	231	1088	328	4999					gkey_6451	￥3.28	level_package_17_328	gkey_2837	富甲天下礼包_02	CNY	gkey_2290	富甲天下礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2156	231	1088	328	4999					gkey_6451	￥3.28	level_package_18_328	gkey_2838	富甲天下礼包_03	CNY	gkey_2290	富甲天下礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2157	231	2088	648	9999					gkey_6452	￥6.48	level_package_19_648	gkey_2839	挥金如土礼包_01	CNY	gkey_2291	挥金如土礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2158	231	2088	648	9999					gkey_6452	￥6.48	level_package_20_648	gkey_2840	挥金如土礼包_02	CNY	gkey_2291	挥金如土礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2159	231	2088	648	9999					gkey_6452	￥6.48	level_package_21_648	gkey_2841	挥金如土礼包_03	CNY	gkey_2291	挥金如土礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2160	241	60	12	199					gkey_6456	￥0.12	Newplayer_12	gkey_2842	新手助力礼包_12	CNY	gkey_2889	新手助力礼包		mchyd.12yuan.pid	com.martian.dwlmdx.prompt.common.12	ai_package_199	6
+2161	241	128	30	499					gkey_6446	￥0.3	Newplayer_30	gkey_2843	新手助力礼包_30	CNY	gkey_2889	新手助力礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2162	241	328	98	1499					gkey_6448	￥0.98	Newplayer_98	gkey_2844	新手助力礼包_98	CNY	gkey_2889	新手助力礼包		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2163	241	666	198	2999					gkey_6450	￥1.98	Newplayer_198	gkey_2845	新手助力礼包_198	CNY	gkey_2889	新手助力礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2164	241	1088	328	4999					gkey_6451	￥3.28	Newplayer_328	gkey_2846	新手助力礼包_328	CNY	gkey_2889	新手助力礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2165	241	2188	648	9999					gkey_6452	￥6.48	Newplayer_648	gkey_2847	新手助力礼包_648	CNY	gkey_2889	新手助力礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2166	15	98	68	99	0	680	0		gkey_6447	￥0.68	time_mermaid_6	gkey_2848	小型美人鱼信物礼包	CNY	gkey_2890	新员工登场		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2167	15	328	300	499	0	3000	0		gkey_3519	￥3	time_mermaid_30	gkey_2849	中型美人鱼信物礼包	CNY	gkey_2890	新员工登场		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2168	15	980	680	999	0	6800	0		gkey_6520	￥6.8	time_mermaid_68	gkey_2850	大型美人鱼信物礼包	CNY	gkey_2890	新员工登场		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2169	102		128	1999					gkey_6449	￥1.28	fund_time_recruit_128	gkey_2851	限时招聘投资	CNY	gkey_2851	限时招聘投资		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2170	120		6	99				30079|6000	gkey_3510	￥6	ticket_6	gkey_2852	6元粉钻礼包	CNY	gkey_2852	6元粉钻礼包	ticket_6	mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2171	120		30	499				30079|30000	gkey_3511	￥30	ticket_30	gkey_2853	30元粉钻礼包	CNY	gkey_2853	30元粉钻礼包	ticket_30	mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2172	120		68	999				30079|68000	gkey_3512	￥68	ticket_68	gkey_2854	68元粉钻礼包	CNY	gkey_2854	68元粉钻礼包	ticket_68	mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2173	120		98	1499				30079|98000	gkey_3513	￥98	ticket_98	gkey_2855	98元粉钻礼包	CNY	gkey_2855	98元粉钻礼包	ticket_98	mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2174	120		128	1999				30079|128000	gkey_3514	￥128	ticket_128	gkey_2856	128元粉钻礼包	CNY	gkey_2856	128元粉钻礼包	ticket_128	mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2175	120		198	2999				30079|198000	gkey_3515	￥198	ticket_198	gkey_2857	198元粉钻礼包	CNY	gkey_2857	198元粉钻礼包	ticket_198	mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2176	120		328	4999				30079|328000	gkey_3516	￥328	ticket_328	gkey_2858	328元粉钻礼包	CNY	gkey_2858	328元粉钻礼包	ticket_328	mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2177	120		648	9999				30079|648000	gkey_3517	￥648	ticket_648	gkey_2859	648元粉钻礼包	CNY	gkey_2859	648元粉钻礼包	ticket_648	mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2178	15	18	6	99	0	60	0		gkey_6445	￥0.06	time_succuba_6	gkey_2860	小型小厨娘信物礼包	CNY	gkey_2890	新员工登场		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2179	15	168	30	499	0	300	0		gkey_6446	￥0.3	time_succuba_30	gkey_2861	中型小厨娘信物礼包	CNY	gkey_2890	新员工登场		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2180	15	328	68	999	0	680	0		gkey_6447	￥0.68	time_succuba_68	gkey_2862	大型小厨娘信物礼包	CNY	gkey_2890	新员工登场		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2181	102		128	1999					gkey_6449	￥1.28	fund_time_recruit_01_128	gkey_2851	限时招聘投资	CNY	gkey_2851	限时招聘投资		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2182	15	18	6	99	0	60	0		gkey_6445	￥0.06	time_greendragon_6	gkey_2863	小型胖胖龙信物礼包	CNY	gkey_2890	新员工登场		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2183	15	168	30	499	0	300	0		gkey_6446	￥0.3	time_greendragon_30	gkey_2864	中型胖胖龙信物礼包	CNY	gkey_2890	新员工登场		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2184	15	328	68	999	0	680	0		gkey_6447	￥0.68	time_greendragon_68	gkey_2865	大型胖胖龙信物礼包	CNY	gkey_2890	新员工登场		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2185	211		30	499		300			gkey_6446	￥0.3	time_seven_happy_30	gkey_2866	国庆七天乐礼包	CNY	gkey_2881	七天乐		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2186	211		68	999		680			gkey_6447	￥0.68	time_seven_happy_68	gkey_2866	国庆七天乐礼包	CNY	gkey_2881	七天乐		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2187	211		98	1499		980			gkey_6448	￥0.98	time_seven_happy_98	gkey_2866	国庆七天乐礼包	CNY	gkey_2881	七天乐		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2188	211		128	1999		1280			gkey_6449	￥1.28	time_seven_happy_128	gkey_2866	国庆七天乐礼包	CNY	gkey_2881	七天乐		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2189	211		198	2999		1980			gkey_6450	￥1.98	time_seven_happy_198	gkey_2866	国庆七天乐礼包	CNY	gkey_2881	七天乐		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2190	211		328	4999		3280			gkey_6451	￥3.28	time_seven_happy_328	gkey_2866	国庆七天乐礼包	CNY	gkey_2881	七天乐		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2191	211		648	9999		6480			gkey_6452	￥6.48	time_seven_happy_648	gkey_2866	国庆七天乐礼包	CNY	gkey_2881	七天乐		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2192	102		128	1999					gkey_6449	￥1.28	fund_time_recruit_02_128	gkey_2851	限时招聘投资	CNY	gkey_2851	限时招聘投资		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2193	15	18	6	99	0	60	0		gkey_6445	￥0.06	time_streamer_6	gkey_2867	小型主播喵信物礼包	CNY	gkey_2890	新员工登场		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2194	15	168	30	499	0	300	0		gkey_6446	￥0.3	time_streamer_30	gkey_2868	中型主播喵信物礼包	CNY	gkey_2890	新员工登场		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2195	15	328	68	999	0	680	0		gkey_6447	￥0.68	time_streamer_68	gkey_2869	大型主播喵信物礼包	CNY	gkey_2890	新员工登场		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2196	102		128	1999					gkey_6449	￥1.28	fund_time_recruit_03_128	gkey_2851	限时招聘投资	CNY	gkey_2851	限时招聘投资		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2197	15	98	68	99	0	680	0		gkey_6447	￥0.68	time_drone_6	gkey_5808	小型星星宝箱礼包	CNY	gkey_5780	拼图活动		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2198	15	198	128	499	0	1280	0		gkey_6449	￥1.28	time_drone_30	gkey_5809	中型星星宝箱礼包	CNY	gkey_5780	拼图活动		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2199	15	328	68	999	0	680	0		gkey_6447	￥0.68	time_drone_68	gkey_5810	大型星星宝箱礼包	CNY	gkey_5780	拼图活动		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2200	102		128	1999					gkey_6449	￥1.28	fund_time_recruit_04_128	gkey_2851	限时招聘投资	CNY	gkey_2851	限时招聘投资		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2201	102		128	1999					gkey_6449	￥1.28	fund_time_recruit_05_128	gkey_2851	限时招聘投资	CNY	gkey_2851	限时招聘投资		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2202	102		68	999					gkey_6447	￥0.68	fund_time_facility_68	gkey_6483	限时建筑基金_0.68	CNY	gkey_2875	建筑养成投资		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2203	211		648	9999		6480			gkey_6452	￥6.48	seven_happy_648	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2204	115	128	30	499				30923|5	gkey_6446	￥0.3	week_Seed_30	gkey_5399	稀有种子礼包	CNY	gkey_5399	稀有种子礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2205	115	648	198	2999				30924|1	gkey_6450	￥1.98	week_Pet_198	gkey_5400	稀有宠物蛋礼包	CNY	gkey_5400	稀有宠物蛋礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2206	211		128	499		1280			gkey_6449	￥1.28	seven_happy_new_30	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2207	211		198	2999		1980			gkey_6450	￥1.98	seven_happy_new_198	gkey_2816	七天乐礼包	CNY	gkey_2881	七天乐		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2208	112	385	60	849	0	700	0		gkey_6459	￥0.6	time_cheap_60	gkey_5398	所有超值礼包（周）	CNY	gkey_2878	小额付费		mchyd.60yuan.pid	com.martian.dwlmdx.prompt.common.60	ai_package_849	42
+2209	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	challenge2_128	gkey_5653	挑战战令2	CNY	gkey_2805	挑战战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2210	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	mine2_128	gkey_5654	古井战令2	CNY	gkey_2806	古井战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2211	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	Radar2_128	gkey_5655	雷达战令2	CNY	gkey_2807	雷达战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2212	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	challenge3_128	gkey_5656	挑战战令3	CNY	gkey_2805	挑战战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2213	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	mine3_128	gkey_5657	古井战令3	CNY	gkey_2806	古井战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2214	116	1280	128	1999	0	0	0	0	gkey_6449	￥1.28	Radar3_128	gkey_5658	雷达战令3	CNY	gkey_2807	雷达战令		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2215	116	1980	198	2999	0	0	0	0	gkey_6450	￥1.98	AncientTree_198	gkey_5747	进化石战令	CNY	gkey_5747	进化石战令		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2216	116	1980	198	2999	0	0	0	0	gkey_6450	￥1.98	AncientTree2_198	gkey_5748	进化石战令2	CNY	gkey_5748	进化石战令2		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2217	116	1980	198	2999	0	0	0	0	gkey_6450	￥1.98	AncientTree3_198	gkey_5749	进化石战令3	CNY	gkey_5749	进化石战令3		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2218	117		30	499					gkey_6446	￥0.3	ManorPrivilege_30	gkey_5857	庄园初级特权	CNY	gkey_5857	庄园初级特权		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2219	117		68	999					gkey_6447	￥0.68	ManorPrivilege_68	gkey_5858	庄园高级特权	CNY	gkey_5858	庄园高级特权		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2220	102	1688	198	2999					gkey_6450	￥1.98	fund_panda_198	gkey_6492	熊猫雪儿到访_1.98	CNY	gkey_5879	熊猫雪儿投资		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2221	221	98	30	999				30946|20	gkey_6448	￥0.98	NewPlayer_new_12	gkey_2756	普通材料礼包	CNY	gkey_2818	迎新成长礼包		mchyd.12yuan.pid	com.martian.dwlmdx.prompt.common.12	ai_package_199	6
+2222	221	98	30	999				30947|20	gkey_6448	￥0.98	NewPlayer_new_12_2	gkey_2757	特殊材料礼包	CNY	gkey_2818	迎新成长礼包		mchyd.12yuan.pid	com.martian.dwlmdx.prompt.common.12	ai_package_199	6
+2223	221	128	68	999				30010|18000	gkey_6449	￥1.28	NewPlayer_new_18	gkey_2808	经验石礼包	CNY	gkey_2818	迎新成长礼包		mchyd.18yuan.pid	com.martian.dwlmdx.prompt.common.18	ai_package_299	7
+2224	221	198	98	1499				30011|450|30012|450	gkey_6450	￥1.98	NewPlayer_new_30	gkey_2741	建筑礼包	CNY	gkey_2819	迎新建筑礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2225	221	328	198	2999				30019|60	gkey_6451	￥3.28	NewPlayer_new_68	gkey_0108	招聘礼包	CNY	gkey_2818	迎新成长礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2226	221	648	328	4999				30956|1	gkey_6452	￥6.48	NewPlayer_new_128	gkey_5783	SS员工任选箱	CNY	gkey_2818	迎新成长礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2227	221	672	648	9999				30020|160	gkey_6452	￥6.48	NewPlayer_new_168_2	gkey_2777	技能刷新礼包	CNY	gkey_2818	迎新成长礼包		mchyd.168yuan.pid	com.martian.dwlmdx.prompt.common.168	ai_package_2499	42
+2228	221	648	648	9999				30068|1000000|30067|24	gkey_6452	￥6.48	NewPlayer_new_328	gkey_2810	员工进化礼包	CNY	gkey_2818	迎新成长礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2229	221	1312	648	9999					gkey_6452	￥6.48	NewPlayer_new_328_2	gkey_2809	员工升星礼包	CNY	gkey_2818	迎新成长礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2230	221	648	648	9999				30935|1	gkey_6452	￥6.48	NewPlayer_new_648	gkey_5677	珍品宠物蛋箱子	CNY	gkey_2818	迎新成长礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2231	221	648	648	9999				30911|1	gkey_6452	￥6.48	NewPlayer_new_648_2	gkey_3496	15级幸运物礼包	CNY	gkey_2818	迎新成长礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2232	111	68	68	199				30946|5	gkey_6447	￥0.68	time_daily_6	gkey_2756	普通材料礼包	CNY	gkey_2756	普通材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2233	111	68	68	199				30947|5	gkey_6447	￥0.68	time_daily_6_2	gkey_2757	特殊材料礼包	CNY	gkey_2757	特殊材料礼包		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2234	111	198	198	999				30011|300|30012|300	gkey_6450	￥1.98	time_daily_30_1	gkey_2759	建筑直升礼包	CNY	gkey_2759	建筑直升礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2235	111	168	168	999				30010|20000	gkey_6457	￥1.68	time_daily_30_2	gkey_2808	经验石礼包	CNY	gkey_2808	经验石礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2236	111	128	128	999				30013|240	gkey_6449	￥1.28	time_daily_30_3	gkey_3495	商业宝典礼包	CNY	gkey_3495	商业宝典礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2237	111	328	328	2999				30019|40	gkey_6451	￥3.28	time_daily_68	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2238	115	328	328	2999				30019|60	gkey_6451	￥3.28	week_recruit_98	gkey_0108	招聘礼包	CNY	gkey_2775	每周礼包		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2239	115	512	128	1999					gkey_6449	￥1.28	week_upstar_128	gkey_2809	员工升星礼包	CNY	gkey_2775	每周礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2240	115	648	648	4999				30020|80	gkey_6452	￥6.48	week_skill_128_01	gkey_2777	技能刷新礼包	CNY	gkey_2775	每周礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2241	115	648	648	9999				30068|500000|30067|12	gkey_6452	￥6.48	week_Surmount_198_01	gkey_2810	员工进化礼包	CNY	gkey_2775	每周礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2242	115	980	980	9999				30908|1	gkey_6504	￥9.8	week_luckyitem_328	gkey_5880	12级幸运物礼包	CNY	gkey_2775	每周礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2243	115	1680	1680	9999				30931|1	gkey_6505	￥16.8	week_RarePet_648	gkey_5677	珍品宠物蛋箱子	CNY	gkey_2775	每周礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2244	221	648	648	9999				30020|190	gkey_6452	￥6.48	NewPlayer_new_198	gkey_2777	技能刷新礼包	CNY	gkey_2818	迎新成长礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2245	201		12	99					gkey_6456	￥0.12	Semployee_upstar_01_15	gkey_5976	S员工升星礼包_01	CNY	gkey_5974	S员工升星礼包		mchyd.12yuan.pid	com.martian.dwlmdx.prompt.common.12	ai_package_199	6
+2246	201		18	499					gkey_6458	￥0.18	Semployee_upstar_02_18	gkey_5977	S员工升星礼包_02	CNY	gkey_5974	S员工升星礼包		mchyd.18yuan.pid	com.martian.dwlmdx.prompt.common.18	ai_package_299	7
+2247	201		30	999					gkey_6446	￥0.3	Semployee_upstar_03_30	gkey_5978	S员工升星礼包_03	CNY	gkey_5974	S员工升星礼包		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2248	201		68	1499					gkey_6447	￥0.68	Semployee_upstar_04_68	gkey_5979	S员工升星礼包_04	CNY	gkey_5974	S员工升星礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2249	201		128	1999					gkey_6449	￥1.28	Semployee_upstar_05_128	gkey_5980	S员工升星礼包_05	CNY	gkey_5974	S员工升星礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2250	201		198	2999					gkey_6450	￥1.98	Semployee_upstar_06_198	gkey_5981	S员工升星礼包_06	CNY	gkey_5974	S员工升星礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2251	201		198	2999					gkey_6450	￥1.98	Semployee_upstar_07_198	gkey_5982	S员工升星礼包_07	CNY	gkey_5974	S员工升星礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2252	201		68	1499					gkey_6447	￥0.68	SSemployee_upstar_01_68	gkey_5983	SS员工升星礼包_01	CNY	gkey_5975	SS员工升星礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2253	201		98	1499					gkey_6448	￥0.98	SSemployee_upstar_02_98	gkey_5984	SS员工升星礼包_02	CNY	gkey_5975	SS员工升星礼包		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2254	201		128	1999					gkey_6449	￥1.28	SSemployee_upstar_03_128	gkey_5985	SS员工升星礼包_03	CNY	gkey_5975	SS员工升星礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2255	201		198	2999					gkey_6450	￥1.98	SSemployee_upstar_04_198	gkey_5986	SS员工升星礼包_04	CNY	gkey_5975	SS员工升星礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2256	201		328	9999					gkey_6451	￥3.28	SSemployee_upstar_05_328	gkey_5987	SS员工升星礼包_05	CNY	gkey_5975	SS员工升星礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2257	201		648	9999					gkey_6452	￥6.48	SSemployee_upstar_06_648	gkey_5988	SS员工升星礼包_06	CNY	gkey_5975	SS员工升星礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2258	201		648	9999					gkey_6452	￥6.48	SSemployee_upstar_07_648	gkey_5989	SS员工升星礼包_07	CNY	gkey_5975	SS员工升星礼包		mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2259	14	4	68	49		680		30057|3	gkey_6447	￥0.68	time_arena_6	gkey_6178	微量奖牌	CNY	gkey_6178	微量奖牌		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2260	14	4	328	999		3280		30057|15	gkey_6451	￥3.28	time_arena_30	gkey_6179	少量奖牌	CNY	gkey_6179	少量奖牌		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2261	14	4	648	999		6480		30057|34	gkey_6452	￥6.48	time_arena_68	gkey_6180	中量奖牌	CNY	gkey_6180	中量奖牌		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2262	14	4	980	1499		9800		30057|49	gkey_6504	￥9.8	time_arena_98	gkey_6181	大量奖牌	CNY	gkey_6181	大量奖牌		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2263	14	4	68	49		680		30061|18	gkey_6447	￥0.68	time_manager_6	gkey_6182	微量赞	CNY	gkey_6182	微量奖牌		mchyd.6yuan.pid	com.martian.dwlmdx.prompt.common.6	ai_package_099	4
+2264	14	4	328	999		3280		30061|90	gkey_6451	￥3.28	time_manager_30	gkey_6183	少量赞	CNY	gkey_6183	少量奖牌		mchyd.30yuan.pid	com.martian.dwlmdx.prompt.common.30	ai_package_499	9
+2265	14	4	648	999		6480		30061|204	gkey_6452	￥6.48	time_manager_68	gkey_6184	中量赞	CNY	gkey_6184	中量奖牌		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2266	14	4	980	1499		9800		30061|294	gkey_6504	￥9.8	time_manager_98	gkey_6185	大量赞	CNY	gkey_6185	大量奖牌		mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2267	221	1280	648	9999		0	0	1|1280|24020|120|30013|120|30019|20	gkey_6452	￥6.48	reshop_wukong_new_128	gkey_2787	大圣返场礼包	CNY	gkey_2787	大圣返场礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2268	201		128	1999				24006|240|30010|5000|30013|120|30019|10	gkey_6449	￥1.28	NewPackage_nurse_68	gkey_6249	小护士碎片礼包	CNY	gkey_6249	小护士碎片礼包		mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2269	201		328	9999				24013|240|30010|5000|30013|120|30019|20	gkey_6451	￥3.28	NewPackage_snowman_128	gkey_6250	雪人统帅碎片礼包	CNY	gkey_6250	雪人统帅碎片礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2270	201		648	9999				24020|240|30010|5000|30013|120|30019|20	gkey_6452	￥6.48	NewPackage_wukong_128	gkey_6251	大圣碎片礼包	CNY	gkey_6251	大圣碎片礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2271	201		648	9999				24017|240|30010|5000|30013|120|30019|30	gkey_6452	￥6.48	NewPackage_toad_198	gkey_6252	鱿鱼厨师长碎片礼包	CNY	gkey_6252	鱿鱼厨师长碎片礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2272	201		128	1999				24006|360|30010|10000|30013|360|30019|20	gkey_6449	￥1.28	NewPackage_nurse_128	gkey_6249	小护士碎片礼包	CNY	gkey_6249	小护士碎片礼包		mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2273	201		328	9999				24013|360|30010|10000|30013|360|30019|30	gkey_6451	￥3.28	NewPackage_snowman_198	gkey_6250	雪人统帅碎片礼包	CNY	gkey_6250	雪人统帅碎片礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2274	201		648	9999				24020|360|30010|10000|30013|360|30019|30	gkey_6452	￥6.48	NewPackage_wukong_198	gkey_6251	大圣碎片礼包	CNY	gkey_6251	大圣碎片礼包		mchyd.198yuan.pid	com.martian.dwlmdx.prompt.common.198	ai_package_2999	18
+2275	201		648	9999				24017|360|30010|10000|30013|360|30019|40	gkey_6452	￥6.48	NewPackage_toad_328	gkey_6252	鱿鱼厨师长碎片礼包	CNY	gkey_6252	鱿鱼厨师长碎片礼包		mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2276	120		1	49				30079|1000	gkey_3518	￥1	ticket_1	gkey_6492	1元粉钻礼包	CNY	gkey_6492	1元粉钻礼包	ticket_0	mchyd.1yuan.pid	com.martian.dwlmdx.prompt.common.1	ai_package_049	1
+2277	111	10	10	6				30969|10	gkey_6511	￥0.1	time_daily_10_2	gkey_6510	菜品任选箱礼包	CNY	gkey_6510	菜品任选箱礼包		mchyd.1yuan.pid	com.martian.dwlmdx.prompt.common.1	ai_package_049	1
+2278	120		0	4				30079|100	gkey_6511	￥0.1	ticket_0.1	gkey_6525	0.1元粉钻礼包	CNY	gkey_6525	0.1元粉钻礼包	ticket_0	mchyd.1yuan.pid	com.martian.dwlmdx.prompt.common.1	ai_package_049	1
+2279	120		1000	9999				30079|100000	gkey_6521	￥1000	ticket_1000	gkey_6526	1000元粉钻礼包	CNY	gkey_6526	1000元粉钻礼包	ticket_648	mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2280	120		2000	9999				30079|200000	gkey_6522	￥2000	ticket_2000	gkey_6527	2000元粉钻礼包	CNY	gkey_6527	2000元粉钻礼包	ticket_648	mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2281	120		5000	9999				30079|500000	gkey_6523	￥5000	ticket_5000	gkey_6528	5000元粉钻礼包	CNY	gkey_6528	5000元粉钻礼包	ticket_648	mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2282	120		10000	9999				30079|1000000	gkey_6524	￥10000	ticket_10000	gkey_6529	10000元粉钻礼包	CNY	gkey_6529	10000元粉钻礼包	ticket_648	mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2283	201	9800	6800	4900		68000	6	30019|400	gkey_3512	￥68	time_challenge_6800	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2284	201	12800	9800	149900		98000	6	30019|600	gkey_3513	￥98	time_challenge_9800	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2285	201	19800	12800	199900		128000	6	30019|800	gkey_3514	￥128	time_challenge_12800	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2286	201	64800	32800	999900		328000	6	30019|1200	gkey_3516	￥328	time_challenge_32800	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2287	201	68000	64800	999900		648000	6	30019|1600	gkey_3517	￥648	time_challenge_64800	gkey_2743	招聘礼盒	CNY	gkey_2743	招聘礼盒	recruit	mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2288	201	9800	6800	4900		68000	15	30020|220	gkey_3512	￥68	time_skill_6800	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.68yuan.pid	com.martian.dwlmdx.prompt.common.68	ai_package_999	12
+2289	201	12800	9800	149900		98000	15	30020|300	gkey_3513	￥98	time_skill_9800	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.98yuan.pid	com.martian.dwlmdx.prompt.common.98	ai_package_1499	13
+2290	201	19800	12800	199900		128000	15	30020|400	gkey_3514	￥128	time_skill_12800	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.128yuan.pid	com.martian.dwlmdx.prompt.common.128	ai_package_1999	15
+2291	201	64800	32800	999900		328000	15	30020|600	gkey_3516	￥328	time_skill_32800	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.328yuan.pid	com.martian.dwlmdx.prompt.common.328	ai_package_4999	20
+2292	201	68000	64800	999900		648000	15	30020|800	gkey_3517	￥648	time_skill_64800	gkey_2777	技能刷新礼包	CNY	gkey_2777	技能刷新礼包	skillRefresh	mchyd.648yuan.pid	com.martian.dwlmdx.prompt.common.648	ai_package_9999	22
+2601	251		30	499				30091|30	gkey_6446	￥0.3	exchange_one_30		福字礼包	CNY		福字礼包					
+2602	251		68	999				30091|68	gkey_6447	￥0.68	exchange_one_68		福字礼包	CNY		福字礼包					
+2603	251		128	1999				30091|128	gkey_6449	￥1.28	exchange_one_128		福字礼包	CNY		福字礼包					
+2604	251		328	4999				30091|328	gkey_6451	￥3.28	exchange_one_328		福字礼包	CNY		福字礼包					
+2605	251		648	9999				30091|648	gkey_6452	￥6.48	exchange_one_648		福字礼包	CNY		福字礼包					
+2606	251		30	499				30102|30	gkey_6446	￥0.3	exchange_two_30		喜字礼包	CNY		喜字礼包					
+2607	251		68	999				30102|68	gkey_6447	￥0.68	exchange_two_68		喜字礼包	CNY		喜字礼包					
+2608	251		128	1999				30102|128	gkey_6449	￥1.28	exchange_two_128		喜字礼包	CNY		喜字礼包					
+2609	251		328	4999				30102|328	gkey_6451	￥3.28	exchange_two_328		喜字礼包	CNY		喜字礼包					
+2610	251		648	9999				30102|648	gkey_6452	￥6.48	exchange_two_648		喜字礼包	CNY		喜字礼包					

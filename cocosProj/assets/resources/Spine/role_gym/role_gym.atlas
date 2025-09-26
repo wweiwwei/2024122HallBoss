@@ -1,0 +1,83 @@
+
+role_gym.png
+size: 315,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Tongue
+  rotate: false
+  xy: 292, 14
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 219, 18
+  size: 35, 58
+  orig: 35, 58
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 77, 7
+  size: 60, 69
+  orig: 63, 69
+  offset: 3, 0
+  index: -1
+foot_1
+  rotate: false
+  xy: 279, 37
+  size: 34, 39
+  orig: 35, 39
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: true
+  xy: 256, 3
+  size: 31, 34
+  orig: 31, 36
+  offset: 0, 1
+  index: -1
+front_hand
+  rotate: false
+  xy: 183, 17
+  size: 34, 59
+  orig: 34, 59
+  offset: 0, 0
+  index: -1
+han
+  rotate: true
+  xy: 183, 4
+  size: 11, 19
+  orig: 12, 20
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 73, 74
+  orig: 73, 74
+  offset: 0, 0
+  index: -1
+mei
+  rotate: false
+  xy: 204, 5
+  size: 26, 10
+  orig: 27, 10
+  offset: 0, 0
+  index: -1
+nose
+  rotate: true
+  xy: 256, 36
+  size: 40, 21
+  orig: 40, 21
+  offset: 0, 0
+  index: -1
+yaling
+  rotate: false
+  xy: 139, 9
+  size: 42, 67
+  orig: 44, 67
+  offset: 1, 0
+  index: -1

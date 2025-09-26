@@ -1,0 +1,349 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "ExploreMap",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 8,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "ExploreMap_singal2": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 255
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 255
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 0
+            },
+            {
+              "frame": 3,
+              "value": 255
+            },
+            {
+              "frame": 3.3333333333333335,
+              "value": 0
+            },
+            {
+              "frame": 3.6666666666666665,
+              "value": 255
+            },
+            {
+              "frame": 4,
+              "value": 0
+            },
+            {
+              "frame": 4.333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 4.666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 5,
+              "value": 255
+            },
+            {
+              "frame": 5.333333333333333,
+              "value": 0
+            }
+          ],
+          "position": [
+            {
+              "frame": 0.16666666666666666,
+              "value": [
+                -18.442,
+                35.646,
+                0
+              ]
+            },
+            {
+              "frame": 5,
+              "value": [
+                -10.85,
+                30.7,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "ExploreMap_singal1": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 7.333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 7.5,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Cattle_flash": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 5.333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 5.5,
+              "value": 255
+            },
+            {
+              "frame": 5.666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 5.833333333333333,
+              "value": 255
+            },
+            {
+              "frame": 6,
+              "value": 0
+            },
+            {
+              "frame": 6.166666666666667,
+              "value": 255
+            },
+            {
+              "frame": 6.333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 6.5,
+              "value": 255
+            },
+            {
+              "frame": 6.666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 6.833333333333333,
+              "value": 255
+            },
+            {
+              "frame": 7,
+              "value": 0
+            },
+            {
+              "frame": 7.166666666666667,
+              "value": 255
+            },
+            {
+              "frame": 7.333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 7.5,
+              "value": 255
+            },
+            {
+              "frame": 7.666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 7.833333333333333,
+              "value": 255
+            },
+            {
+              "frame": 8,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "ExploreMap_singal3": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 255
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 255
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 0
+            },
+            {
+              "frame": 3,
+              "value": 255
+            },
+            {
+              "frame": 3.3333333333333335,
+              "value": 0
+            },
+            {
+              "frame": 3.6666666666666665,
+              "value": 255
+            },
+            {
+              "frame": 4,
+              "value": 0
+            },
+            {
+              "frame": 4.333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 4.666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 5,
+              "value": 255
+            },
+            {
+              "frame": 7.333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 7.5,
+              "value": 0
+            }
+          ],
+          "position": [
+            {
+              "frame": 0.16666666666666666,
+              "value": [
+                -6.126,
+                42.088,
+                0
+              ]
+            },
+            {
+              "frame": 5,
+              "value": [
+                -5.734,
+                28.217,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "ExploreMap_tvlight": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 1,
+              "value": 146
+            },
+            {
+              "frame": 2,
+              "value": 255
+            },
+            {
+              "frame": 3,
+              "value": 146
+            },
+            {
+              "frame": 4,
+              "value": 255
+            },
+            {
+              "frame": 5,
+              "value": 146
+            },
+            {
+              "frame": 6,
+              "value": 255
+            },
+            {
+              "frame": 7,
+              "value": 146
+            },
+            {
+              "frame": 8,
+              "value": 255
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

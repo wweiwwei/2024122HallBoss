@@ -1,0 +1,1968 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "10017",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 4.366666666666666,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Z": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -95,
+                9,
+                0
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": [
+                -74,
+                30,
+                0
+              ]
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                -95,
+                9,
+                0
+              ]
+            },
+            {
+              "frame": 3.033333333333333,
+              "value": [
+                -74,
+                30,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 2.2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 3.033333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.03333333333333333,
+              "value": true
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": true
+            },
+            {
+              "frame": 0.8666666666666667,
+              "value": false
+            },
+            {
+              "frame": 2.2,
+              "value": false
+            },
+            {
+              "frame": 2.2333333333333334,
+              "value": true
+            },
+            {
+              "frame": 3.033333333333333,
+              "value": true
+            },
+            {
+              "frame": 3.066666666666667,
+              "value": false
+            }
+          ]
+        }
+      },
+      "Z _2": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                -95,
+                9,
+                0
+              ]
+            },
+            {
+              "frame": 1.5,
+              "value": [
+                -74,
+                30,
+                0
+              ]
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                -95,
+                9,
+                0
+              ]
+            },
+            {
+              "frame": 3.7,
+              "value": [
+                -74,
+                30,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 3.7,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "active": [
+            {
+              "frame": 0.6666666666666666,
+              "value": false
+            },
+            {
+              "frame": 0.7,
+              "value": true
+            },
+            {
+              "frame": 1.5,
+              "value": true
+            },
+            {
+              "frame": 1.5333333333333334,
+              "value": false
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": false
+            },
+            {
+              "frame": 2.9,
+              "value": true
+            },
+            {
+              "frame": 3.7,
+              "value": true
+            },
+            {
+              "frame": 3.7333333333333334,
+              "value": false
+            }
+          ]
+        }
+      },
+      "Z _3": {
+        "props": {
+          "position": [
+            {
+              "frame": 1.3333333333333333,
+              "value": [
+                -95,
+                9,
+                0
+              ]
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": [
+                -74,
+                30,
+                0
+              ]
+            },
+            {
+              "frame": 3.5,
+              "value": [
+                -95,
+                9,
+                0
+              ]
+            },
+            {
+              "frame": 4.333333333333333,
+              "value": [
+                -74,
+                30,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 3.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 4.333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "active": [
+            {
+              "frame": 1.3333333333333333,
+              "value": false
+            },
+            {
+              "frame": 1.3666666666666667,
+              "value": true
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": true
+            },
+            {
+              "frame": 2.2,
+              "value": false
+            },
+            {
+              "frame": 3.5,
+              "value": false
+            },
+            {
+              "frame": 3.533333333333333,
+              "value": true
+            },
+            {
+              "frame": 4.333333333333333,
+              "value": true
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": false
+            }
+          ]
+        }
+      },
+      "img_1017 (14)": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.48
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.4333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.45
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.53
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.45
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            },
+            {
+              "frame": 1.7666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.48
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3.033333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.48
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3.933333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.48
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ]
+        }
+      },
+      "img_1017 (1)": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -39,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5333333333333333,
+              "value": -41,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.1,
+              "value": -39,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": -41,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": -39,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.7333333333333334,
+              "value": -41,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.3,
+              "value": -39,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": -41,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": -39
+            }
+          ]
+        }
+      },
+      "img_1017 (17)": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 25,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5333333333333333,
+              "value": 27,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.1,
+              "value": 25,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 27,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": 25,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.7333333333333334,
+              "value": 27,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.3,
+              "value": 25,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": 27,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 25
+            }
+          ]
+        }
+      },
+      "img_1017 (15)": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 1.4666666666666666,
+              "value": true
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1.4666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.8,
+                "y": 0.8
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": 0
+              }
+            }
+          ]
+        }
+      },
+      "Lion/Left_leg": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -5.717,
+                -18.033,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                -4.374,
+                -16.914,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": [
+                -5.717,
+                -18.033,
+                0
+              ]
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                -5.717,
+                -18.033,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                -4.374,
+                -16.914,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                -5.717,
+                -18.033,
+                0
+              ]
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                -5.717,
+                -18.033,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": -15,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 2.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": -15,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": 0
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Lion/Body": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                1.018,
+                -25.279,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                1.122,
+                -24.289,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": [
+                1.018,
+                -25.279,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                0.824,
+                -24.181,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                1.018,
+                -25.279,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                1.122,
+                -24.289,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                1.018,
+                -25.279,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                0.824,
+                -24.181,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                1.018,
+                -25.279,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": -6,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 10,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": -6,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": 10,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Lion/right_leg": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                4.274,
+                -18.805,
+                0
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                4.274,
+                -18.805,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                1.726,
+                -17.118,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                4.274,
+                -18.805,
+                0
+              ]
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                4.274,
+                -18.805,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                1.726,
+                -17.118,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                4.274,
+                -18.805,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 25.216,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": 0
+            },
+            {
+              "frame": 3.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": 25.216,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Lion/Left_hand": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -11.186,
+                0.434,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                -7.158,
+                3.343,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": [
+                -11.186,
+                0.434,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                -14.542,
+                1.553,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                -11.186,
+                0.434,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                -7.158,
+                3.343,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                -11.186,
+                0.434,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                -14.542,
+                1.553,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                -11.186,
+                0.434,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": -29,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 5,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": -29,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": 5,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Lion/Right_hand": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                5.577,
+                -8.145,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                8.038,
+                -8.145,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": [
+                5.577,
+                -8.145,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                3.787,
+                -7.25,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                5.577,
+                -8.145,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                8.038,
+                -8.145,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                5.577,
+                -8.145,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                3.787,
+                -7.25,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                5.577,
+                -8.145,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 22,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": 0
+            },
+            {
+              "frame": 3.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": 22,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.45,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              }
+            },
+            {
+              "frame": 2.2,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.45,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              }
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              }
+            }
+          ]
+        }
+      },
+      "Lion/Head": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                1.936,
+                -6.386,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                3.726,
+                -6.834,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": [
+                1.936,
+                -6.386,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                -1.868,
+                -5.491,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                1.936,
+                -6.386,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                3.726,
+                -6.834,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                1.936,
+                -6.386,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                -1.868,
+                -5.491,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                1.936,
+                -6.386,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": -20,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 20,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": -20,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": 20,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.48,
+                "z": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.48,
+                "z": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.48,
+                "z": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.48,
+                "z": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              }
+            }
+          ]
+        }
+      },
+      "Lion/1": {
+        "comps": {},
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -1,
+                14,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                9,
+                13,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": [
+                -1,
+                14,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                -10,
+                11,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                -1,
+                14,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                9,
+                13,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                -1,
+                14,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                -10,
+                11,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                -1,
+                14,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5333333333333333,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.2,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.7333333333333334,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3.3,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3.8333333333333335,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              }
+            }
+          ]
+        }
+      },
+      "Lion/Gun": {
+        "comps": {},
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                22.255,
+                -10.569,
+                0
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                22.255,
+                -10.569,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                18.51,
+                -2.143,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                22.255,
+                -10.569,
+                0
+              ]
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                22.255,
+                -10.569,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                18.51,
+                -2.143,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                22.255,
+                -10.569,
+                0
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 25,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": 0
+            },
+            {
+              "frame": 3.2,
+              "value": 0,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": 25,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Lion/2": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5333333333333333,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.2,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.7333333333333334,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3.3,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0.5,
+                "y": 0.5,
+                "z": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 1,
+                "y": 1,
+                "z": 1
+              }
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                1.863,
+                10.57,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                7.638,
+                7.361,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1,
+              "value": [
+                1.863,
+                10.57,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                -6.8,
+                8.324,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 2.2,
+              "value": [
+                1.863,
+                10.57,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": [
+                7.638,
+                7.361,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 3.2,
+              "value": [
+                1.863,
+                10.57,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 3.8666666666666667,
+              "value": [
+                -6.8,
+                8.324,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 4.366666666666666,
+              "value": [
+                1.863,
+                10.57,
+                0
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,13 @@
+id	buffType	valueType	buffText	text
+主键，可以随便改	Buff类型	数值显示类型	默认Buff描述	默认Buff描述
+int	int	int	string	string
+1001	1	1	gkey_1488	增加可用xxx_1个自由组合套餐
+1002	2	2	gkey_1489	套餐收益额外增加xxx_1
+1003	3	3	gkey_1490	顾客来店间隔减少xxx_1秒
+1004	4	3	gkey_1491	收银时间减少xxx_1秒
+1005	5	1	gkey_1492	增加可解锁货架xxx_1个
+1006	6	1	gkey_1493	增加xxx_1个收银员上限
+1007	7	1	gkey_1494	货柜容量增加xxx_1
+1008	8	2	gkey_1495	金币收益增加xxx_1
+1009	9	2	gkey_1496	奖杯收益增加xxx_1
+1010	10	1	gkey_1497	顾客每次来店人数上限增加xxx_1人

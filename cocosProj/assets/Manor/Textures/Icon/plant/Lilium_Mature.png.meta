@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "d666eeeb-a0ed-4b4e-bc5c-618efb9c5fc9",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Lilium_Mature": {
+      "ver": "1.0.4",
+      "uuid": "c400467b-90f8-4de2-aebe-845ce86eb575",
+      "rawTextureUuid": "d666eeeb-a0ed-4b4e-bc5c-618efb9c5fc9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1.5,
+      "offsetY": -7.5,
+      "trimX": 44,
+      "trimY": 53,
+      "width": 109,
+      "height": 109,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

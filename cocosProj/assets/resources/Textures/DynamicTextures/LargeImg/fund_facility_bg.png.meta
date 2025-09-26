@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "9e586896-a976-4ce6-8a18-9275bed338a0",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1080,
+  "height": 701,
+  "platformSettings": {},
+  "subMetas": {
+    "fund_facility_bg": {
+      "ver": "1.0.4",
+      "uuid": "ceded0f3-e114-45e0-a4e5-d0299bcff948",
+      "rawTextureUuid": "9e586896-a976-4ce6-8a18-9275bed338a0",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 17,
+      "trimY": 0,
+      "width": 1046,
+      "height": 701,
+      "rawWidth": 1080,
+      "rawHeight": 701,
+      "borderTop": 386,
+      "borderBottom": 290,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "__type__": "cc.Material",
+  "_name": "breath",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "797bc710-fed5-4e22-9e03-ee30c00ce190"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "INPUT_IS_GAMMA": false,
+        "USE_TEXTURE": false,
+        "ENABLE_BREATH": true
+      },
+      "props": {
+        "lightColor": {
+          "__type__": "cc.Color",
+          "r": 5,
+          "g": 255,
+          "b": 0,
+          "a": 255
+        },
+        "brightness": 0.3
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+
+role_Chef.png
+size: 277,163
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: false
+  xy: 100, 5
+  size: 30, 36
+  orig: 30, 36
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: true
+  xy: 2, 5
+  size: 38, 53
+  orig: 38, 53
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 45
+  size: 72, 69
+  orig: 72, 69
+  offset: 0, 0
+  index: -1
+bread
+  rotate: false
+  xy: 170, 49
+  size: 58, 49
+  orig: 58, 49
+  offset: 0, 0
+  index: -1
+bread2
+  rotate: true
+  xy: 168, 8
+  size: 39, 55
+  orig: 39, 55
+  offset: 0, 0
+  index: -1
+cake
+  rotate: false
+  xy: 170, 100
+  size: 69, 61
+  orig: 71, 63
+  offset: 1, 1
+  index: -1
+cloth
+  rotate: false
+  xy: 2, 116
+  size: 85, 45
+  orig: 85, 45
+  offset: 0, 0
+  index: -1
+fornt_foot
+  rotate: false
+  xy: 134, 37
+  size: 32, 48
+  orig: 32, 48
+  offset: 0, 0
+  index: -1
+fornt_hand
+  rotate: false
+  xy: 241, 117
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+fornt_hand2
+  rotate: false
+  xy: 76, 43
+  size: 56, 42
+  orig: 56, 42
+  offset: 0, 0
+  index: -1
+hat
+  rotate: true
+  xy: 230, 4
+  size: 58, 42
+  orig: 58, 42
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 89, 87
+  size: 79, 74
+  orig: 79, 74
+  offset: 0, 0
+  index: -1
+saozi
+  rotate: false
+  xy: 241, 64
+  size: 32, 51
+  orig: 32, 51
+  offset: 0, 0
+  index: -1
+title
+  rotate: false
+  xy: 57, 2
+  size: 41, 39
+  orig: 41, 39
+  offset: 0, 0
+  index: -1

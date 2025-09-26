@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a027688f-4793-4164-8e88-15556d428e56",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "img_steelcatcoin": {
+      "ver": "1.0.4",
+      "uuid": "608ac293-9bc2-44b0-aa8a-84bdb1f2facb",
+      "rawTextureUuid": "a027688f-4793-4164-8e88-15556d428e56",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -4,
+      "offsetY": -7,
+      "trimX": 51,
+      "trimY": 61,
+      "width": 90,
+      "height": 92,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

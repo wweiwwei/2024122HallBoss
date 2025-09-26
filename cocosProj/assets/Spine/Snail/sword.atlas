@@ -1,0 +1,55 @@
+
+sword.png
+size: 197,210
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bag
+  rotate: false
+  xy: 2, 101
+  size: 121, 107
+  orig: 122, 107
+  offset: 1, 0
+  index: -1
+body
+  rotate: true
+  xy: 125, 53
+  size: 155, 70
+  orig: 155, 70
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 90, 46
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 20
+  size: 79, 86
+  orig: 79, 86
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 90, 60
+  size: 25, 17
+  orig: 26, 18
+  offset: 0, 1
+  index: -1
+mouth_2
+  rotate: false
+  xy: 90, 79
+  size: 30, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+qipao
+  rotate: false
+  xy: 104, 2
+  size: 57, 49
+  orig: 57, 49
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,35 @@
+id	next	back	tip	text	TriggerCondition	GuideEnd	pending	SaveData	CloseGuideWindow	HideGuide	Node	SpecialDeal	xOffset	yOffset	TipInBottom	UnBlock
+id	下一级引导id	回退任务id	引导文本	引导文本	触发条件	结束条件	等待	是否保存进度	该步骤之后关闭引导窗口	不显示引导	定位节点	特殊处理	水平偏移量	垂直偏移量	提示是否在下方	是否允许通过点击建筑打开建筑详情
+int	int	int	string	string	string[]	string[]	int	int	int	int	string	string	int	int	int	int
+1001	1002	1001	gkey_0690	点击按获得遗产	2|20001	4|SignTestment	0	1	1	1	Canvas/MissionWindow/Content/Testment/touchArea	OpenMissionWindow	0	0	0	0
+1002	1003	1002	gkey_0691	这个是原料加工厂，点击领取材料，用于后续产品的生产！	2|20028	3|30001	0	1	1	0	Canvas/GameScene/FacilityBubbleArea/110001		0	0	0	0
+1003	1004	1003	gkey_0692	这个是咖啡店，可将原料加工成各种咖啡进行售卖！	1|0	4|forceGuideAreaClick	0	1	1	0	Canvas/GameScene/Caves/120001	ClickEvent	0	0	0	0
+1004	1005	1004	gkey_0693	有顾客过来了，看看他的需求吧！	2|20007	4|HamsterOrderSumWindowOpen	0	0	1	0	Canvas/GameScene/RoleBubbleArea/bubble		0	0	0	0
+1005	1006	1004	gkey_0694	点击这里，可以快速前往生产界面，生产顾客需要的商品！	1|0	4|MakeWindowOpen	0	0	1	0	Canvas/HamsterOrderSumWindow/Content/Scroll/view/content/HamsterOrderSumItem/MakeBtn		0	0	0	0
+1006	1007	1006	gkey_0695	点击这里，开始制作！	1|0	5|31001	0	0	1	0	Canvas/MakeWindow/Content/ItemList/view/content/31001/bg		0	0	0	0
+1007	1008	1007	gkey_0696	再制作一个！	1|0	5|31001	0	1	1	0	Canvas/MakeWindow/Content/ItemList/view/content/31001/bg	CloseMakeWindow	0	0	0	0
+1008	1009	1008	gkey_0697	老板你现在已经熟悉了整个流程，点击领取任务奖励吧！	3|MakeWindowClose	1|220003	0	1	1	0	Canvas/MainUI/Bottom/Mission/missionDialog		-150	0	1	0
+1009	1010	1009	gkey_0698	老板等一下，这两个商品就快要完成了！	1|0	4|AllMakeComplete	0	1	0	0	Canvas/MainUI/Bottom/ManufactureListContainer/ManufactureList/ManufactureList	ForceWait	-100	0	0	0
+1010	1011	1010	gkey_0699	现在商品制作完成了，赶紧收获吧！	1|0	3|31001	0	1	1	0	Canvas/MainUI/Bottom/ManufactureListContainer/ManufactureList/ManufactureList/0		0	0	0	0
+1011	1012	1011	gkey_0700	还有这个！	1|0	3|31001	0	1	1	0	Canvas/MainUI/Bottom/ManufactureListContainer/ManufactureList/ManufactureList/1		0	0	0	0
+1012	1020	1012	gkey_0701	已经有了足够的咖啡豆，把它们交给顾客吧！	1|0	4|HamsterOrderSumWindowOpen	0	1	1	0	Canvas/GameScene/RoleBubbleArea/bubble		0	0	0	0
+1020	1021	1012	gkey_0702	点击这里，交付订单！	1|0	6|31001	0	0	1	0	Canvas/HamsterOrderSumWindow/Content/Scroll/view/content/HamsterOrderSumItem/DeliverBtn		0	0	0	0
+1021	1022	1022	gkey_0703	订单完成！我们快去领取任务奖励吧！	1|0	4|HamsterOrderSumWindowClose	0	0	1	0	Canvas/HamsterOrderSumWindow/Content/closeBtn		0	0	0	0
+1022	1033	1022	gkey_0704	点击领取任务奖励！	3|HamsterOrderSumWindowClose	1|220004	0	0	1	0	Canvas/MainUI/Bottom/Mission/missionDialog		-150	0	1	0
+1033	1031	1033	gkey_0705	升级原料加工厂可以获得更多原料哦！点击原料加工厂！	2|20009	4|FacilityDetailWindowOpen	0	0	1	0	Canvas/GameScene/Caves/110001		0	0	0	1
+1031	1032	1033	gkey_0706	点击“提升阶级”按钮	1|0	7|110001	0	1	1	0	Canvas/FacilityDetailWindow/Content/Bottom/UpgradeBtn		0	0	0	0
+1032	1014	1014	gkey_0707	点击关闭按钮退出	3|FacilityDetailWindowOpen	4|FacilityDetailWindowClose	1	0	1	0	Canvas/FacilityDetailWindow/Content/Top/closeBtn		0	0	1	1
+1013	-1	1013	gkey_0708	等待	1|0	4|NewKnowledgeAvailable	1	0	0	1	Canvas		0	0	0	1
+1014	1015	1014	gkey_0709	点击这里打开查看知识界面	1|0	4|MissionWindowOpen	0	0	1	0	Canvas/MainUI/Bottom/science/Txt	WaitOnlyGuideWindowCanOpen	0	0	0	0
+1015	1016	1014	gkey_0710	这个知识的学习条件已经满足了	1|0	4|MissionDetailWindowOpen	0	0	1	0	Canvas/MissionWindow/Content/Mission/main/Missions/RollView/view/content/Icons/190004		0	0	0	0
+1016	1023	1014	gkey_0711	点击这里消耗金币和奖杯学习知识	1|0	1|190004	0	1	1	0	Canvas/MissionDetailWindow/Content/Bg/main/Upgrade/UpgradeBtn		0	0	0	0
+1023	1025	1023	gkey_0708	等待	1|0	1|220005	1	0	0	1	Canvas		0	0	0	1
+1024	-1	1024	gkey_0712	学习知识之后奖杯不够了，我们再去完成地鼠订单吧！	1|0	4|HamsterOrderSumWindowOpen	0	0	1	0	Canvas/GameScene/RoleBubbleArea/bubble		0	0	0	0
+1025	1026	1025	gkey_0708	等待	1|0	4|NewKnowledgeAvailable	1	0	0	1	Canvas		0	0	0	1
+1026	1027	1025	gkey_0709	点击这里打开查看知识界面	1|0	4|MissionWindowOpen	0	0	0	0	Canvas/MainUI/Bottom/science/Txt	WaitOnlyGuideWindowCanOpen	0	0	0	0
+1027	1028	1026	gkey_0710	这个知识的学习条件已经满足了	1|0	4|MissionDetailWindowOpen	0	0	1	0	Canvas/MissionWindow/Content/Mission/main/Missions/RollView/view/content/Icons/190005		0	0	0	0
+1028	1029	1026	gkey_0711	点击这里消耗金币和奖杯学习知识	1|0	1|190005	0	1	1	0	Canvas/MissionDetailWindow/Content/Bg/main/Upgrade/UpgradeBtn		0	0	0	0
+1029	1017	1029	gkey_0713	点击这里打开建造界面，找到休息椅！	2|20011	4|FacilityWindowOpen	0	0	1	0	Canvas/MainUI/Bottom/BuildingBtn/Txt	WaitOnlyGuideWindowCanOpen	0	0	0	0
+1017	1018	1017	gkey_0708	等待	1|0	4|UpgradeAvailable	1	0	0	1	Canvas		0	0	0	1
+1018	1019	1018	gkey_0714	已经满足了晋升条件，点击这里查看	1|0	4|PersonalWindowOpenClicked	0	0	1	0	Canvas/MainUI/Top/Level	WaitOnlyGuideWindowCanOpen	0	0	1	0
+1019	-1	1018	gkey_0715	点击晋升	3|PersonalWindowOpen	4|UpgradeWindowOpen	0	1	1	0	Canvas/PersonalWindow/Content/bg/UpgradeBtn/BTN		0	0	0	0

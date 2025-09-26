@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "92b50949-9998-429a-bc54-df28cabc2b97",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 107,
+  "height": 107,
+  "platformSettings": {},
+  "subMetas": {
+    "Skill_nurse": {
+      "ver": "1.0.4",
+      "uuid": "dba8d79f-f894-4cf8-ba11-c5260165e6f0",
+      "rawTextureUuid": "92b50949-9998-429a-bc54-df28cabc2b97",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": -3.5,
+      "trimX": 10,
+      "trimY": 19,
+      "width": 89,
+      "height": 76,
+      "rawWidth": 107,
+      "rawHeight": 107,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

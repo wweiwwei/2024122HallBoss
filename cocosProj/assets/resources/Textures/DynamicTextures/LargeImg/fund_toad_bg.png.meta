@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "22949042-7339-4d36-a369-a8c3c7b886e3",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1080,
+  "height": 701,
+  "platformSettings": {},
+  "subMetas": {
+    "fund_toad_bg": {
+      "ver": "1.0.4",
+      "uuid": "4540b0e6-92c6-44ec-976b-d1c43f459edd",
+      "rawTextureUuid": "22949042-7339-4d36-a369-a8c3c7b886e3",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 29,
+      "trimX": 6,
+      "trimY": 0,
+      "width": 1068,
+      "height": 643,
+      "rawWidth": 1080,
+      "rawHeight": 701,
+      "borderTop": 351,
+      "borderBottom": 210,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

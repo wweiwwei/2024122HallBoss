@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "56a86f8c-aa31-4030-b5d6-b8713bf112b9",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 289,
+  "height": 216,
+  "platformSettings": {},
+  "subMetas": {
+    "MoonRabbit_DayTimeScene": {
+      "ver": "1.0.4",
+      "uuid": "0c6eec3e-e5bf-4954-87db-61c4af8cee73",
+      "rawTextureUuid": "56a86f8c-aa31-4030-b5d6-b8713bf112b9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 289,
+      "height": 216,
+      "rawWidth": 289,
+      "rawHeight": 216,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a10ddc77-5e37-4251-9ac0-0db2be309ab8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Matthiola_Mature": {
+      "ver": "1.0.4",
+      "uuid": "f50fa87b-e8d9-429c-b5c0-3c060ba08058",
+      "rawTextureUuid": "a10ddc77-5e37-4251-9ac0-0db2be309ab8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -10.5,
+      "trimX": 43,
+      "trimY": 59,
+      "width": 115,
+      "height": 103,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,11 @@
+id	tip	target	triggerEvent	triggerPredicate	effectTarget	skillEffect	expireType	expireEventTarget	expireEvent	expireRound	dispelImmune
+ID	备注	目标	标记效果触发事件	标记效果触发条件	标记效果目标	标记效果	过期方式	过期事件目标	过期事件类型	过期回合数	免疫驱散
+int	string	string	string[]	string	string	string[]	string	string	string	int	int
+9001	测试18 入场时标记当前敌人，杀死被标记对象后回复5000点生命值	target	target|quit	ok	launcher	recover|9005	event	target	quit		0
+9002	测试22 入场时给敌方附加持续伤害标记，每回合开始损失1000点生命值，持续10回合(实际造成5次伤害)	target	target|roundBegin	ok	target	damage|9006	round			10	0
+9003	测试31 生命值低于90%时，给自身附加一个持续恢复标记，每回合开始时恢复1000点生命值，只能触发一次	target	target|roundBegin	ok	target	recover|9006	event	target	quit		0
+9004	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到50%的生命值恢复，只能触发一次	target	target|afterBeDamaged	{"base":[{"kind":"maxCount","param":[1]}],"special":{"target":"target","process":[],"quantifier":{"kind":"all","param":"hpr<0.3"}}}	target	recover|9007	event	target	quit		0
+9005	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到50%的生命值恢复，只能触发一次	target	target|afterBeDamaged	{"base":[{"kind":"maxCount","param":[1]}],"special":{"target":"target","process":[],"quantifier":{"kind":"all","param":"hpr<0.3"}}}	target	recover|90071	event	target	quit		0
+9006	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到50%的生命值恢复，只能触发一次	target	target|afterBeDamaged	{"base":[{"kind":"maxCount","param":[1]}],"special":{"target":"target","process":[],"quantifier":{"kind":"all","param":"hpr<0.3"}}}	target	recover|90072	event	target	quit		0
+9007	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到50%的生命值恢复，只能触发一次	target	target|afterBeDamaged	{"base":[{"kind":"maxCount","param":[1]}],"special":{"target":"target","process":[],"quantifier":{"kind":"all","param":"hpr<0.3"}}}	target	recover|90073	event	target	quit		0
+9008	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到50%的生命值恢复，只能触发一次	target	target|afterBeDamaged	{"base":[{"kind":"maxCount","param":[1]}],"special":{"target":"target","process":[],"quantifier":{"kind":"all","param":"hpr<0.3"}}}	target	recover|90074	event	target	quit		0

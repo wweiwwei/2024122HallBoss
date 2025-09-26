@@ -1,0 +1,62 @@
+
+Enemy_06.png
+size: 146,162
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hair
+  rotate: true
+  xy: 82, 2
+  size: 34, 57
+  orig: 34, 57
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 95, 64
+  size: 40, 39
+  orig: 40, 39
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 94
+  size: 91, 66
+  orig: 91, 66
+  offset: 0, 0
+  index: -1
+foot
+  rotate: false
+  xy: 2, 12
+  size: 38, 20
+  orig: 38, 20
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 95, 105
+  size: 49, 55
+  orig: 49, 55
+  offset: 0, 0
+  index: -1
+hand
+  rotate: true
+  xy: 42, 5
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 82, 38
+  size: 58, 24
+  orig: 58, 24
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 34
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1

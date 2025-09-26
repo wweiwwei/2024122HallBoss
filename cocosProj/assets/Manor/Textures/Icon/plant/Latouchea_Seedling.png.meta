@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "f3f1bb59-1ba1-4123-b729-a09a8b1c25e5",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Latouchea_Seedling": {
+      "ver": "1.0.4",
+      "uuid": "4a6c1dac-dcd5-4524-8e31-6eded410f6d0",
+      "rawTextureUuid": "f3f1bb59-1ba1-4123-b729-a09a8b1c25e5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -9,
+      "offsetY": -10,
+      "trimX": 59,
+      "trimY": 58,
+      "width": 64,
+      "height": 104,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

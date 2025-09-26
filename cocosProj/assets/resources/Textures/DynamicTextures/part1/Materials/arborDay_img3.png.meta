@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "14ba0f68-cf59-494f-a1dc-187b91d38552",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "arborDay_img3": {
+      "ver": "1.0.4",
+      "uuid": "dd26a931-4439-433f-8c41-a07eeb63447f",
+      "rawTextureUuid": "14ba0f68-cf59-494f-a1dc-187b91d38552",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -6,
+      "offsetY": -5,
+      "trimX": 50,
+      "trimY": 51,
+      "width": 88,
+      "height": 108,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

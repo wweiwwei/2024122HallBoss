@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "1e222b25-a4aa-42db-b745-dd9824d168ce",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 137,
+  "height": 73,
+  "platformSettings": {},
+  "subMetas": {
+    "img_Battleman_Crit": {
+      "ver": "1.0.4",
+      "uuid": "ce82621b-f5e4-49ba-bd8e-ce9775e12c1f",
+      "rawTextureUuid": "1e222b25-a4aa-42db-b745-dd9824d168ce",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": -0.5,
+      "trimX": 16,
+      "trimY": 5,
+      "width": 107,
+      "height": 64,
+      "rawWidth": 137,
+      "rawHeight": 73,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

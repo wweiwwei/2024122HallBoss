@@ -1,0 +1,93 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "SignInListItem7_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 6,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "edgelight": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5,
+              "value": 35,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3,
+              "value": 255
+            },
+            {
+              "frame": 4.5,
+              "value": 35,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 6,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "mask/img_signin_flash": {
+        "props": {
+          "position": [
+            {
+              "frame": 3,
+              "value": [
+                -431.355,
+                0,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 6,
+              "value": [
+                406.04,
+                0,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 3,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 2.092,
+                "y": 1.2
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.16,
+                "y": 1.2
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 99
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,69 @@
+
+role_swimming.png
+size: 191,139
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: true
+  xy: 164, 8
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 141, 60
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 5
+  size: 90, 132
+  orig: 90, 132
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: true
+  xy: 94, 32
+  size: 105, 45
+  orig: 105, 45
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 94, 3
+  size: 45, 27
+  orig: 45, 27
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 141, 33
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: false
+  xy: 141, 96
+  size: 28, 41
+  orig: 28, 41
+  offset: 0, 0
+  index: -1
+leg
+  rotate: false
+  xy: 171, 101
+  size: 18, 36
+  orig: 18, 36
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 141, 2
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1

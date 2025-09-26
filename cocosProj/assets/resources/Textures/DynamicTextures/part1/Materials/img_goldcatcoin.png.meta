@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "5787fd0b-306a-49af-9f14-17f22dc73f46",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "img_goldcatcoin": {
+      "ver": "1.0.4",
+      "uuid": "388004d5-f2da-466d-a69a-d82c25301175",
+      "rawTextureUuid": "5787fd0b-306a-49af-9f14-17f22dc73f46",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -4,
+      "offsetY": -7,
+      "trimX": 51,
+      "trimY": 61,
+      "width": 90,
+      "height": 92,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

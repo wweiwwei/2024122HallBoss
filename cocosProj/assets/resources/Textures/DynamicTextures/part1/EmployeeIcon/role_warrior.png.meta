@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "4e52e23b-872e-4c54-9dae-495da0047120",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 150,
+  "height": 150,
+  "platformSettings": {},
+  "subMetas": {
+    "role_warrior": {
+      "ver": "1.0.4",
+      "uuid": "475efc76-ae2c-4109-8b1b-d59e9cc87f20",
+      "rawTextureUuid": "4e52e23b-872e-4c54-9dae-495da0047120",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 13,
+      "trimY": 0,
+      "width": 124,
+      "height": 150,
+      "rawWidth": 150,
+      "rawHeight": 150,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

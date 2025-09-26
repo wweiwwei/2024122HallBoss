@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "f4558b45-7e17-4c80-b59b-dc258bafdd32",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 140,
+  "height": 73,
+  "platformSettings": {},
+  "subMetas": {
+    "img_Battleman_Injury": {
+      "ver": "1.0.4",
+      "uuid": "920f0f88-3050-487c-ad65-8c050f35f5a1",
+      "rawTextureUuid": "f4558b45-7e17-4c80-b59b-dc258bafdd32",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -1.5,
+      "trimX": 1,
+      "trimY": 10,
+      "width": 139,
+      "height": 56,
+      "rawWidth": 140,
+      "rawHeight": 73,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

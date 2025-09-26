@@ -1,0 +1,97 @@
+
+role_maid.png
+size: 133,259
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: false
+  xy: 2, 2
+  size: 33, 45
+  orig: 33, 45
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 69, 63
+  size: 57, 61
+  orig: 57, 61
+  offset: 0, 0
+  index: -1
+cloth1
+  rotate: false
+  xy: 2, 49
+  size: 61, 34
+  orig: 61, 34
+  offset: 0, 0
+  index: -1
+cloth2
+  rotate: false
+  xy: 2, 85
+  size: 65, 42
+  orig: 65, 42
+  offset: 0, 0
+  index: -1
+cloth3
+  rotate: true
+  xy: 78, 122
+  size: 69, 46
+  orig: 69, 46
+  offset: 0, 0
+  index: -1
+foot_1
+  rotate: true
+  xy: 69, 35
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: true
+  xy: 69, 8
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 81, 193
+  size: 29, 49
+  orig: 29, 49
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 129
+  size: 74, 64
+  orig: 74, 64
+  offset: 0, 0
+  index: -1
+head2
+  rotate: false
+  xy: 2, 195
+  size: 77, 62
+  orig: 77, 62
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: false
+  xy: 105, 27
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: false
+  xy: 37, 8
+  size: 30, 39
+  orig: 30, 39
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 81, 224
+  size: 50, 33
+  orig: 50, 33
+  offset: 0, 0
+  index: -1

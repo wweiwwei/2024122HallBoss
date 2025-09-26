@@ -1,0 +1,486 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Diamondgift_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.1666666666666665,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "img_main_btn_diamonbottle": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.92,
+                "y": 1.208
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.7,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": -40
+            },
+            {
+              "frame": 0.2,
+              "value": -40,
+              "curve": [
+                0.000909090909090922,
+                0.5881818181818181,
+                0.40727272727272723,
+                0.9954545454545455
+              ]
+            },
+            {
+              "frame": 0.5666666666666667,
+              "value": -30.88,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.7,
+              "value": -40
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": -40
+            }
+          ]
+        }
+      },
+      "img_main_btn_diamon3": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": -34,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.23333333333333334,
+              "value": -39.68,
+              "curve": [
+                0.005454545454545467,
+                0.7927272727272727,
+                0.29818181818181816,
+                1
+              ]
+            },
+            {
+              "frame": 0.7666666666666667,
+              "value": 62.514,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.9,
+              "value": -39.68,
+              "curve": [
+                0.005454545454545467,
+                0.5881818181818181,
+                0.4118181818181818,
+                1
+              ]
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": -27.996,
+              "curve": [
+                0.4,
+                0,
+                1,
+                0.3136363636363636
+              ]
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": -34
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.23333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.7666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.92,
+                "y": 1.208
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.12,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.968,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "img_main_btn_diamon1": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.92,
+                "y": 1.208
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.7666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.968,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": -35
+            },
+            {
+              "frame": 0.2,
+              "value": -35,
+              "curve": [
+                0.005454545454545467,
+                0.5836363636363637,
+                0.3936363636363636,
+                0.9954545454545455
+              ]
+            },
+            {
+              "frame": 0.6333333333333333,
+              "value": -20.326,
+              "curve": [
+                0.4,
+                0,
+                1,
+                0.6045454545454545
+              ]
+            },
+            {
+              "frame": 0.7666666666666667,
+              "value": -35,
+              "curve": [
+                -0.0036363636363636234,
+                0.5972727272727273,
+                0.4027272727272727,
+                1.0045454545454546
+              ]
+            },
+            {
+              "frame": 0.9333333333333333,
+              "value": -30.266,
+              "curve": [
+                0.4,
+                0,
+                0.9954545454545455,
+                0.5818181818181818
+              ]
+            },
+            {
+              "frame": 1.1,
+              "value": -35
+            }
+          ]
+        }
+      },
+      "img_main_btn_diamon2": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.92,
+                "y": 1.208
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.914
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.968,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": -20,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.2,
+              "value": -22.84,
+              "curve": [
+                0.000909090909090922,
+                0.5881818181818181,
+                0.39818181818181814,
+                1
+              ]
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 10.243,
+              "curve": [
+                0.5772727272727273,
+                0.004545454545454519,
+                1,
+                0.30000000000000004
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": -24.26,
+              "curve": [
+                0.010000000000000012,
+                0.5881818181818181,
+                0.58,
+                1
+              ]
+            },
+            {
+              "frame": 0.9666666666666667,
+              "value": -18.106,
+              "curve": [
+                0.4,
+                0,
+                0.9954545454545455,
+                0.5772727272727273
+              ]
+            },
+            {
+              "frame": 1.1,
+              "value": -20
+            }
+          ]
+        }
+      },
+      "img_mission_tips": {
+        "props": {
+          "scale": [
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": 0
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.64,
+                "y": 1.64
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 1.5,
+              "value": 255,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "img_mission_tips 2": {
+        "props": {
+          "scale": [
+            {
+              "frame": 1.1666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": 0
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.64,
+                "y": 1.64
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 1.6666666666666667,
+              "value": 255,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

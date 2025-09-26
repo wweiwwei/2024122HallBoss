@@ -1,0 +1,76 @@
+
+role_adventure.png
+size: 336,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: true
+  xy: 194, 4
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 300, 58
+  size: 34, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 2, 2
+  size: 90, 132
+  orig: 90, 132
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: false
+  xy: 136, 29
+  size: 81, 63
+  orig: 81, 77
+  offset: 0, 0
+  index: -1
+eye
+  rotate: true
+  xy: 300, 11
+  size: 45, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 136, 2
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 219, 3
+  size: 28, 39
+  orig: 28, 39
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 219, 33
+  size: 79, 59
+  orig: 79, 59
+  offset: 0, 0
+  index: -1
+leg
+  rotate: true
+  xy: 260, 13
+  size: 18, 36
+  orig: 18, 36
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 163, 6
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1

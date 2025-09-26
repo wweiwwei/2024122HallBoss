@@ -1,0 +1,83 @@
+
+role_kappa.png
+size: 241,137
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back
+  rotate: true
+  xy: 108, 39
+  size: 35, 61
+  orig: 35, 61
+  offset: 0, 0
+  index: -1
+back_foot
+  rotate: false
+  xy: 81, 2
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: true
+  xy: 116, 12
+  size: 25, 48
+  orig: 25, 48
+  offset: 0, 0
+  index: -1
+back_leg
+  rotate: false
+  xy: 171, 17
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 108, 76
+  size: 62, 59
+  orig: 62, 59
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 206, 17
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 172, 78
+  size: 30, 52
+  orig: 30, 52
+  offset: 0, 0
+  index: -1
+front_leg
+  rotate: false
+  xy: 172, 47
+  size: 39, 29
+  orig: 39, 29
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 172, 110
+  size: 67, 25
+  orig: 67, 25
+  offset: 0, 0
+  index: -1
+hair2
+  rotate: true
+  xy: 2, 2
+  size: 28, 77
+  orig: 28, 77
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 32
+  size: 104, 103
+  orig: 104, 103
+  offset: 0, 0
+  index: -1

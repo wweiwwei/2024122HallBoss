@@ -1,0 +1,13 @@
+id	jobType	name	text	img
+主键，不可修改	职业类型	科技名称	科技名称	图片资源
+int	int	string	string	string
+11001	1	gkey_1498	货架数量	Upgrade_shelves
+11002	1	gkey_1499	收银数量	Upgrade_cashier
+11003	1	gkey_1500	商品数量	Upgrade_amount
+11004	2	gkey_1501	金币加成	Upgrade_coin
+11005	2	gkey_1502	奖杯加成	Upgrade_trophy
+11006	3	gkey_1503	菜的类型	Upgrade_type
+11007	3	gkey_1504	套餐等级上限	Upgrade_combo
+11008	4	gkey_1505	收银时间	Upgrade_cashtime
+11009	4	gkey_1506	进店间隔	Upgrade_guesttime
+11010	2	gkey_1507	进店人数	Upgrade_people

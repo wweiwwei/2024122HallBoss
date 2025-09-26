@@ -1,0 +1,55 @@
+
+recruit_SK.png
+size: 897,237
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: true
+  xy: 717, 82
+  size: 153, 178
+  orig: 153, 178
+  offset: 0, 0
+  index: -1
+bell
+  rotate: true
+  xy: 604, 10
+  size: 59, 107
+  orig: 59, 107
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 261, 69
+  size: 266, 166
+  orig: 266, 166
+  offset: 0, 0
+  index: -1
+fornt_hand
+  rotate: true
+  xy: 529, 71
+  size: 164, 186
+  orig: 164, 186
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 5
+  size: 257, 230
+  orig: 258, 230
+  offset: 0, 0
+  index: -1
+img_Recruit_mask
+  rotate: false
+  xy: 261, 5
+  size: 341, 62
+  orig: 341, 62
+  offset: 0, 0
+  index: -1
+img_Recruit_star
+  rotate: true
+  xy: 717, 2
+  size: 78, 74
+  orig: 80, 77
+  offset: 1, 1
+  index: -1

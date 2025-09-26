@@ -1,0 +1,89 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "CleanEffect_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.6,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "img_main_saoba": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.43333333333333335,
+              "value": 255
+            },
+            {
+              "frame": 0.6,
+              "value": 0
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": -20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.1,
+              "value": 20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": -20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3,
+              "value": 20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.4,
+              "value": -20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5,
+              "value": 20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6,
+              "value": -20
+            }
+          ]
+        }
+      },
+      "Smoke_Particle": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 50
+              },
+              {
+                "frame": 0.4,
+                "value": 50
+              },
+              {
+                "frame": 0.5,
+                "value": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

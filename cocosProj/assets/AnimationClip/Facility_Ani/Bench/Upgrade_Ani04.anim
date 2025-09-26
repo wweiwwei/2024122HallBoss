@@ -1,0 +1,227 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Upgrade_Ani04",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.8333333333333335,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "UpGrade/Smoke_Particle": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 200
+              },
+              {
+                "frame": 1.1666666666666667,
+                "value": 200
+              },
+              {
+                "frame": 1.2,
+                "value": 0
+              }
+            ]
+          }
+        },
+        "props": {}
+      },
+      "UpGrade/Smoke_Particle2": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 200
+              },
+              {
+                "frame": 1.1666666666666667,
+                "value": 200
+              },
+              {
+                "frame": 1.2,
+                "value": 0
+              }
+            ]
+          }
+        },
+        "props": {}
+      },
+      "UpGrade/Trail_Particle": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 0
+              },
+              {
+                "frame": 1.7333333333333334,
+                "value": 0
+              },
+              {
+                "frame": 1.7666666666666666,
+                "value": 400
+              },
+              {
+                "frame": 2.5,
+                "value": 400
+              },
+              {
+                "frame": 2.8333333333333335,
+                "value": 0
+              }
+            ]
+          }
+        },
+        "props": {}
+      },
+      "UpGrade/Trail_Particle2": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 0
+              },
+              {
+                "frame": 1.7333333333333334,
+                "value": 0
+              },
+              {
+                "frame": 1.7666666666666666,
+                "value": 400
+              },
+              {
+                "frame": 2.5,
+                "value": 400
+              },
+              {
+                "frame": 2.8333333333333335,
+                "value": 0
+              }
+            ]
+          }
+        },
+        "props": {}
+      },
+      "UpGrade": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            }
+          ]
+        }
+      },
+      "UpGrade/Smoke_Particle4": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 200
+              },
+              {
+                "frame": 1.1666666666666667,
+                "value": 200
+              },
+              {
+                "frame": 1.2,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "UpGrade/Smoke_Particle3": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 200
+              },
+              {
+                "frame": 1.1666666666666667,
+                "value": 200
+              },
+              {
+                "frame": 1.2,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "UpGrade/Trail_Particle3": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 0
+              },
+              {
+                "frame": 1.7333333333333334,
+                "value": 0
+              },
+              {
+                "frame": 1.7666666666666666,
+                "value": 400
+              },
+              {
+                "frame": 2.5,
+                "value": 400
+              },
+              {
+                "frame": 2.8333333333333335,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "UpGrade/Trail_Particle4": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0,
+                "value": 0
+              },
+              {
+                "frame": 1.7333333333333334,
+                "value": 0
+              },
+              {
+                "frame": 1.7666666666666666,
+                "value": 400
+              },
+              {
+                "frame": 2.5,
+                "value": 400
+              },
+              {
+                "frame": 2.8333333333333335,
+                "value": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "frame": 2.6666666666666665,
+      "func": "playNormal",
+      "params": []
+    }
+  ]
+}

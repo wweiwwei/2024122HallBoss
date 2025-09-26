@@ -1,0 +1,8 @@
+id	section	facilityCapacity	exploreProduce	facilityCrit	makeCrit	exploreProbability	facilityTimeReduce	makeTimeReduce	exploreTimeReduce
+Id	分段点	材料建筑最大容量	探险收获	材料建筑双倍产出	生产建筑双倍产出	探险特殊道具获取概率	材料生产效率	食物制作时间减少	探险耗时
+int	int	int	int	int	int	int	int	int	int
+1001	0	65	10	10	10	10	80	20	12
+1002	300	30	5	5	5	5	40	10	6
+1003	400	15	2	2	2	2	20	5	3
+1004	500	7	1	1	1	1	10	2	1
+1005	845	0	0	0	0	0	0	0	0

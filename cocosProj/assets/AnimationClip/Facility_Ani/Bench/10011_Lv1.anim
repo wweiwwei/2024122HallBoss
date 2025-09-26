@@ -1,0 +1,287 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "10011_Lv1",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.6,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "G_1": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.86
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -23,
+                -41,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                -20.093,
+                -41,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                -23,
+                -41,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "G_2": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                16,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                14,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                16,
+                -43,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1.1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "G_3": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                50,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                50,
+                -44,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                50,
+                -43,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.86
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "G_4": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -43,
+                -44,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                -45,
+                -43.263,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                -43,
+                -44,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1.06
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "G_leaf": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.024,
+                "y": 0.912
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

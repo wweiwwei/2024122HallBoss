@@ -1,0 +1,711 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "BirdLoop_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.36666666666666664,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "01/Bird_01/bird01_left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "01/Bird_01/bird01_right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": -20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "01/Bird_02/Bird02_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -30.00000000000002
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": -75
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -30.00000000000002
+            }
+          ]
+        }
+      },
+      "01/Bird_02/Bird02_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 42.00000000000003
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 105
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 42.00000000000003
+            }
+          ]
+        }
+      },
+      "01/Bird_03/Bird03_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 68
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 85
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 68
+            }
+          ]
+        }
+      },
+      "01/Bird_03/Bird03_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -60.00000000000001
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -75
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -60.00000000000001
+            }
+          ]
+        }
+      },
+      "01/Bird_04/Bird04_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -80,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -80
+            }
+          ]
+        }
+      },
+      "01/Bird_04/Bird04_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 80,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 80
+            }
+          ]
+        }
+      },
+      "01/Bird_05/Bird05_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -12.499999999999996
+            },
+            {
+              "frame": 0.1,
+              "value": -25
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -12.499999999999996
+            }
+          ]
+        }
+      },
+      "01/Bird_05/Bird05_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 12.499999999999996
+            },
+            {
+              "frame": 0.1,
+              "value": 25
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 12.499999999999996
+            }
+          ]
+        }
+      },
+      "01/Bird_06/Bird06_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 1.9444444444444433
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 105
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 1.9444444444444433
+            }
+          ]
+        }
+      },
+      "01/Bird_06/Bird06_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -1.5925925925925917
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -86
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -1.5925925925925917
+            }
+          ]
+        }
+      },
+      "01/Bird_07/Bird07_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 95.2037037037037
+            },
+            {
+              "frame": 0.03333333333333333,
+              "value": 97
+            },
+            {
+              "frame": 0.2,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 95.2037037037037
+            }
+          ]
+        }
+      },
+      "01/Bird_07/Bird07_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -107.96296296296295
+            },
+            {
+              "frame": 0.03333333333333333,
+              "value": -110
+            },
+            {
+              "frame": 0.2,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -107.96296296296295
+            }
+          ]
+        }
+      },
+      "01/Bird_08/Bird08_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -41.99999999999999
+            },
+            {
+              "frame": 0.1,
+              "value": 0
+            },
+            {
+              "frame": 0.3,
+              "value": -70
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -41.99999999999999
+            }
+          ]
+        }
+      },
+      "01/Bird_08/Bird08_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 50.39999999999999
+            },
+            {
+              "frame": 0.1,
+              "value": 0
+            },
+            {
+              "frame": 0.3,
+              "value": 84
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 50.39999999999999
+            }
+          ]
+        }
+      },
+      "02/Bird_01/bird01_left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "02/Bird_01/bird01_right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": -20,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "02/Bird_02/Bird02_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -30.00000000000002
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": -75
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -30.00000000000002
+            }
+          ]
+        }
+      },
+      "02/Bird_02/Bird02_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 42.00000000000003
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 105
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 42.00000000000003
+            }
+          ]
+        }
+      },
+      "02/Bird_03/Bird03_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 68
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 85
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 68
+            }
+          ]
+        }
+      },
+      "02/Bird_03/Bird03_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -60.00000000000001
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -75
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -60.00000000000001
+            }
+          ]
+        }
+      },
+      "02/Bird_04/Bird04_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 80,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 80
+            }
+          ]
+        }
+      },
+      "02/Bird_04/Bird04_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -80,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -80
+            }
+          ]
+        }
+      },
+      "02/Bird_05/Bird05_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -12.499999999999996
+            },
+            {
+              "frame": 0.1,
+              "value": -25
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -12.499999999999996
+            }
+          ]
+        }
+      },
+      "02/Bird_05/Bird05_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 12.499999999999996
+            },
+            {
+              "frame": 0.1,
+              "value": 25
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 12.499999999999996
+            }
+          ]
+        }
+      },
+      "02/Bird_06/Bird06_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 1.9444444444444433
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 105
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 1.9444444444444433
+            }
+          ]
+        }
+      },
+      "02/Bird_06/Bird06_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -1.5925925925925917
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -86
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -1.5925925925925917
+            }
+          ]
+        }
+      },
+      "02/Bird_07/Bird07_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 95.2037037037037
+            },
+            {
+              "frame": 0.03333333333333333,
+              "value": 97
+            },
+            {
+              "frame": 0.2,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 95.2037037037037
+            }
+          ]
+        }
+      },
+      "02/Bird_07/Bird07_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -107.96296296296295
+            },
+            {
+              "frame": 0.03333333333333333,
+              "value": -110
+            },
+            {
+              "frame": 0.2,
+              "value": 0
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -107.96296296296295
+            }
+          ]
+        }
+      },
+      "02/Bird_08/Bird08_Right": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -41.99999999999999
+            },
+            {
+              "frame": 0.1,
+              "value": 0
+            },
+            {
+              "frame": 0.3,
+              "value": -70
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": -41.99999999999999
+            }
+          ]
+        }
+      },
+      "02/Bird_08/Bird08_Left": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 50.39999999999999
+            },
+            {
+              "frame": 0.1,
+              "value": 0
+            },
+            {
+              "frame": 0.3,
+              "value": 84
+            },
+            {
+              "frame": 0.36666666666666664,
+              "value": 50.39999999999999
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

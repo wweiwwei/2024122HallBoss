@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "025bc092-30b3-4a63-aef3-def5fdd6b279",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 130,
+  "height": 130,
+  "platformSettings": {},
+  "subMetas": {
+    "img_petLand": {
+      "ver": "1.0.4",
+      "uuid": "d825839a-1621-4cc0-9562-d00d993920b1",
+      "rawTextureUuid": "025bc092-30b3-4a63-aef3-def5fdd6b279",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 15,
+      "width": 130,
+      "height": 100,
+      "rawWidth": 130,
+      "rawHeight": 130,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "ca433fd8-d761-4574-9253-3e01dc4f7830",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 336,
+  "height": 94,
+  "platformSettings": {},
+  "subMetas": {
+    "role_adventure": {
+      "ver": "1.0.4",
+      "uuid": "7dfc0feb-d76b-471e-b8e4-358ac7f6e774",
+      "rawTextureUuid": "ca433fd8-d761-4574-9253-3e01dc4f7830",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 332,
+      "height": 90,
+      "rawWidth": 336,
+      "rawHeight": 94,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

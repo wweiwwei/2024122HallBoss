@@ -1,0 +1,12 @@
+id	DemandType	StartRequire	Step	Require	ExtraRequire	Description	text	RewardCount	TargetId
+Id	需求类型	初始任务数量	步长（成长）	任务需求数量	需求额外参数	任务描述	任务描述	奖励数量	任务条件关联Id(没用到，但别删)
+int	int	int	int[]	int	int[]	string	string	int[]	int
+8002	7	5	14|1	100		gkey_0003	完成地鼠订单xxx_1次	71001|1	
+8003	8	15	15|15	15		gkey_0004	完成老板订单xxx_1次	71003|1	
+8004	9	1	3|1	3		gkey_0005	完成蜗牛订单xxx_1次	71002|1	
+8005	54	50	20|10	1000		gkey_0734	杂货铺卖出食物xxx_1个	71001|1	
+8006	10	10	15|15	10		gkey_0006	探险xxx_1次	71002|1	
+8007	15	180	15|15	180		gkey_0007	古井挖矿xxx_1次	71003|1	
+8008	38	3	15|15	3		gkey_0008	完成咸鱼之王任务xxx_1次	71003|1	
+8009	42	20	15|15	20		gkey_0009	击退外敌入侵xxx_1次	71004|1	
+8010	47	20	15|15	20		gkey_0739	竞技场挑战xxx_1次	71004|1	

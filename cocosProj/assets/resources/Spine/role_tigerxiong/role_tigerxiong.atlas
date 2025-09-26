@@ -1,0 +1,132 @@
+
+role_tigerxiong.png
+size: 235,254
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: false
+  xy: 61, 9
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 160, 2
+  size: 36, 56
+  orig: 36, 56
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 98
+  size: 73, 59
+  orig: 73, 59
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: true
+  xy: 2, 6
+  size: 77, 57
+  orig: 77, 57
+  offset: 0, 0
+  index: -1
+flash
+  rotate: false
+  xy: 2, 159
+  size: 94, 93
+  orig: 96, 95
+  offset: 1, 1
+  index: -1
+flash2
+  rotate: true
+  xy: 224, 168
+  size: 30, 6
+  orig: 31, 6
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 61, 48
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 97, 47
+  size: 36, 61
+  orig: 36, 61
+  offset: 0, 0
+  index: -1
+fu
+  rotate: false
+  xy: 182, 200
+  size: 51, 52
+  orig: 52, 52
+  offset: 1, 0
+  index: -1
+hamburger_emi
+  rotate: true
+  xy: 98, 85
+  size: 83, 67
+  orig: 85, 68
+  offset: 1, 0
+  index: -1
+hat
+  rotate: false
+  xy: 198, 35
+  size: 33, 23
+  orig: 33, 23
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 167, 60
+  size: 79, 66
+  orig: 79, 66
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: true
+  xy: 137, 21
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+quan
+  rotate: false
+  xy: 98, 170
+  size: 82, 82
+  orig: 84, 84
+  offset: 1, 1
+  index: -1
+right_ear
+  rotate: true
+  xy: 198, 8
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 167, 155
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 93, 2
+  size: 42, 43
+  orig: 42, 43
+  offset: 0, 0
+  index: -1
+yuanbao
+  rotate: true
+  xy: 182, 141
+  size: 57, 40
+  orig: 57, 40
+  offset: 0, 0
+  index: -1

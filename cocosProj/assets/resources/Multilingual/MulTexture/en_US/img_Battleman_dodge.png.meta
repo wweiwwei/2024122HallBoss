@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "a6250a77-7ddf-46cf-b16f-1e99ee0776c0",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 142,
+  "height": 74,
+  "platformSettings": {},
+  "subMetas": {
+    "img_Battleman_dodge": {
+      "ver": "1.0.4",
+      "uuid": "d5e602b8-318f-47a1-9633-faffefbc9c10",
+      "rawTextureUuid": "a6250a77-7ddf-46cf-b16f-1e99ee0776c0",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 1,
+      "trimX": 0,
+      "trimY": 21,
+      "width": 141,
+      "height": 30,
+      "rawWidth": 142,
+      "rawHeight": 74,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

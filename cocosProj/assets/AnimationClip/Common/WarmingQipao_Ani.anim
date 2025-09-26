@@ -1,0 +1,68 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "WarmingQipao_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.6666666666666666,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "img_common_warming_qipao/img_common_warming": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.3,
+                "y": 1.3
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            }
+          ]
+        }
+      },
+      "img_common_warming_qipao": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 23,
+              "curve": "linear"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 24,
+              "curve": "linear"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 23
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

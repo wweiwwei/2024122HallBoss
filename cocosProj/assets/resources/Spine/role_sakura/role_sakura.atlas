@@ -1,0 +1,83 @@
+
+role_sakura.png
+size: 86,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: true
+  xy: 2, 2
+  size: 33, 44
+  orig: 33, 44
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 2, 143
+  size: 59, 63
+  orig: 59, 63
+  offset: 0, 0
+  index: -1
+cloth1
+  rotate: false
+  xy: 2, 37
+  size: 45, 34
+  orig: 45, 34
+  offset: 0, 0
+  index: -1
+cloth3
+  rotate: false
+  xy: 2, 204
+  size: 74, 37
+  orig: 74, 37
+  offset: 0, 0
+  index: -1
+foot_1
+  rotate: false
+  xy: 57, 105
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: true
+  xy: 48, 8
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 2, 73
+  size: 32, 50
+  orig: 32, 50
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 243
+  size: 78, 71
+  orig: 78, 71
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: true
+  xy: 49, 36
+  size: 25, 35
+  orig: 25, 35
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: false
+  xy: 54, 63
+  size: 30, 40
+  orig: 30, 40
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 2, 107
+  size: 53, 34
+  orig: 53, 34
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "571950a6-6804-4641-8dd3-842a6f932556",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Lilium_Seedling": {
+      "ver": "1.0.4",
+      "uuid": "4be80540-b96c-430f-b4cc-ce00d0581b46",
+      "rawTextureUuid": "571950a6-6804-4641-8dd3-842a6f932556",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 6,
+      "offsetY": -8.5,
+      "trimX": 66,
+      "trimY": 56,
+      "width": 80,
+      "height": 105,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

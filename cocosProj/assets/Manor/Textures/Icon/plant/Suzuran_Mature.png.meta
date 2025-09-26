@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "13d99c04-4ed6-4bd2-900d-8408c34ac15b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Suzuran_Mature": {
+      "ver": "1.0.4",
+      "uuid": "76a81cd6-b225-4a76-b4b2-e8b5b78bef74",
+      "rawTextureUuid": "13d99c04-4ed6-4bd2-900d-8408c34ac15b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": -5.5,
+      "trimX": 43,
+      "trimY": 49,
+      "width": 116,
+      "height": 113,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

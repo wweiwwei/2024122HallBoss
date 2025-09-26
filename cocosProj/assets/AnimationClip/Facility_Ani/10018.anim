@@ -1,0 +1,393 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "10018",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.3333333333333335,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "img_1018_3": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 5,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": -5,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 5
+            }
+          ]
+        }
+      },
+      "Z": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                9,
+                -40,
+                0
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": [
+                23,
+                -20,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 0.03333333333333333,
+              "value": true
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": true
+            },
+            {
+              "frame": 0.8666666666666667,
+              "value": false
+            }
+          ]
+        }
+      },
+      "Z _2": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                9,
+                -40,
+                0
+              ]
+            },
+            {
+              "frame": 1.5,
+              "value": [
+                23,
+                -20,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "active": [
+            {
+              "frame": 0.6666666666666666,
+              "value": false
+            },
+            {
+              "frame": 0.7,
+              "value": true
+            },
+            {
+              "frame": 1.5,
+              "value": true
+            },
+            {
+              "frame": 1.5333333333333334,
+              "value": false
+            }
+          ]
+        }
+      },
+      "Z _3": {
+        "props": {
+          "position": [
+            {
+              "frame": 1.3333333333333333,
+              "value": [
+                9,
+                -40,
+                0
+              ]
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": [
+                23,
+                -20,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "active": [
+            {
+              "frame": 1.3333333333333333,
+              "value": false
+            },
+            {
+              "frame": 1.3666666666666667,
+              "value": true
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": true
+            },
+            {
+              "frame": 2.2,
+              "value": false
+            }
+          ]
+        }
+      },
+      "img_1018_2": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.45
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.45
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ]
+        }
+      },
+      "mask2": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0.06666666666666667,
+                "value": {
+                  "__uuid__": "811fc43d-c610-4e37-a7d1-85527c8a31d2"
+                }
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": {
+                  "__uuid__": "6d137cb9-0c44-47bf-abf5-4077966cf995"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "b567395c-3f05-4577-b68b-378128cd832e"
+                }
+              },
+              {
+                "frame": 0.26666666666666666,
+                "value": {
+                  "__uuid__": "8102de82-d334-4904-a163-33b97a6fddbb"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "221dc416-4c20-4901-a949-b4b1700ff203"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "93c7f322-050a-4ac9-b19c-0c66f8260001"
+                }
+              },
+              {
+                "frame": 0.4666666666666667,
+                "value": {
+                  "__uuid__": "fec59d9e-ff32-4480-baf7-77748f6bcc24"
+                }
+              },
+              {
+                "frame": 0.5333333333333333,
+                "value": {
+                  "__uuid__": "c8b1d758-6676-4968-a585-94e91639c306"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "d2ca3f16-c2ff-4e4c-9444-dd4cc8d0647b"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "23e39256-7e0f-47f8-a5f4-04b734ab0d26"
+                }
+              },
+              {
+                "frame": 0.7333333333333333,
+                "value": {
+                  "__uuid__": "730f9804-2f69-4e1e-8aa9-ac0fb9ed1766"
+                }
+              },
+              {
+                "frame": 0.8,
+                "value": {
+                  "__uuid__": "68b430ba-c404-44b9-a4ec-a66bf19f98d6"
+                }
+              },
+              {
+                "frame": 0.8666666666666667,
+                "value": {
+                  "__uuid__": "932f786e-b945-41e9-b4f6-1558fba800e4"
+                }
+              },
+              {
+                "frame": 0.9333333333333333,
+                "value": {
+                  "__uuid__": "69dfe4b3-8ea0-47dd-b6fe-edf00956ebdd"
+                }
+              },
+              {
+                "frame": 1,
+                "value": {
+                  "__uuid__": "7829d1ef-d303-4446-9a06-49660e16f7ef"
+                }
+              },
+              {
+                "frame": 1.0666666666666667,
+                "value": {
+                  "__uuid__": "d03164b7-3c15-403a-b846-11a3b41d78cc"
+                }
+              },
+              {
+                "frame": 1.1333333333333333,
+                "value": {
+                  "__uuid__": "62b63bb3-9310-4317-970d-474b6ca53c3d"
+                }
+              },
+              {
+                "frame": 1.2,
+                "value": {
+                  "__uuid__": "25c27871-208d-44a3-9a07-52cc333d5f4b"
+                }
+              }
+            ]
+          }
+        },
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": true
+            },
+            {
+              "frame": 1.3,
+              "value": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "ae042739-d94c-4623-88c2-c9e96eb36319",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Unlock_Burgers": {
+      "ver": "1.0.4",
+      "uuid": "61e5220f-6dcb-43fd-93a8-180917010b51",
+      "rawTextureUuid": "ae042739-d94c-4623-88c2-c9e96eb36319",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0.5,
+      "trimX": 45,
+      "trimY": 48,
+      "width": 111,
+      "height": 103,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

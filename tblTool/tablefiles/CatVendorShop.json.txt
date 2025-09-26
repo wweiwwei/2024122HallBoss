@@ -1,0 +1,8 @@
+Id	ExchangeType	Title	text	Materiai	LvRequire	ChargeId	Cost	Limit	Tip
+ID	兑换类型	标题	标题	材料ID|数量	等级需求，满足等级才会显示	如果是1，则说明是粉钻兑换项	需要花费的道具id	活动期间限购次数	不会用到的提示
+int	int	string	string	int[]	int	int	int[]	int	string
+361001	1	gkey_5839	猫猫金币礼包	30109|2	0	0	1|100	10	
+361002	1	gkey_5839	猫猫金币礼包	30109|6	0	1	30079|300	3	
+361003	1	gkey_5839	猫猫金币礼包	30109|14	0	1	30079|680	3	
+361004	1	gkey_5839	猫猫金币礼包	30109|26	0	1	30079|1280	3	
+361005	1	gkey_5839	猫猫金币礼包	30109|66	0	1	30079|3280	1	

@@ -1,0 +1,21 @@
+id	tip	target	probalility	expireType	expireEventTarget	expireEvent	expireRound	maxLayer	dispelImmune	buff
+ID	备注	目标	独立判定概率	过期方式	过期事件目标	过期事件类型	过期回合数	最大叠加层数	免疫驱散	buff池
+int	string	string	int	string	string	string	int	int	int	string[]
+1001	碎碎念	target	5000	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1002	碎碎念Ⅰ	target	5500	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1003	碎碎念Ⅱ	target	6000	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1004	碎碎念Ⅲ	target	6500	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1005	碎碎念Ⅳ	target	7000	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1006	碎碎念Ⅴ	target	8000	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1007	碎碎念Ⅵ	target	9000	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1008	碎碎念VII	target	10000	event	launcher	quit		1	0	atk|launcher.atk*-0.15|hit|-1500|dod|-1500|crt|-1500|cim|-1500|cdm|-1500|crg|-1500|dmg|-1500|def|-1500
+1009	碎碎念X	target	10000	event	launcher	quit		1	0	atk|launcher.atk*-0.20|hit|-2000|dod|-2000|crt|-2000|cim|-2000|cdm|-2000|crg|-2000|dmg|-2000|def|-2000
+1010	40%概率降低对手20%力量/智力/速度加成	target	4000	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1011	45%概率降低对手20%力量/智力/速度加成	target	4500	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1012	50%概率降低对手20%力量/智力/速度加成	target	5000	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1013	55%概率降低对手20%力量/智力/速度加成	target	5500	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1014	60%概率降低对手20%力量/智力/速度加成	target	6000	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1015	65%概率降低对手20%力量/智力/速度加成	target	6500	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1016	70%概率降低对手20%力量/智力/速度加成	target	7000	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1017	70%概率降低对手21%力量/智力/速度加成	target	7500	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2
+1018	70%概率降低对手22%力量/智力/速度加成	target	10000	event	launcher	quit		1	0	str|launcher.str*-0.2|wit|launcher.wit*-0.2|spd|launcher.spd*-0.2

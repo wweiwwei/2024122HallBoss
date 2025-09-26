@@ -1,0 +1,28 @@
+{
+  "ver": "1.1.2",
+  "uuid": "ed3df499-3d2f-4bfd-baa7-e6ae371cf8be",
+  "isBundle": true,
+  "bundleName": "",
+  "priority": 1,
+  "compressionType": {
+    "wechatgame": "merge_all_json",
+    "web-mobile": "merge_all_json",
+    "android": "merge_all_json"
+  },
+  "optimizeHotUpdate": {
+    "wechatgame": false,
+    "web-mobile": false,
+    "android": false
+  },
+  "inlineSpriteFrames": {
+    "wechatgame": false,
+    "web-mobile": false,
+    "android": false
+  },
+  "isRemoteBundle": {
+    "wechatgame": false,
+    "web-mobile": false,
+    "android": false
+  },
+  "subMetas": {}
+}

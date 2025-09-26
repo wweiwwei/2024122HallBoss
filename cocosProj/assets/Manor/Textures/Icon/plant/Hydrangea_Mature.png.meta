@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "de177a7c-d069-4289-bbfa-dc59c1ab4fb7",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Hydrangea_Mature": {
+      "ver": "1.0.4",
+      "uuid": "a71166d4-8ce6-4754-864a-0c8a6b939bb2",
+      "rawTextureUuid": "de177a7c-d069-4289-bbfa-dc59c1ab4fb7",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -6,
+      "trimX": 42,
+      "trimY": 56,
+      "width": 117,
+      "height": 100,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

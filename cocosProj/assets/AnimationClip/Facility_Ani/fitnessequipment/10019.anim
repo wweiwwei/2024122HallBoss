@@ -1,0 +1,551 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "10019",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.8333333333333333,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "7": {
+        "props": {
+          "active": []
+        }
+      },
+      "1_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": true
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": false
+            }
+          ]
+        }
+      },
+      "3_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 0.3333333333333333,
+              "value": false
+            },
+            {
+              "frame": 0.5,
+              "value": true
+            },
+            {
+              "frame": 1,
+              "value": false
+            }
+          ]
+        }
+      },
+      "5_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 0.6666666666666666,
+              "value": false
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": true
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": false
+            }
+          ]
+        }
+      },
+      "2_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 0.16666666666666666,
+              "value": false
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": true
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": false
+            }
+          ]
+        }
+      },
+      "4_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 0.5,
+              "value": false
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": true
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": false
+            }
+          ]
+        }
+      },
+      "6_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 0.8333333333333334,
+              "value": false
+            },
+            {
+              "frame": 1,
+              "value": true
+            },
+            {
+              "frame": 1.5,
+              "value": false
+            }
+          ]
+        }
+      },
+      "8_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 1.1666666666666667,
+              "value": false
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": true
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": false
+            }
+          ]
+        }
+      },
+      "7_2": {
+        "comps": {},
+        "props": {
+          "active": [
+            {
+              "frame": 1,
+              "value": false
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": true
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": false
+            }
+          ]
+        }
+      },
+      "Left/11": {
+        "comps": {},
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 7,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.9,
+              "value": 17,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 7
+            }
+          ]
+        }
+      },
+      "Left/12": {
+        "comps": {},
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.6
+              }
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "Left/13": {
+        "comps": {},
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.6
+              }
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.6
+              }
+            }
+          ]
+        }
+      },
+      "Left/14": {
+        "comps": {},
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 17,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.9,
+              "value": 7,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 17
+            }
+          ]
+        }
+      },
+      "Right/11": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 7,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.9,
+              "value": 17,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 7
+            }
+          ]
+        }
+      },
+      "Right/12": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.6
+              }
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "Right/13": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.6
+              }
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.6
+              }
+            }
+          ]
+        }
+      },
+      "Right/14": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 17,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.9,
+              "value": 7,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 17
+            }
+          ]
+        }
+      },
+      "img_1019_qiuqian": {
+        "props": {
+          "eulerAngles": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 17
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": -17
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 17
+              }
+            }
+          ]
+        }
+      },
+      "img_1019_grass": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": -2,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "img_1019_flower": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": -1,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "img_1019_tree": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": -2,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "img_1019_tree3": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -108,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": -109,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": -108
+            }
+          ]
+        }
+      },
+      "img_1019_tree2": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 103,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": 102,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 103
+            }
+          ]
+        }
+      },
+      "img_1019_tree4": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 62,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": 63,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 62
+            }
+          ]
+        }
+      },
+      "img_1019_tree5": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -56,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": -57,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": -56
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

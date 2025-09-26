@@ -1,0 +1,76 @@
+
+role_vest.png
+size: 182,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Tongue
+  rotate: false
+  xy: 44, 2
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 144, 76
+  size: 36, 58
+  orig: 36, 58
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 78, 64
+  size: 64, 70
+  orig: 64, 70
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: false
+  xy: 78, 6
+  size: 64, 56
+  orig: 64, 57
+  offset: 0, 1
+  index: -1
+foot_1
+  rotate: false
+  xy: 144, 35
+  size: 34, 39
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: true
+  xy: 144, 2
+  size: 31, 35
+  orig: 31, 35
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 2, 25
+  size: 34, 62
+  orig: 34, 62
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 61
+  size: 73, 74
+  orig: 73, 74
+  offset: 0, 0
+  index: -1
+mei
+  rotate: true
+  xy: 66, 33
+  size: 26, 10
+  orig: 27, 10
+  offset: 0, 0
+  index: -1
+nose
+  rotate: false
+  xy: 2, 2
+  size: 40, 21
+  orig: 40, 21
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,12 @@
+Id	WarOrderName	WarOrderType	PackageId	BannerImg	ValueTxt	Imgs	FundTime	UnlockCondition	UnlockTip	text
+ID	战令名称	战令类型，与WarOrder表对应类型为1的任务完成后则开启2，顺次开启	对应充值id不要重复不然同样视为已购买	横幅图标资源	价值文本	切换时图片资源	活动时间	解锁条件	解锁需求提示	解锁需求提示
+int	string	int	int	string	string[]	string[]	string[]	int[]	string	string
+1001	Challenge	1	2108	Challenge	12|16500	text_3_1		5	gkey_2282	玩家通关5关后开启
+1004	Challenge	2	2209	Challenge	12|16500	text_3_1		5	gkey_2282	玩家通关5关后开启
+1007	Challenge	3	2212	Challenge	12|16500	text_3_1		5	gkey_2282	玩家通关5关后开启
+1003	Statue	1	2110	Statue	20|价值200元	text_5_1		8001|408|8002|408|8003|408|8004|408|8005|408|8006|408|8007|408|8008|408|8009|408|8010|408|8011|408|8012|408	gkey_2284	玩家获得第1个10级幸运物后开启
+1006	Statue	2	2211	Statue	20|价值200元	text_5_1		8001|408|8002|408|8003|408|8004|408|8005|408|8006|408|8007|408|8008|408|8009|408|8010|408|8011|408|8012|408	gkey_2284	玩家获得第1个10级幸运物后开启
+1009	Statue	3	2214	Statue	20|价值200元	text_5_1		8001|408|8002|408|8003|408|8004|408|8005|408|8006|408|8007|408|8008|408|8009|408|8010|408|8011|408|8012|408	gkey_2284	玩家获得第1个10级幸运物后开启
+1010	AncientTree	1	2215	Warorder_AT	10|50个	text_7_1		1|1|0	gkey_5768	玩家解锁知识古树后开启
+1011	AncientTree	2	2216	Warorder_AT	10|50个	text_7_1		1|1|0	gkey_5768	玩家解锁知识古树后开启
+1012	AncientTree	3	2217	Warorder_AT	10|50个	text_7_1		1|1|0	gkey_5768	玩家解锁知识古树后开启

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "2de50e9b-1ade-420c-9858-88943e94a9ff",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Hoagland": {
+      "ver": "1.0.4",
+      "uuid": "2c684419-dfe6-472c-9d30-68b6e443d0f5",
+      "rawTextureUuid": "2de50e9b-1ade-420c-9858-88943e94a9ff",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 62,
+      "trimY": 53,
+      "width": 76,
+      "height": 94,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "__type__": "cc.Material",
+  "_name": "eazax-sine-wave",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "93fcf78e-d839-4c82-8d75-f5a8318cac26"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {},
+      "props": {
+        "angularVelocity": 10,
+        "frequency": 10,
+        "offset": 0.5
+      }
+    }
+  }
+}

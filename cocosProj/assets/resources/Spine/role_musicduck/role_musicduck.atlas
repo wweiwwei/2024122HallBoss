@@ -1,0 +1,104 @@
+
+role_musicduck.png
+size: 125,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: false
+  xy: 52, 9
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: true
+  xy: 79, 41
+  size: 38, 42
+  orig: 38, 42
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 132
+  size: 90, 132
+  orig: 90, 132
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: false
+  xy: 2, 32
+  size: 75, 55
+  orig: 76, 55
+  offset: 1, 0
+  index: -1
+eye
+  rotate: true
+  xy: 80, 81
+  size: 49, 11
+  orig: 49, 11
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 2, 5
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: false
+  xy: 94, 219
+  size: 29, 45
+  orig: 29, 45
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 2, 89
+  size: 76, 41
+  orig: 76, 41
+  offset: 0, 0
+  index: -1
+leg
+  rotate: false
+  xy: 93, 83
+  size: 18, 36
+  orig: 18, 36
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 94, 196
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+music1
+  rotate: true
+  xy: 94, 160
+  size: 34, 28
+  orig: 34, 28
+  offset: 0, 0
+  index: -1
+music2
+  rotate: false
+  xy: 29, 6
+  size: 21, 24
+  orig: 21, 24
+  offset: 0, 0
+  index: -1
+yinfu1
+  rotate: false
+  xy: 94, 121
+  size: 25, 37
+  orig: 25, 37
+  offset: 0, 0
+  index: -1
+yinfu2
+  rotate: true
+  xy: 79, 2
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1

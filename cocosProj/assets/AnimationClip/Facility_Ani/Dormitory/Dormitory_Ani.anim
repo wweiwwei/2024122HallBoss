@@ -1,0 +1,229 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Dormitory_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "1 (7)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -10,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 7,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -10,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5,
+              "value": 7,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": -10,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": 7,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": -10
+            }
+          ]
+        }
+      },
+      "1 (8)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 5
+            },
+            {
+              "frame": 0.5,
+              "value": -8.086
+            },
+            {
+              "frame": 1,
+              "value": 5
+            }
+          ]
+        }
+      },
+      "1 (9)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -4
+            },
+            {
+              "frame": 0.5,
+              "value": 7.284000000000001
+            },
+            {
+              "frame": 1,
+              "value": -4
+            }
+          ]
+        }
+      },
+      "1 (10)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 5
+            },
+            {
+              "frame": 0.5,
+              "value": -8.086
+            },
+            {
+              "frame": 1,
+              "value": 5
+            }
+          ]
+        }
+      },
+      "1 (3)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 5
+            },
+            {
+              "frame": 0.5,
+              "value": -8.086
+            },
+            {
+              "frame": 1,
+              "value": 5
+            }
+          ]
+        }
+      },
+      "1 (1)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -4
+            },
+            {
+              "frame": 0.5,
+              "value": 7.284000000000001
+            },
+            {
+              "frame": 1,
+              "value": -4
+            }
+          ]
+        }
+      },
+      "1 (2)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -0.23866666666666614
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -4
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 7.284000000000001
+            },
+            {
+              "frame": 1,
+              "value": -0.23866666666666614
+            }
+          ]
+        }
+      },
+      "1 (4)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -3.724000000000003
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 5
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": -8.086
+            },
+            {
+              "frame": 1,
+              "value": -3.724000000000003
+            }
+          ]
+        }
+      },
+      "1 (5)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 5
+            },
+            {
+              "frame": 0.5,
+              "value": -8.086
+            },
+            {
+              "frame": 1,
+              "value": 5
+            }
+          ]
+        }
+      },
+      "1 (6)": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -1.1068000000000016
+            },
+            {
+              "frame": 0.23333333333333334,
+              "value": 5
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": -8.086
+            },
+            {
+              "frame": 1,
+              "value": -1.1068000000000016
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

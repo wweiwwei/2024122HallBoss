@@ -1,0 +1,13 @@
+id	fundCode	type	packageId	valueTxt	text1	ToggleImg	FundName	text2	EntranceImg	imgs	fundTime	fundTimeStr
+ID	通行证编号	类型	对应充值id	现金价值文本	现金价值文本	入口按钮图片资源(NeoShop下)	基金名	基金名	场景入口图标资源	窗口图片资源	活动时间	活动时间文本
+int	int	string	int	string	string	string	string	string	string	string[]	string[]	string
+1003	3	newPlayer3	2107	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2		
+1004	4	time	2117	gkey_3497	360元	Fund_2	gkey_2475	建筑投资	entrance_fund_facility	fund_facility_bg|fund_facility_item_bg1|fund_facility_item_bg2	1656259200000|1656864000000	
+1005	5	time	2169	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1660492800000|1661097599000	
+1006	5	time	2181	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1663516800000|1664121599000	
+1007	5	time	2192	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1666281600000|1666886399000	
+1008	5	time	2196	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1668960000000|1669564799000	
+1009	5	time	2200	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1671552000000|1672156799000	
+1010	5	time	2201	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1674230400000|1674835199000	
+1011	5	time	2201	gkey_3499	1280元	Fund_3	gkey_2477	招募投资	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1679932800000|1680537599000	
+1012	6	time	2220	gkey_3498	1088元	Fund_1	gkey_5878	熊猫雪儿到访	entrance_fund_recruit	fund_recruit_bg|fund_facility_item_bg1|fund_facility_item_bg2	1680624000000|1682870399000	

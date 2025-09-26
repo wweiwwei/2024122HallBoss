@@ -1,0 +1,4600 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "MonnRabbit_DayandNight_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 60,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "img_scene_sunday": {
+        "comps": {},
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -1138,
+                -404
+              ],
+              "motionPath": [
+                [
+                  -609,
+                  -133,
+                  -928,
+                  -233,
+                  -300,
+                  -56
+                ]
+              ]
+            },
+            {
+              "frame": 14,
+              "value": [
+                -54,
+                -63
+              ],
+              "motionPath": [
+                [
+                  656,
+                  -149,
+                  369,
+                  -69,
+                  978,
+                  -239
+                ]
+              ]
+            },
+            {
+              "frame": 28,
+              "value": [
+                1235,
+                -512
+              ],
+              "motionPath": []
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 35
+            },
+            {
+              "frame": 28,
+              "value": -575
+            }
+          ]
+        }
+      },
+      "Star/Star_131": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.7,
+              "value": 0
+            },
+            {
+              "frame": 30.733333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.96666666666667,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_130": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.633333333333333,
+              "value": 0
+            },
+            {
+              "frame": 30.666666666666668,
+              "value": 255
+            },
+            {
+              "frame": 58.93333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.96666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_129": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.566666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.6,
+              "value": 255
+            },
+            {
+              "frame": 58.9,
+              "value": 255
+            },
+            {
+              "frame": 58.93333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_128": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.533333333333335,
+              "value": 0
+            },
+            {
+              "frame": 30.566666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.86666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.9,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_127": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.5,
+              "value": 0
+            },
+            {
+              "frame": 30.533333333333335,
+              "value": 255
+            },
+            {
+              "frame": 58.8,
+              "value": 255
+            },
+            {
+              "frame": 58.833333333333336,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_126": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.433333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.466666666666665,
+              "value": 255
+            },
+            {
+              "frame": 58.733333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.766666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_125": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.4,
+              "value": 0
+            },
+            {
+              "frame": 30.433333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.666666666666664,
+              "value": 255
+            },
+            {
+              "frame": 58.7,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_124": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.366666666666667,
+              "value": 0
+            },
+            {
+              "frame": 30.4,
+              "value": 255
+            },
+            {
+              "frame": 58.63333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.666666666666664,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_123": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.333333333333332,
+              "value": 0
+            },
+            {
+              "frame": 30.366666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.6,
+              "value": 255
+            },
+            {
+              "frame": 58.63333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_122": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.566666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.6,
+              "value": 255
+            },
+            {
+              "frame": 58.56666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.6,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_121": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.533333333333335,
+              "value": 0
+            },
+            {
+              "frame": 30.566666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.5,
+              "value": 255
+            },
+            {
+              "frame": 58.53333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_120": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.5,
+              "value": 0
+            },
+            {
+              "frame": 30.533333333333335,
+              "value": 255
+            },
+            {
+              "frame": 58.46666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.5,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_119": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.466666666666665,
+              "value": 0
+            },
+            {
+              "frame": 30.5,
+              "value": 255
+            },
+            {
+              "frame": 58.36666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.4,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_118": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.433333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.466666666666665,
+              "value": 255
+            },
+            {
+              "frame": 58.333333333333336,
+              "value": 255
+            },
+            {
+              "frame": 58.36666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_117": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.4,
+              "value": 0
+            },
+            {
+              "frame": 30.433333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.3,
+              "value": 255
+            },
+            {
+              "frame": 58.333333333333336,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_116": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.433333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.466666666666665,
+              "value": 255
+            },
+            {
+              "frame": 58.266666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.3,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_115": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.4,
+              "value": 0
+            },
+            {
+              "frame": 30.433333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.233333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.266666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_114": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.366666666666667,
+              "value": 0
+            },
+            {
+              "frame": 30.4,
+              "value": 255
+            },
+            {
+              "frame": 58.166666666666664,
+              "value": 255
+            },
+            {
+              "frame": 58.2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_113": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.333333333333332,
+              "value": 0
+            },
+            {
+              "frame": 30.366666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.1,
+              "value": 255
+            },
+            {
+              "frame": 58.13333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_112": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.3,
+              "value": 0
+            },
+            {
+              "frame": 30.333333333333332,
+              "value": 255
+            },
+            {
+              "frame": 58.06666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.1,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_111": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.266666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.3,
+              "value": 255
+            },
+            {
+              "frame": 58.03333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.06666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_110": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.233333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.266666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58,
+              "value": 255
+            },
+            {
+              "frame": 58.03333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_109": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.2,
+              "value": 0
+            },
+            {
+              "frame": 30.233333333333334,
+              "value": 255
+            },
+            {
+              "frame": 57.96666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_108": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.166666666666668,
+              "value": 0
+            },
+            {
+              "frame": 30.2,
+              "value": 255
+            },
+            {
+              "frame": 57.9,
+              "value": 255
+            },
+            {
+              "frame": 57.93333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_107": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.266666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.3,
+              "value": 255
+            },
+            {
+              "frame": 57.86666666666667,
+              "value": 255
+            },
+            {
+              "frame": 57.9,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_106": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.233333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.266666666666666,
+              "value": 255
+            },
+            {
+              "frame": 57.833333333333336,
+              "value": 255
+            },
+            {
+              "frame": 57.86666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_105": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.2,
+              "value": 0
+            },
+            {
+              "frame": 30.233333333333334,
+              "value": 255
+            },
+            {
+              "frame": 57.8,
+              "value": 255
+            },
+            {
+              "frame": 57.833333333333336,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_104": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.166666666666668,
+              "value": 0
+            },
+            {
+              "frame": 30.2,
+              "value": 255
+            },
+            {
+              "frame": 57.766666666666666,
+              "value": 255
+            },
+            {
+              "frame": 57.8,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_103": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.133333333333333,
+              "value": 0
+            },
+            {
+              "frame": 30.166666666666668,
+              "value": 255
+            },
+            {
+              "frame": 57.733333333333334,
+              "value": 255
+            },
+            {
+              "frame": 57.766666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_102": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.1,
+              "value": 0
+            },
+            {
+              "frame": 30.133333333333333,
+              "value": 255
+            },
+            {
+              "frame": 57.7,
+              "value": 255
+            },
+            {
+              "frame": 57.733333333333334,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_101": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.066666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.1,
+              "value": 255
+            },
+            {
+              "frame": 57.666666666666664,
+              "value": 255
+            },
+            {
+              "frame": 57.7,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_100": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.033333333333335,
+              "value": 0
+            },
+            {
+              "frame": 30.066666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.96666666666667,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_232": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30,
+              "value": 0
+            },
+            {
+              "frame": 30.033333333333335,
+              "value": 255
+            },
+            {
+              "frame": 58.8,
+              "value": 255
+            },
+            {
+              "frame": 58.833333333333336,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_231": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 31.3,
+              "value": 0
+            },
+            {
+              "frame": 31.333333333333332,
+              "value": 255
+            },
+            {
+              "frame": 58.56666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.6,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_230": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 31.2,
+              "value": 0
+            },
+            {
+              "frame": 31.233333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.6,
+              "value": 255
+            },
+            {
+              "frame": 58.63333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_229": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 31.133333333333333,
+              "value": 0
+            },
+            {
+              "frame": 31.166666666666668,
+              "value": 255
+            },
+            {
+              "frame": 58.666666666666664,
+              "value": 255
+            },
+            {
+              "frame": 58.7,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_228": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 31.066666666666666,
+              "value": 0
+            },
+            {
+              "frame": 31.1,
+              "value": 255
+            },
+            {
+              "frame": 58.733333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.766666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_227": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 31.033333333333335,
+              "value": 0
+            },
+            {
+              "frame": 31.066666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.766666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.8,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_226": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 31,
+              "value": 0
+            },
+            {
+              "frame": 31.033333333333335,
+              "value": 255
+            },
+            {
+              "frame": 58.9,
+              "value": 255
+            },
+            {
+              "frame": 58.93333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_225": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.966666666666665,
+              "value": 0
+            },
+            {
+              "frame": 31,
+              "value": 255
+            },
+            {
+              "frame": 58.86666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.9,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_224": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.933333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.966666666666665,
+              "value": 255
+            },
+            {
+              "frame": 58.833333333333336,
+              "value": 255
+            },
+            {
+              "frame": 58.86666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_223": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.9,
+              "value": 0
+            },
+            {
+              "frame": 30.933333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.96666666666667,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_222": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.333333333333332,
+              "value": 0
+            },
+            {
+              "frame": 30.366666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.93333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.96666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_221": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.3,
+              "value": 0
+            },
+            {
+              "frame": 30.333333333333332,
+              "value": 255
+            },
+            {
+              "frame": 58.9,
+              "value": 255
+            },
+            {
+              "frame": 58.93333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_220": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.266666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.3,
+              "value": 255
+            },
+            {
+              "frame": 58.86666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.9,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_219": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.233333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.266666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.766666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.8,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_218": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.2,
+              "value": 0
+            },
+            {
+              "frame": 30.233333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.8,
+              "value": 255
+            },
+            {
+              "frame": 58.833333333333336,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_217": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.166666666666668,
+              "value": 0
+            },
+            {
+              "frame": 30.2,
+              "value": 255
+            },
+            {
+              "frame": 58.833333333333336,
+              "value": 255
+            },
+            {
+              "frame": 58.86666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_216": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.133333333333333,
+              "value": 0
+            },
+            {
+              "frame": 30.166666666666668,
+              "value": 255
+            },
+            {
+              "frame": 58.733333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.766666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_215": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.1,
+              "value": 0
+            },
+            {
+              "frame": 30.133333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.7,
+              "value": 255
+            },
+            {
+              "frame": 58.733333333333334,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_214": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.066666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.1,
+              "value": 255
+            },
+            {
+              "frame": 58.666666666666664,
+              "value": 255
+            },
+            {
+              "frame": 58.7,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_213": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.033333333333335,
+              "value": 0
+            },
+            {
+              "frame": 30.066666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.6,
+              "value": 255
+            },
+            {
+              "frame": 58.63333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_212": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30,
+              "value": 0
+            },
+            {
+              "frame": 30.033333333333335,
+              "value": 255
+            },
+            {
+              "frame": 58.53333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.56666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_211": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.433333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.466666666666665,
+              "value": 255
+            },
+            {
+              "frame": 58.4,
+              "value": 255
+            },
+            {
+              "frame": 58.43333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_210": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.4,
+              "value": 0
+            },
+            {
+              "frame": 30.433333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.36666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.4,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_209": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.333333333333332,
+              "value": 0
+            },
+            {
+              "frame": 30.366666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.333333333333336,
+              "value": 255
+            },
+            {
+              "frame": 58.36666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_208": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.3,
+              "value": 0
+            },
+            {
+              "frame": 30.333333333333332,
+              "value": 255
+            },
+            {
+              "frame": 58.3,
+              "value": 255
+            },
+            {
+              "frame": 58.333333333333336,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_207": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.266666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.3,
+              "value": 255
+            },
+            {
+              "frame": 58.266666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.3,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_206": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.233333333333334,
+              "value": 0
+            },
+            {
+              "frame": 30.266666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.2,
+              "value": 255
+            },
+            {
+              "frame": 58.233333333333334,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_205": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.2,
+              "value": 0
+            },
+            {
+              "frame": 30.233333333333334,
+              "value": 255
+            },
+            {
+              "frame": 58.13333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.166666666666664,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_204": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.133333333333333,
+              "value": 0
+            },
+            {
+              "frame": 30.166666666666668,
+              "value": 255
+            },
+            {
+              "frame": 58.1,
+              "value": 255
+            },
+            {
+              "frame": 58.13333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_203": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.066666666666666,
+              "value": 0
+            },
+            {
+              "frame": 30.1,
+              "value": 255
+            },
+            {
+              "frame": 58.06666666666667,
+              "value": 255
+            },
+            {
+              "frame": 58.1,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_201": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30.033333333333335,
+              "value": 0
+            },
+            {
+              "frame": 30.066666666666666,
+              "value": 255
+            },
+            {
+              "frame": 58.03333333333333,
+              "value": 255
+            },
+            {
+              "frame": 58.06666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Star/Star_200": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 30,
+              "value": 0
+            },
+            {
+              "frame": 30.033333333333335,
+              "value": 255
+            },
+            {
+              "frame": 58,
+              "value": 255
+            },
+            {
+              "frame": 58.03333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg_day": {
+        "comps": {},
+        "props": {
+          "color": [
+            {
+              "frame": 24,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 227,
+                "g": 154,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 32,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "img_scene_moon": {
+        "comps": {},
+        "props": {
+          "position": [
+            {
+              "frame": 28,
+              "value": [
+                -1123,
+                -417
+              ],
+              "motionPath": [
+                [
+                  -602,
+                  -145,
+                  -904,
+                  -237,
+                  -367,
+                  -73
+                ]
+              ]
+            },
+            {
+              "frame": 46,
+              "value": [
+                -33,
+                -85
+              ],
+              "motionPath": [
+                [
+                  745,
+                  -176,
+                  409,
+                  -101,
+                  1032,
+                  -240
+                ]
+              ]
+            },
+            {
+              "frame": 59,
+              "value": [
+                1222,
+                -364
+              ],
+              "motionPath": []
+            }
+          ]
+        }
+      },
+      "Bg_night": {
+        "comps": {},
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "NightTimeStar_Loop": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 29,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 58.5,
+              "value": 255,
+              "curve": "constant"
+            },
+            {
+              "frame": 59.5,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shu6_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shu6_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shu3_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shan1_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shu4_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shan2_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shan5_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shan3_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_yizi_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi2_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi3_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi4_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi5_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_grass1_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_grass2_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_grass3_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_bai2_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou2_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou3_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou4_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou5_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shu3_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shan1_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shu4_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_yun1_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 40,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ],
+          "x": [
+            {
+              "frame": 2,
+              "value": -164
+            },
+            {
+              "frame": 40,
+              "value": 100
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": 255
+            },
+            {
+              "frame": 39.833333333333336,
+              "value": 255
+            },
+            {
+              "frame": 40,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_yun2_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 7.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 58,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ],
+          "x": [
+            {
+              "frame": 7.5,
+              "value": -390
+            },
+            {
+              "frame": 58,
+              "value": -175
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 7.5,
+              "value": 0
+            },
+            {
+              "frame": 7.666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 57.666666666666664,
+              "value": 255
+            },
+            {
+              "frame": 58,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_yun3_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 4,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 50,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ],
+          "x": [
+            {
+              "frame": 4,
+              "value": -532
+            },
+            {
+              "frame": 50,
+              "value": -255
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 4,
+              "value": 0
+            },
+            {
+              "frame": 4.1,
+              "value": 255
+            },
+            {
+              "frame": 49.9,
+              "value": 255
+            },
+            {
+              "frame": 50,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_yun4_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 6,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 54,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ],
+          "x": [
+            {
+              "frame": 6,
+              "value": 16
+            },
+            {
+              "frame": 54,
+              "value": 410
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 6,
+              "value": 0
+            },
+            {
+              "frame": 6.333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 53.9,
+              "value": 255
+            },
+            {
+              "frame": 54,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_shan2_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shan5_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shan3_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_yizi_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi2_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi3_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi4_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_zhuzi5_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_grass1_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_grass2_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_grass3_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_bai2_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou2_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou3_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou4_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_shitou5_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Bg_dawn": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 22,
+              "value": 0,
+              "curve": "linear"
+            },
+            {
+              "frame": 23.5,
+              "value": 255
+            },
+            {
+              "frame": 53,
+              "value": 255
+            },
+            {
+              "frame": 54,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg_zi": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 25,
+              "value": 0
+            },
+            {
+              "frame": 27,
+              "value": 255
+            },
+            {
+              "frame": 53,
+              "value": 255
+            },
+            {
+              "frame": 54,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_yun1_night": {
+        "props": {
+          "x": [
+            {
+              "frame": 2,
+              "value": -164
+            },
+            {
+              "frame": 40,
+              "value": 100
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 39.833333333333336,
+              "value": 255
+            },
+            {
+              "frame": 40,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_yun2_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 57.666666666666664,
+              "value": 255
+            },
+            {
+              "frame": 58,
+              "value": 0
+            }
+          ],
+          "x": [
+            {
+              "frame": 7.5,
+              "value": -390
+            },
+            {
+              "frame": 58,
+              "value": -175
+            }
+          ]
+        }
+      },
+      "Tree/img_yun3_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 49.9,
+              "value": 255
+            },
+            {
+              "frame": 50,
+              "value": 0
+            }
+          ],
+          "x": [
+            {
+              "frame": 4,
+              "value": -532
+            },
+            {
+              "frame": 50,
+              "value": -255
+            }
+          ]
+        }
+      },
+      "Tree/img_yun4_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 53.9,
+              "value": 255
+            },
+            {
+              "frame": 54,
+              "value": 0
+            }
+          ],
+          "x": [
+            {
+              "frame": 6,
+              "value": 16
+            },
+            {
+              "frame": 54,
+              "value": 410
+            }
+          ]
+        }
+      },
+      "Tree/MoonDayTree_Loop": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_penquan_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_penquan_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/MoonDayPlant_Loop": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/MoonNightPlant_Loop": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/MoonNightTree_Loop": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Tree/img_bai5_day": {
+        "props": {
+          "color": [
+            {
+              "frame": 22,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 23.5,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 25,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 197,
+                "b": 165,
+                "a": 255
+              }
+            },
+            {
+              "frame": 27,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 29,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 233,
+                "g": 175,
+                "b": 255,
+                "a": 255
+              }
+            },
+            {
+              "frame": 30,
+              "value": {
+                "__type__": "cc.Color",
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 255
+              }
+            }
+          ]
+        }
+      },
+      "Tree/img_bai5_night": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 29,
+              "value": 0
+            },
+            {
+              "frame": 30,
+              "value": 255
+            },
+            {
+              "frame": 59,
+              "value": 255
+            },
+            {
+              "frame": 60,
+              "value": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

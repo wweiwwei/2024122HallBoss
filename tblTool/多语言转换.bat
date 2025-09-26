@@ -1,0 +1,2 @@
+node MultilingualAllCodeConvert.js
+pause

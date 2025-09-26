@@ -1,0 +1,77 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "1016",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.5666666666666667,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Texture": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "c244822e-5ca1-47fd-99ae-f1a2bd02aaf0"
+                }
+              },
+              {
+                "frame": 0.06666666666666667,
+                "value": {
+                  "__uuid__": "a3616286-349d-4a4c-b0e5-dd566f0ed354"
+                }
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": {
+                  "__uuid__": "a8f80ad1-e4dd-4266-8d89-1d08e219e396"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "be56618c-c76d-471a-a374-febe383fec83"
+                }
+              },
+              {
+                "frame": 0.26666666666666666,
+                "value": {
+                  "__uuid__": "3673f530-f265-4741-835b-2cd8b38113da"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "0314ddef-384c-419f-8737-2151db39e388"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "39995eed-3aa5-4590-a7a8-7cd29e3b9a2f"
+                }
+              },
+              {
+                "frame": 0.4666666666666667,
+                "value": {
+                  "__uuid__": "3b7c6b4a-7c05-4876-b580-b95400bb9fc7"
+                }
+              },
+              {
+                "frame": 0.5333333333333333,
+                "value": {
+                  "__uuid__": "c244822e-5ca1-47fd-99ae-f1a2bd02aaf0"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,11 @@
+id	DemandType	Unlock	Require	Description	text	RewardCount	TargetId	ExtraRequire
+Id	需求类型	解锁条件	任务需求数量	任务描述	任务描述	奖励数量	任务条件关联Id	需求额外参数
+int	int	int	int	string	string	int[]	int	int[]
+210001	7	220003	10	gkey_0757	完成xxx_1次地鼠的订单	5|0|0		
+210002	10	220054	3	gkey_0006	探险xxx_1次	5|0|0		
+210003	15	220025	50	gkey_0007	古井挖矿xxx_1次	5|0|0		
+210004	18	220003	50	gkey_1414	制作xxx_1次食物	5|0|0		
+210005	19	220029	5	gkey_1415	购买xxx_1次商品	5|0|0		
+210006	9	220022	1	gkey_0768	完成xxx_1次蜗牛订单	5|0|0		
+210007	8	220051	10	gkey_0778	完成xxx_1次老总订单	5|0|0		
+210008	20		7	gkey_1416	完成所有日常任务	0|50|71004		

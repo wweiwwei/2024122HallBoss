@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "93d797bf-1b81-4b80-a2b3-644cfe9cb01e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Gerberas_Seedling": {
+      "ver": "1.0.4",
+      "uuid": "f9325320-2c5d-437f-a0ed-a9c9e4c5abd9",
+      "rawTextureUuid": "93d797bf-1b81-4b80-a2b3-644cfe9cb01e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -7,
+      "trimX": 40,
+      "trimY": 52,
+      "width": 121,
+      "height": 110,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Dodge",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.3333333333333333,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "Dodge_0000s_0009_10": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "8e865d17-4cdb-4766-ba7e-80c0b031366e"
+                }
+              },
+              {
+                "frame": 0.23333333333333334,
+                "value": {
+                  "__uuid__": "c3ac97fe-bec3-4ea4-9917-8603dc545e6a"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "78633945-ecd1-470e-9778-a50b56cafe3f"
+                }
+              },
+              {
+                "frame": 0.36666666666666664,
+                "value": {
+                  "__uuid__": "3399a7b1-a761-4fdd-9b3b-83c432f24fb0"
+                }
+              },
+              {
+                "frame": 0.43333333333333335,
+                "value": {
+                  "__uuid__": "ad5ffaf3-221e-4b48-aab4-0c33e06d7f2a"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "13e5c5eb-a509-4689-b8cd-e0a4c455c081"
+                }
+              },
+              {
+                "frame": 0.5666666666666667,
+                "value": {
+                  "__uuid__": "12b08ce6-b966-4f36-ad07-a3b89a6b0bfb"
+                }
+              },
+              {
+                "frame": 0.6333333333333333,
+                "value": {
+                  "__uuid__": "5f5ce7be-6628-4908-b0d2-682e1a90c507"
+                }
+              },
+              {
+                "frame": 0.7,
+                "value": {
+                  "__uuid__": "55d00d44-9849-4483-93f6-891c472a0886"
+                }
+              },
+              {
+                "frame": 0.7666666666666667,
+                "value": {
+                  "__uuid__": "f1440d07-4c69-490f-aedc-f955e00b899e"
+                }
+              },
+              {
+                "frame": 0.8333333333333334,
+                "value": {
+                  "__uuid__": "ec0e1040-df5a-4614-80c3-c316bea6f0a5"
+                }
+              },
+              {
+                "frame": 0.9,
+                "value": {
+                  "__uuid__": "97635130-eb1b-454d-a626-a8921c67e7c2"
+                }
+              },
+              {
+                "frame": 0.9666666666666667,
+                "value": {
+                  "__uuid__": "6d45eec5-77b9-4772-a0c5-c461b3fb86f4"
+                }
+              },
+              {
+                "frame": 1.0333333333333334,
+                "value": {
+                  "__uuid__": "0ee218ef-ce03-44ba-a919-d7ab23ffa083"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "props": {
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.16666666666666666,
+          "value": 255
+        },
+        {
+          "frame": 1.1,
+          "value": 255,
+          "curve": "cubicInOut"
+        },
+        {
+          "frame": 1.3333333333333333,
+          "value": 0
+        }
+      ],
+      "y": [
+        {
+          "frame": 1.1,
+          "value": 455,
+          "curve": "cubicOut"
+        },
+        {
+          "frame": 1.3333333333333333,
+          "value": 500
+        }
+      ]
+    }
+  },
+  "events": []
+}

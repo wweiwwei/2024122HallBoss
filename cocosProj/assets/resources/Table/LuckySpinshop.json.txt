@@ -1,0 +1,6 @@
+id	Type	RewardId	Count	Limit	Price	condition	costId	coin
+ID	物品类型	物品ID	物品数量	每日可兑换次数	单价（幸运水晶）	开启条件（称号等级）	消耗ID	单个价值
+int	int	int	int	int	int	int	int	int
+20001	4	30077	1	1	1	2	30075	1
+20002	4	30089	1	1	1	2	30075	1
+20003	4	30111	1	1	2	2	30075	2

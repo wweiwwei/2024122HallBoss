@@ -1,0 +1,321 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "10011_Lv2",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.6,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "G_1": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.43
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -23,
+                -41,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                -20.093,
+                -41,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                -23,
+                -41,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "G_2": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                16,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                14,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                16,
+                -43,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.55
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ]
+        }
+      },
+      "G_3": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                50,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                50,
+                -44,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                50,
+                -43,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.43
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ]
+        }
+      },
+      "G_4": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -43,
+                -44,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                -45,
+                -43.263,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                -43,
+                -44,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1.06
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": 0
+              }
+            }
+          ]
+        }
+      },
+      "Water_Particle2": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0.03333333333333333,
+                "value": 100
+              }
+            ]
+          }
+        }
+      },
+      "Water_Particle": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0.03333333333333333,
+                "value": 50
+              }
+            ]
+          }
+        }
+      },
+      "G_leaf": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.512,
+                "y": 0.456
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ]
+        }
+      },
+      "UpGrade": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

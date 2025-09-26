@@ -1,0 +1,139 @@
+
+role_lobster.png
+size: 141,328
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_arm
+  rotate: false
+  xy: 63, 2
+  size: 14, 24
+  orig: 14, 24
+  offset: 0, 0
+  index: -1
+back_foot
+  rotate: true
+  xy: 121, 134
+  size: 27, 18
+  orig: 27, 18
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 108, 271
+  size: 29, 32
+  orig: 29, 32
+  offset: 0, 0
+  index: -1
+back_leg
+  rotate: true
+  xy: 104, 10
+  size: 8, 22
+  orig: 8, 22
+  offset: 0, 0
+  index: -1
+back_qian
+  rotate: true
+  xy: 2, 136
+  size: 45, 87
+  orig: 45, 87
+  offset: 0, 0
+  index: -1
+back_qian2
+  rotate: false
+  xy: 108, 224
+  size: 28, 45
+  orig: 28, 45
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 183
+  size: 93, 48
+  orig: 93, 48
+  offset: 0, 0
+  index: -1
+front_arm
+  rotate: true
+  xy: 113, 20
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 84, 27
+  size: 27, 18
+  orig: 27, 18
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 108, 305
+  size: 21, 31
+  orig: 21, 31
+  offset: 0, 0
+  index: -1
+front_leg
+  rotate: true
+  xy: 79, 17
+  size: 8, 23
+  orig: 8, 23
+  offset: 0, 0
+  index: -1
+front_qian
+  rotate: false
+  xy: 97, 163
+  size: 42, 59
+  orig: 42, 59
+  offset: 0, 0
+  index: -1
+front_qian2
+  rotate: true
+  xy: 91, 136
+  size: 25, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 233
+  size: 93, 104
+  orig: 93, 104
+  offset: 0, 0
+  index: -1
+toushi1
+  rotate: false
+  xy: 2, 28
+  size: 80, 50
+  orig: 80, 50
+  offset: 0, 0
+  index: -1
+toushi2
+  rotate: false
+  xy: 84, 70
+  size: 55, 62
+  orig: 55, 63
+  offset: 0, 1
+  index: -1
+toushi3
+  rotate: true
+  xy: 2, 12
+  size: 14, 59
+  orig: 14, 59
+  offset: 0, 0
+  index: -1
+toushi4
+  rotate: true
+  xy: 84, 47
+  size: 21, 51
+  orig: 21, 51
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 2, 80
+  size: 80, 54
+  orig: 80, 54
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+role_2.png
+size: 285,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: true
+  xy: 142, 2
+  size: 36, 58
+  orig: 36, 58
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 77, 6
+  size: 63, 70
+  orig: 63, 70
+  offset: 0, 0
+  index: -1
+foot_1
+  rotate: true
+  xy: 209, 7
+  size: 33, 39
+  orig: 33, 39
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: false
+  xy: 250, 6
+  size: 31, 34
+  orig: 31, 34
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 209, 42
+  size: 34, 62
+  orig: 34, 62
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 2
+  size: 73, 74
+  orig: 73, 74
+  offset: 0, 0
+  index: -1
+mei
+  rotate: true
+  xy: 273, 49
+  size: 27, 10
+  orig: 27, 10
+  offset: 0, 0
+  index: -1
+weijin
+  rotate: false
+  xy: 142, 40
+  size: 65, 36
+  orig: 65, 36
+  offset: 0, 0
+  index: -1

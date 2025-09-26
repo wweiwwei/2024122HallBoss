@@ -1,0 +1,190 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "ForeignInvasion_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "building6": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": -2,
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 1,
+              "value": 0,
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 1.5,
+              "value": -2,
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 2,
+              "value": 0,
+              "curve": "cubicInOut"
+            }
+          ]
+        }
+      },
+      "building3": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": -54
+            },
+            {
+              "frame": 0.5,
+              "value": -54.2
+            },
+            {
+              "frame": 1,
+              "value": -54
+            },
+            {
+              "frame": 1.5,
+              "value": -54.2
+            },
+            {
+              "frame": 2,
+              "value": -54
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.5,
+              "value": 0.5
+            },
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 1.5,
+              "value": 0.5
+            },
+            {
+              "frame": 2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Cattle_flash": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 66
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 1,
+              "value": 66
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 66
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "building2": {
+        "props": {
+          "y": [
+            {
+              "frame": 1,
+              "value": -56
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": -57
+            },
+            {
+              "frame": 1.1333333333333333,
+              "value": -56
+            },
+            {
+              "frame": 1.2,
+              "value": -57
+            },
+            {
+              "frame": 1.2666666666666666,
+              "value": -56
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": -57
+            },
+            {
+              "frame": 1.4,
+              "value": -56
+            },
+            {
+              "frame": 1.4666666666666666,
+              "value": -57
+            },
+            {
+              "frame": 1.5333333333333334,
+              "value": -56
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

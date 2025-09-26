@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "8835ec0d-af78-4455-9fa7-1f1e57fc0dc5",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Hydrangea_Seedling": {
+      "ver": "1.0.4",
+      "uuid": "ba06ade7-763d-4604-9739-61ad2a828b5e",
+      "rawTextureUuid": "8835ec0d-af78-4455-9fa7-1f1e57fc0dc5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 46,
+      "trimY": 49,
+      "width": 108,
+      "height": 102,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

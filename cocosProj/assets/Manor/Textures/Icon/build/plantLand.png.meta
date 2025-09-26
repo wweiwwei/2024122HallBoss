@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "14076c94-c62b-4cd0-83ed-5b699abe7d7a",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 190,
+  "height": 190,
+  "platformSettings": {},
+  "subMetas": {
+    "plantLand": {
+      "ver": "1.0.4",
+      "uuid": "fa0d247e-579d-4e80-b6dc-1ad20e3b8cb6",
+      "rawTextureUuid": "14076c94-c62b-4cd0-83ed-5b699abe7d7a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 30,
+      "trimY": 30,
+      "width": 130,
+      "height": 130,
+      "rawWidth": 190,
+      "rawHeight": 190,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

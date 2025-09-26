@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "d3305eed-cc78-4a4f-b3ea-d840986a2a76",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 31,
+  "height": 31,
+  "platformSettings": {},
+  "subMetas": {
+    "Wawa_coin": {
+      "ver": "1.0.4",
+      "uuid": "e763fdec-d670-45e6-a22d-c2ef99919e59",
+      "rawTextureUuid": "d3305eed-cc78-4a4f-b3ea-d840986a2a76",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 31,
+      "height": 31,
+      "rawWidth": 31,
+      "rawHeight": 31,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

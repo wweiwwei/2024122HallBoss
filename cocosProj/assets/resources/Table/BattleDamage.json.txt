@@ -1,0 +1,71 @@
+id	tip	target	emitEvent	value	exempt
+ID	备注	目标	伤害类型	数值（可用公式）	豁免配置
+int	string	string	string	string	string
+1001	反击印记	target	attack	launcher.atk	0000
+1002	斗战印记	target	attack	launcher.atk*0.3	0000
+1003	斗战印记Ⅰ	target	attack	launcher.atk*0.4	0000
+1004	斗战印记Ⅱ	target	attack	launcher.atk*0.5	0000
+1005	斗战印记Ⅲ	target	attack	launcher.atk*0.6	0000
+1006	斗战印记Ⅳ	target	attack	launcher.atk*0.7	0000
+1007	斗战印记Ⅴ	target	attack	launcher.atk*0.8	0000
+1008	斗战印记Ⅵ	target	attack	launcher.atk*0.9	0000
+1009	斗战印记VII	target	attack	launcher.atk	0000
+1010	斗战印记X	target	attack	launcher.atk*1.3	0000
+1011	被击败后对敌方造成10000点伤害	target	attack	10000	0000
+1012	被击败后对敌方造成15000点伤害	target	attack	15000	0000
+1013	被击败后对敌方造成20000点伤害	target	attack	20000	0000
+1014	被击败后对敌方造成25000点伤害	target	attack	25000	0000
+1015	被击败后对敌方造成30000点伤害	target	attack	30000	0000
+1016	被击败后对敌方造成40000点伤害	target	attack	40000	0000
+1017	被击败后对敌方造成50000点伤害	target	attack	50000	0000
+1018	被击败后对敌方造成50000点伤害	target	attack	70000	0000
+1019	被击败后对敌方造成50000点伤害	target	attack	120000	0000
+1020	每10点速度提高0.1%概率触发连击	target	attack	launcher.atk	0000
+9001	测试7 追击，攻击后对对方造成额外一次伤害	target	attack	launcher.atk	0000
+9002	测试11 对敌人身后一人造成50%伤害	target	attack	launcher.atk*0.5	0000
+9003	测试13 被击败后对敌方造成10000%伤害	target	attack	launcher.atk*100	0000
+9004	测试14 对敌人身后一人造成500%伤害	target	attack	launcher.atk*5	0000
+9005	测试20 反弹所受到伤害的20%(真实伤害)	target	damage	launcher.hurt*0.2	1111
+9006	测试22 入场时给敌方附加持续伤害标记，每回合开始损失1000点生命值，持续10回合(实际造成5次伤害)	target	damage	1000	1111
+9007	测试23 入场时对敌方全体造成10000点伤害	target	attack	10000	0000
+9008	造成自身40%生命值的伤害	launcher	damage	launcher.mhp*0.4	1111
+90801	造成目标当前生命值30%的伤害	target	damage	target.hp*0.15	1111
+90802	造成目标当前生命值30%的伤害	target	damage	target.hp*0.175	1111
+90803	造成目标当前生命值30%的伤害	target	damage	target.hp*0.2	1111
+90804	造成目标当前生命值30%的伤害	target	damage	target.hp*0.225	1111
+90805	造成目标当前生命值30%的伤害	target	damage	target.hp*0.25	1111
+90811	造成目标当前生命值30%的伤害	target	damage	target.hp*0.19	1111
+90812	造成目标当前生命值30%的伤害	target	damage	target.hp*0.23	1111
+90813	造成目标当前生命值30%的伤害	target	damage	target.hp*0.27	1111
+90814	造成目标当前生命值30%的伤害	target	damage	target.hp*0.31	1111
+90815	造成目标当前生命值30%的伤害	target	damage	target.hp*0.35	1111
+90821	造成目标当前生命值30%的伤害	target	damage	target.hp*0.3	1111
+90822	造成目标当前生命值30%的伤害	target	damage	target.hp*0.35	1111
+90823	造成目标当前生命值30%的伤害	target	damage	target.hp*0.4	1111
+90824	造成目标当前生命值30%的伤害	target	damage	target.hp*0.45	1111
+90825	造成目标当前生命值30%的伤害	target	damage	target.hp*0.5	1111
+9010	测试32 普通攻击之后70%概率追加一次普攻（普攻可以继续概率触发追击）	target	normalAttack	launcher.atk	0000
+9011	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.1%	target	attack	Min(target.mhp*0.01,100000)	1111
+9012	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.2%	target	attack	Min(target.mhp*0.015,100000)	1111
+9013	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.3%	target	attack	Min(target.mhp*0.02,100000)	1111
+9014	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.4%	target	attack	Min(target.mhp*0.025,100000)	1111
+9015	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.5%	target	attack	Min(target.mhp*0.03,100000)	1111
+9016	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.6%	target	attack	Min(target.mhp*0.035,100000)	1111
+9017	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.7%	target	attack	Min(target.mhp*0.04,100000)	1111
+9018	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.8%	target	attack	Min(target.mhp*0.045,100000)	1111
+9019	额外造成伤害，概率造成目标最大生命5%的伤害,每10点智力提高0.9%	target	attack	Min(target.mhp*0.1,100000)	1111
+90901	测试20 反弹所受到伤害的3%(真实伤害)	target	damage	launcher.hurt*0.01	1111
+90902	测试20 反弹所受到伤害的6%(真实伤害)	target	damage	launcher.hurt*0.03	1111
+90903	测试20 反弹所受到伤害的9%(真实伤害)	target	damage	launcher.hurt*0.05	1111
+90904	测试20 反弹所受到伤害的12%(真实伤害)	target	damage	launcher.hurt*0.07	1111
+90905	测试20 反弹所受到伤害的15%(真实伤害)	target	damage	launcher.hurt*0.09	1111
+90911	测试20 反弹所受到伤害的3%(真实伤害)	target	damage	launcher.hurt*0.02	1111
+90912	测试20 反弹所受到伤害的6%(真实伤害)	target	damage	launcher.hurt*0.045	1111
+90913	测试20 反弹所受到伤害的9%(真实伤害)	target	damage	launcher.hurt*0.07	1111
+90914	测试20 反弹所受到伤害的12%(真实伤害)	target	damage	launcher.hurt*0.095	1111
+90915	测试20 反弹所受到伤害的15%(真实伤害)	target	damage	launcher.hurt*0.12	1111
+90921	测试20 反弹所受到伤害的3%(真实伤害)	target	damage	launcher.hurt*0.03	1111
+90922	测试20 反弹所受到伤害的6%(真实伤害)	target	damage	launcher.hurt*0.06	1111
+90923	测试20 反弹所受到伤害的9%(真实伤害)	target	damage	launcher.hurt*0.09	1111
+90924	测试20 反弹所受到伤害的12%(真实伤害)	target	damage	launcher.hurt*0.12	1111
+90925	测试20 反弹所受到伤害的15%(真实伤害)	target	damage	launcher.hurt*0.15	1111

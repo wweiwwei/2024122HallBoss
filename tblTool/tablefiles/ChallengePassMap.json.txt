@@ -1,0 +1,903 @@
+Id	Chapter	Col00	Col01	Col02	Col03	Col04
+ID	章节	格子信息1	格子信息2	格子信息3	格子信息4	格子信息5
+int	int	string	string	string	string	string
+901001	1	1|decorate_10				1|decorate_10
+901002	1		0	1|decorate_7|1005	0	
+901003	1	0		0		
+901004	1			0		
+901005	1	1|decorate_3|1004	0		0	
+901006	1	0				1|decorate_2|1003
+901007	1		0	1|decorate_13|1002	0	
+901008	1			0		
+901009	1	0	1|decorate_18|1001		0	
+901010	1					
+902001	2		1|decorate_14|2005	0	1|decorate_5	
+902002	2			0		1|decorate_4
+902003	2				1|decorate_9|2004	
+902004	2	1|decorate_12		0	0	
+902005	2	0		1|decorate_4|2003		
+902006	2	1|decorate_19		0		1|decorate_3
+902007	2		0			
+902008	2		1|decorate_6|2002	1|decorate_11	1|decorate_2	
+902009	2	1|decorate_22				0
+902010	2			1|decorate_28		1|decorate_19|2001
+903001	3		1|decorate_26		1|decorate_18|3010	1|decorate_29
+903002	3	1|decorate_27		1|decorate_17|3009	0	
+903003	3		0			1|decorate_11
+903004	3		0			1|decorate_16|3008
+903005	3		1|decorate_15|3007	0	0	
+903006	3	1|decorate_22		1|decorate_14|3006		0
+903007	3					1|decorate_13|3005
+903008	3		1|decorate_12		0	
+903009	3	0	1|decorate_8|3003		1|decorate_10|3004	0
+903010	3	1|decorate_7|3001		1|decorate_9		1|decorate_11|3002
+904001	4		1|decorate_2		1|decorate_10	
+904002	4	1|decorate_11|4010		1|decorate_3		0
+904003	4	0	0		1|decorate_29|4009	
+904004	4			1|decorate_17|4007		1|decorate_22|4008
+904005	4	1|decorate_7			0	
+904006	4		0	1|decorate_14|4006		
+904007	4	1|decorate_7|4004				1|decorate_4|4005
+904008	4		0	1|decorate_24	1|decorate_5|4003	
+904009	4		1|decorate_20|4002			
+904010	4	1|decorate_23|4001		1|decorate_5		
+905001	5		1|decorate_16			1|decorate_15|5010
+905002	5		0		1|decorate_14|5009	
+905003	5		1|decorate_13|5008	0		
+905004	5			1|decorate_12|5007		
+905005	5	1|decorate_11|5006	0		0	1|decorate_10
+905006	5			1|decorate_8		1|decorate_9|5005
+905007	5		1|decorate_7|5004		0	
+905008	5	1|decorate_6|5003	0		0	
+905009	5			1|decorate_5|5002		
+905010	5	1|decorate_2|5001	1|decorate_3		1|decorate_4	
+906001	6	1|decorate_29|6010	1|decorate_28			1|decorate_27
+906002	6			1|decorate_26|6009		
+906003	6	0	1|decorate_25|6008		1|decorate_5	
+906004	6	1|decorate_5|6007				1|decorate_24|6006
+906005	6		0			0
+906006	6		1|decorate_9	0	1|decorate_23|6005	
+906007	6			1|decorate_22|6004		
+906008	6	1|decorate_8			0	1|decorate_21|6003
+906009	6			1|decorate_20|6002		
+906010	6	1|decorate_17	1|decorate_18|6001			1|decorate_19
+907001	7		1|decorate_20			1|decorate_13
+907002	7	0	1|decorate_9|7015		1|decorate_28|7014	1|decorate_7|7013
+907003	7	0		1|decorate_26|7012		0
+907004	7	1|decorate_16|7010		0	1|decorate_3|7011	
+907005	7	0	1|decorate_8|7009			1|decorate_8
+907006	7	1|decorate_19|7008		1|decorate_2|7007		
+907007	7		1|decorate_18		0	1|decorate_28|7006
+907008	7	1|decorate_6|7005	0	1|decorate_5|7004		1|decorate_11
+907009	7					0
+907010	7	1|decorate_30|7001	1|decorate_18|7002	0	1|decorate_17|7003	
+908001	8	1|decorate_13			1|decorate_17|8015	
+908002	8	1|decorate_11|8013			0	1|decorate_24|8014
+908003	8		0	1|decorate_16|8012	0	
+908004	8	1|decorate_9|8011	1|decorate_8			1|decorate_22|8010
+908005	8	0		1|decorate_14|8009	0	
+908006	8	1|decorate_7|8007			1|decorate_15	1|decorate_20|8008
+908007	8		0	1|decorate_12|8006	0	0
+908008	8	1|decorate_5|8004				1|decorate_18|8005
+908009	8		0	1|decorate_10|8003	0	
+908010	8	1|decorate_3|8001	1|decorate_6		1|decorate_8	1|decorate_7|8002
+909001	9		1|decorate_7		1|decorate_29	1|decorate_25|9015
+909002	9		0	1|decorate_2|9014		
+909003	9	1|decorate_3|9013		0		
+909004	9				1|decorate_4|9012	
+909005	9	1|decorate_6|9011	1|decorate_14|9010	0	0	1|decorate_5|9009
+909006	9				1|decorate_15|9008	
+909007	9		1|decorate_20|9006		0	1|decorate_19|9007
+909008	9	1|decorate_21|9005	0	1|decorate_22|9004		
+909009	9				0	1|decorate_23|9003
+909010	9	1|decorate_26|9001	0	1|decorate_25|9002	0	1|decorate_24
+910001	10	0	1|decorate_12|10015		1|decorate_22	
+910002	10	1|decorate_8|10014		1|decorate_2|10012		1|decorate_26|10013
+910003	10	0		1|decorate_16		0
+910004	10	0	1|decorate_6|10011	0		1|decorate_9
+910005	10	1|decorate_17|10010		1|decorate_27|10009		0
+910006	10	0			0	1|decorate_7|10008
+910007	10	1|decorate_19|10007		1|decorate_29|10006		0
+910008	10		1|decorate_9|10004		1|decorate_16	1|decorate_9|10005
+910009	10	1|decorate_5|10003		1|decorate_15|10002		0
+910010	10		0		0	1|decorate_25|10001
+911001	11		1|decorate_18	1|decorate_30|11014	1|decorate_12|11015	
+911002	11	1|decorate_9|11013				
+911003	11	0	1|decorate_19|11012	1|decorate_29	1|decorate_14|11011	0
+911004	11	1|decorate_11|11009		1|decorate_6|11008		1|decorate_26|11010
+911005	11		0		0	
+911006	11		1|decorate_20	1|decorate_8|11007		1|decorate_24
+911007	11	1|decorate_13|11005			0	1|decorate_22|11006
+911008	11	1|decorate_15	1|decorate_21|11004		1|decorate_16	
+911009	11	1|decorate_17|11003		0	1|decorate_18|11002	1|decorate_20
+911010	11		1|decorate_29			1|decorate_30|11001
+912001	12	1|decorate_28|12015	0	1|decorate_8	0	1|decorate_5
+912002	12			1|decorate_7|12014		0
+912003	12	1|decorate_27|12012		1|decorate_6		1|decorate_18|12013
+912004	12		0		0	1|decorate_17
+912005	12	0	1|decorate_30|12011		1|decorate_16|12010	
+912006	12	1|decorate_26|12008			0	1|decorate_15|12009
+912007	12		1|decorate_2	1|decorate_12|12007		0
+912008	12	1|decorate_25|12005		0		1|decorate_14|12006
+912009	12	0	1|decorate_3|12004		1|decorate_11|12003	
+912010	12	1|decorate_24|12001		1|decorate_10		1|decorate_13|12002
+913001	13	1|decorate_23		0	1|decorate_20	1|decorate_8|13015
+913002	13		1|decorate_4|13014	1|decorate_10|13013		0
+913003	13			1|decorate_7		1|decorate_13|13012
+913004	13		1|decorate_5|13011		0	
+913005	13	1|decorate_22	0		1|decorate_22|13010	1|decorate_2
+913006	13		1|decorate_6|13009	1|decorate_13|13008		
+913007	13	1|decorate_21	0		0	1|decorate_17|13007
+913008	13	1|decorate_20|13006		1|decorate_12|13005		0
+913009	13					1|decorate_16|13004
+913010	13	1|decorate_19|13001	1|decorate_7|13002	1|decorate_11	0	1|decorate_15|13003
+914001	14	1|decorate_18		1|decorate_10		1|decorate_14|14015
+914002	14		1|decorate_8|14014		0	
+914003	14	1|decorate_17|14013	0	1|decorate_30|14012		
+914004	14			0	1|decorate_26|14011	1|decorate_24
+914005	14	1|decorate_16|14010		1|decorate_29|14009		1|decorate_23|14008
+914006	14		0		1|decorate_25	
+914007	14	1|decorate_15	1|decorate_9|14005	0	1|decorate_7|14006	1|decorate_22|14007
+914008	14	1|decorate_14|14004		1|decorate_28|14003		
+914009	14					1|decorate_21|14002
+914010	14		1|decorate_10	1|decorate_27|14001	0	
+915001	15	1|decorate_13			1|decorate_7|15015	
+915002	15	1|decorate_12|15013			0	1|decorate_8|15014
+915003	15		0	1|decorate_30|15012	0	
+915004	15	1|decorate_11|15011	1|decorate_11			1|decorate_15|15010
+915005	15	0		1|decorate_29|15009	0	
+915006	15	1|decorate_10|15007			1|decorate_3	1|decorate_17|15008
+915007	15		0	1|decorate_2|15006	0	0
+915008	15	1|decorate_9|15004				1|decorate_19|15005
+915009	15		0	1|decorate_24|15003	0	
+915010	15	1|decorate_8|15001	1|decorate_12		1|decorate_22	1|decorate_21|15002
+916001	16		1|decorate_13	1|decorate_18|16014	1|decorate_2|16015	
+916002	16	1|decorate_7|16013				
+916003	16	0	1|decorate_14|16012	1|decorate_19	1|decorate_24|16011	0
+916004	16	1|decorate_6|16009		1|decorate_20|16008		1|decorate_25|16010
+916005	16		0		0	
+916006	16		1|decorate_15	1|decorate_21|16007		1|decorate_26
+916007	16	1|decorate_5|16005			0	1|decorate_27|16006
+916008	16	1|decorate_4	1|decorate_16|16004		1|decorate_23	
+916009	16	1|decorate_3|16003		0	1|decorate_22|16002	1|decorate_28
+916010	16		1|decorate_17			1|decorate_29|16001
+917001	17	1|decorate_2|17015	0	1|decorate_7	0	1|decorate_17
+917002	17			1|decorate_9|17014		0
+917003	17	1|decorate_30|17012		1|decorate_6		1|decorate_19|17013
+917004	17		0		0	1|decorate_18
+917005	17	0	1|decorate_28|17011		1|decorate_5|17010	
+917006	17	1|decorate_29|17008			0	1|decorate_2|17009
+917007	17		1|decorate_9	1|decorate_24|17007		0
+917008	17	1|decorate_8|17005		0		1|decorate_15|17006
+917009	17	0	1|decorate_14|17004		1|decorate_10|17003	
+917010	17	1|decorate_18|17001		1|decorate_17		1|decorate_16|17002
+918001	18	0	1|decorate_21|18015		1|decorate_20	
+918002	18	1|decorate_22|18014		1|decorate_23|18012		1|decorate_6|18013
+918003	18	0		1|decorate_24		0
+918004	18	0	1|decorate_25|18011	0		1|decorate_16
+918005	18	1|decorate_2|18010		1|decorate_3|18009		0
+918006	18	0			0	1|decorate_4|18008
+918007	18	1|decorate_3|18007		1|decorate_5|18006		0
+918008	18		1|decorate_6|18004		1|decorate_30	1|decorate_2|18005
+918009	18	1|decorate_7|18003		1|decorate_8|18002		0
+918010	18		0		0	1|decorate_9|18001
+919001	19	1|decorate_28			1|decorate_18|19015	
+919002	19	1|decorate_27|19013			0	1|decorate_8|19014
+919003	19		0	1|decorate_17|19012	0	
+919004	19	1|decorate_26|19011	1|decorate_9			1|decorate_7|19010
+919005	19	0		1|decorate_16|19009	0	
+919006	19	1|decorate_25|19007			1|decorate_19	1|decorate_6|19008
+919007	19		0	1|decorate_15|19006	0	0
+919008	19	1|decorate_24|19004				1|decorate_21|19005
+919009	19		0	1|decorate_12|19003	0	
+919010	19	1|decorate_22|19001	1|decorate_8		1|decorate_4	1|decorate_20|19002
+920001	20		1|decorate_8	1|decorate_12|20014	1|decorate_29|20015	
+920002	20	1|decorate_5|20013				
+920003	20	0	1|decorate_5|20012	1|decorate_24	1|decorate_18|20011	0
+920004	20	1|decorate_23|20009		1|decorate_12|20008		1|decorate_2|20010
+920005	20		0		0	
+920006	20		1|decorate_4	1|decorate_23|20007		1|decorate_4
+920007	20	1|decorate_22|20005			0	1|decorate_9|20006
+920008	20	1|decorate_21	1|decorate_3|20004		1|decorate_9	
+920009	20	1|decorate_20|20003		0	1|decorate_17|20002	1|decorate_15
+920010	20		1|decorate_25			1|decorate_7|20001
+921001	21	1|decorate_19|21015	0	1|decorate_14	0	1|decorate_29
+921002	21			1|decorate_18|21014		0
+921003	21	1|decorate_29|21012		1|decorate_22		1|decorate_17|21013
+921004	21		0		0	1|decorate_11
+921005	21	0	1|decorate_10|21011		1|decorate_28|21010	
+921006	21	1|decorate_25|21008			0	1|decorate_21|21009
+921007	21		1|decorate_6	1|decorate_24|21007		0
+921008	21	1|decorate_22|21005		0		1|decorate_15|21006
+921009	21	0	1|decorate_2|21004		1|decorate_30|21003	
+921010	21	1|decorate_18|21001		1|decorate_11		1|decorate_9|21002
+922001	22	0	1|decorate_2|22015		1|decorate_6	
+922002	22	1|decorate_17|22014		1|decorate_22|22012		1|decorate_30|22013
+922003	22	0		1|decorate_10		0
+922004	22	0	1|decorate_7|22011	0		1|decorate_23
+922005	22	1|decorate_16|22010		1|decorate_9|22009		0
+922006	22	0			0	1|decorate_13|22008
+922007	22	1|decorate_15|22007		1|decorate_7|22006		0
+922008	22		1|decorate_8|22004		1|decorate_11	1|decorate_3|22005
+922009	22	1|decorate_14|22003		1|decorate_6|22002		0
+922010	22		0		0	1|decorate_24|22001
+923001	23	1|decorate_13|23015	0	1|decorate_7	0	1|decorate_29
+923002	23			1|decorate_6|23014		0
+923003	23	1|decorate_12|23012		1|decorate_5		1|decorate_30|23013
+923004	23		0		0	1|decorate_22
+923005	23	0	1|decorate_4|23011		1|decorate_27|23010	
+923006	23	1|decorate_11|23008			0	1|decorate_26|23009
+923007	23		1|decorate_3	1|decorate_3|23007		0
+923008	23	1|decorate_10|23005		0		1|decorate_18|23006
+923009	23	0	1|decorate_2|23004		1|decorate_20|23003	
+923010	23	1|decorate_9|23001		1|decorate_20		1|decorate_19|23002
+924001	24	0	1|decorate_21|24015		1|decorate_18	
+924002	24	1|decorate_22|24014		1|decorate_16|24012		1|decorate_17|24013
+924003	24	0		1|decorate_15		0
+924004	24	0	1|decorate_13|24011	0		1|decorate_14
+924005	24	1|decorate_12|24010		1|decorate_11|24009		0
+924006	24	0			0	1|decorate_10|24008
+924007	24	1|decorate_9|24007		1|decorate_8|24006		0
+924008	24		1|decorate_7|24004		1|decorate_6	1|decorate_5|24005
+924009	24	1|decorate_4|24003		1|decorate_3|24002		0
+924010	24		0		0	1|decorate_2|24001
+925001	25	1|decorate_13|25015	0	1|decorate_7	0	1|decorate_29
+925002	25			1|decorate_6|25014		0
+925003	25	1|decorate_12|25012		1|decorate_5		1|decorate_30|25013
+925004	25		0		0	1|decorate_22
+925005	25	0	1|decorate_4|25011		1|decorate_27|25010	
+925006	25	1|decorate_11|25008			0	1|decorate_26|25009
+925007	25		1|decorate_3	1|decorate_3|25007		0
+925008	25	1|decorate_10|25005		0		1|decorate_18|25006
+925009	25	0	1|decorate_2|25004		1|decorate_20|25003	
+925010	25	1|decorate_9|25001		1|decorate_20		1|decorate_19|25002
+926001	26	0	1|decorate_21|26015		1|decorate_18	
+926002	26	1|decorate_22|26014		1|decorate_16|26012		1|decorate_17|26013
+926003	26	0		1|decorate_15		0
+926004	26	0	1|decorate_13|26011	0		1|decorate_14
+926005	26	1|decorate_12|26010		1|decorate_11|26009		0
+926006	26	0			0	1|decorate_10|26008
+926007	26	1|decorate_9|26007		1|decorate_8|26006		0
+926008	26		1|decorate_7|26004		1|decorate_6	1|decorate_5|26005
+926009	26	1|decorate_4|26003		1|decorate_3|26002		0
+926010	26		0		0	1|decorate_2|26001
+927001	27	1|decorate_13|27015	0	1|decorate_7	0	1|decorate_29
+927002	27			1|decorate_6|27014		0
+927003	27	1|decorate_12|27012		1|decorate_5		1|decorate_30|27013
+927004	27		0		0	1|decorate_22
+927005	27	0	1|decorate_4|27011		1|decorate_27|27010	
+927006	27	1|decorate_11|27008			0	1|decorate_26|27009
+927007	27		1|decorate_3	1|decorate_3|27007		0
+927008	27	1|decorate_10|27005		0		1|decorate_18|27006
+927009	27	0	1|decorate_2|27004		1|decorate_20|27003	
+927010	27	1|decorate_9|27001		1|decorate_20		1|decorate_19|27002
+928001	28	0	1|decorate_21|28015		1|decorate_18	
+928002	28	1|decorate_22|28014		1|decorate_16|28012		1|decorate_17|28013
+928003	28	0		1|decorate_15		0
+928004	28	0	1|decorate_13|28011	0		1|decorate_14
+928005	28	1|decorate_12|28010		1|decorate_11|28009		0
+928006	28	0			0	1|decorate_10|28008
+928007	28	1|decorate_9|28007		1|decorate_8|28006		0
+928008	28		1|decorate_7|28004		1|decorate_6	1|decorate_5|28005
+928009	28	1|decorate_4|28003		1|decorate_3|28002		0
+928010	28		0		0	1|decorate_2|28001
+929001	29	1|decorate_13|29015	0	1|decorate_7	0	1|decorate_29
+929002	29			1|decorate_6|29014		0
+929003	29	1|decorate_12|29012		1|decorate_5		1|decorate_30|29013
+929004	29		0		0	1|decorate_22
+929005	29	0	1|decorate_4|29011		1|decorate_27|29010	
+929006	29	1|decorate_11|29008			0	1|decorate_26|29009
+929007	29		1|decorate_3	1|decorate_3|29007		0
+929008	29	1|decorate_10|29005		0		1|decorate_18|29006
+929009	29	0	1|decorate_2|29004		1|decorate_20|29003	
+929010	29	1|decorate_9|29001		1|decorate_20		1|decorate_19|29002
+930001	30	0	1|decorate_21|30015		1|decorate_18	
+930002	30	1|decorate_22|30014		1|decorate_16|30012		1|decorate_17|30013
+930003	30	0		1|decorate_15		0
+930004	30	0	1|decorate_13|30011	0		1|decorate_14
+930005	30	1|decorate_12|30010		1|decorate_11|30009		0
+930006	30	0			0	1|decorate_10|30008
+930007	30	1|decorate_9|30007		1|decorate_8|30006		0
+930008	30		1|decorate_7|30004		1|decorate_6	1|decorate_5|30005
+930009	30	1|decorate_4|30003		1|decorate_3|30002		0
+930010	30		0		0	1|decorate_2|30001
+931001	31	1|decorate_2|31015	0	1|decorate_7	0	1|decorate_17
+931002	31			1|decorate_9|31014		0
+931003	31	1|decorate_30|31012		1|decorate_6		1|decorate_19|31013
+931004	31		0		0	1|decorate_18
+931005	31	0	1|decorate_28|31011		1|decorate_5|31010	
+931006	31	1|decorate_29|31008			0	1|decorate_2|31009
+931007	31		1|decorate_9	1|decorate_24|31007		0
+931008	31	1|decorate_8|31005		0		1|decorate_15|31006
+931009	31	0	1|decorate_14|31004		1|decorate_10|31003	
+931010	31	1|decorate_18|31001		1|decorate_17		1|decorate_16|31002
+932001	32	0	1|decorate_21|32015		1|decorate_20	
+932002	32	1|decorate_22|32014		1|decorate_23|32012		1|decorate_6|32013
+932003	32	0		1|decorate_24		0
+932004	32	0	1|decorate_25|32011	0		1|decorate_16
+932005	32	1|decorate_2|32010		1|decorate_3|32009		0
+932006	32	0			0	1|decorate_4|32008
+932007	32	1|decorate_3|32007		1|decorate_5|32006		0
+932008	32		1|decorate_6|32004		1|decorate_30	1|decorate_2|32005
+932009	32	1|decorate_7|32003		1|decorate_8|32002		0
+932010	32		0		0	1|decorate_9|32001
+933001	33	1|decorate_28			1|decorate_18|33015	
+933002	33	1|decorate_27|33013			0	1|decorate_8|33014
+933003	33		0	1|decorate_17|33012	0	
+933004	33	1|decorate_26|33011	1|decorate_9			1|decorate_7|33010
+933005	33	0		1|decorate_16|33009	0	
+933006	33	1|decorate_25|33007			1|decorate_19	1|decorate_6|33008
+933007	33		0	1|decorate_15|33006	0	0
+933008	33	1|decorate_24|33004				1|decorate_21|33005
+933009	33		0	1|decorate_12|33003	0	
+933010	33	1|decorate_22|33001	1|decorate_8		1|decorate_4	1|decorate_20|33002
+934001	34		1|decorate_8	1|decorate_12|34014	1|decorate_29|34015	
+934002	34	1|decorate_5|34013				
+934003	34	0	1|decorate_5|34012	1|decorate_24	1|decorate_18|34011	0
+934004	34	1|decorate_23|34009		1|decorate_12|34008		1|decorate_2|34010
+934005	34		0		0	
+934006	34		1|decorate_4	1|decorate_23|34007		1|decorate_4
+934007	34	1|decorate_22|34005			0	1|decorate_9|34006
+934008	34	1|decorate_21	1|decorate_3|34004		1|decorate_9	
+934009	34	1|decorate_20|34003		0	1|decorate_17|34002	1|decorate_15
+934010	34		1|decorate_25			1|decorate_7|34001
+935001	35	1|decorate_19|35015	0	1|decorate_14	0	1|decorate_29
+935002	35			1|decorate_18|35014		0
+935003	35	1|decorate_29|35012		1|decorate_22		1|decorate_17|35013
+935004	35		0		0	1|decorate_11
+935005	35	0	1|decorate_10|35011		1|decorate_28|35010	
+935006	35	1|decorate_25|35008			0	1|decorate_21|35009
+935007	35		1|decorate_6	1|decorate_24|35007		0
+935008	35	1|decorate_22|35005		0		1|decorate_15|35006
+935009	35	0	1|decorate_2|35004		1|decorate_30|35003	
+935010	35	1|decorate_18|35001		1|decorate_11		1|decorate_9|35002
+936001	36	0	1|decorate_2|36015		1|decorate_6	
+936002	36	1|decorate_17|36014		1|decorate_22|36012		1|decorate_30|36013
+936003	36	0		1|decorate_10		0
+936004	36	0	1|decorate_7|36011	0		1|decorate_23
+936005	36	1|decorate_16|36010		1|decorate_9|36009		0
+936006	36	0			0	1|decorate_13|36008
+936007	36	1|decorate_15|36007		1|decorate_7|36006		0
+936008	36		1|decorate_8|36004		1|decorate_11	1|decorate_3|36005
+936009	36	1|decorate_14|36003		1|decorate_6|36002		0
+936010	36		0		0	1|decorate_24|36001
+937001	37	1|decorate_13|37015	0	1|decorate_7	0	1|decorate_29
+937002	37			1|decorate_6|37014		0
+937003	37	1|decorate_12|37012		1|decorate_5		1|decorate_30|37013
+937004	37		0		0	1|decorate_22
+937005	37	0	1|decorate_4|37011		1|decorate_27|37010	
+937006	37	1|decorate_11|37008			0	1|decorate_26|37009
+937007	37		1|decorate_3	1|decorate_3|37007		0
+937008	37	1|decorate_10|37005		0		1|decorate_18|37006
+937009	37	0	1|decorate_2|37004		1|decorate_20|37003	
+937010	37	1|decorate_9|37001		1|decorate_20		1|decorate_19|37002
+938001	38	0	1|decorate_21|38015		1|decorate_18	
+938002	38	1|decorate_22|38014		1|decorate_16|38012		1|decorate_17|38013
+938003	38	0		1|decorate_15		0
+938004	38	0	1|decorate_13|38011	0		1|decorate_14
+938005	38	1|decorate_12|38010		1|decorate_11|38009		0
+938006	38	0			0	1|decorate_10|38008
+938007	38	1|decorate_9|38007		1|decorate_8|38006		0
+938008	38		1|decorate_7|38004		1|decorate_6	1|decorate_5|38005
+938009	38	1|decorate_4|38003		1|decorate_3|38002		0
+938010	38		0		0	1|decorate_2|38001
+939001	39	1|decorate_13|39015	0	1|decorate_7	0	1|decorate_29
+939002	39			1|decorate_6|39014		0
+939003	39	1|decorate_12|39012		1|decorate_5		1|decorate_30|39013
+939004	39		0		0	1|decorate_22
+939005	39	0	1|decorate_4|39011		1|decorate_27|39010	
+939006	39	1|decorate_11|39008			0	1|decorate_26|39009
+939007	39		1|decorate_3	1|decorate_3|39007		0
+939008	39	1|decorate_10|39005		0		1|decorate_18|39006
+939009	39	0	1|decorate_2|39004		1|decorate_20|39003	
+939010	39	1|decorate_9|39001		1|decorate_20		1|decorate_19|39002
+940001	40	0	1|decorate_21|40015		1|decorate_18	
+940002	40	1|decorate_22|40014		1|decorate_16|40012		1|decorate_17|40013
+940003	40	0		1|decorate_15		0
+940004	40	0	1|decorate_13|40011	0		1|decorate_14
+940005	40	1|decorate_12|40010		1|decorate_11|40009		0
+940006	40	0			0	1|decorate_10|40008
+940007	40	1|decorate_9|40007		1|decorate_8|40006		0
+940008	40		1|decorate_7|40004		1|decorate_6	1|decorate_5|40005
+940009	40	1|decorate_4|40003		1|decorate_3|40002		0
+940010	40		0		0	1|decorate_2|40001
+941001	41	1|decorate_2|41015	0	1|decorate_7	0	1|decorate_17
+941002	41			1|decorate_9|41014		0
+941003	41	1|decorate_30|41012		1|decorate_6		1|decorate_19|41013
+941004	41		0		0	1|decorate_18
+941005	41	0	1|decorate_28|41011		1|decorate_5|41010	
+941006	41	1|decorate_29|41008			0	1|decorate_2|41009
+941007	41		1|decorate_9	1|decorate_24|41007		0
+941008	41	1|decorate_8|41005		0		1|decorate_15|41006
+941009	41	0	1|decorate_14|41004		1|decorate_10|41003	
+941010	41	1|decorate_18|41001		1|decorate_17		1|decorate_16|41002
+942001	42	0	1|decorate_21|42015		1|decorate_20	
+942002	42	1|decorate_22|42014		1|decorate_23|42012		1|decorate_6|42013
+942003	42	0		1|decorate_24		0
+942004	42	0	1|decorate_25|42011	0		1|decorate_16
+942005	42	1|decorate_2|42010		1|decorate_3|42009		0
+942006	42	0			0	1|decorate_4|42008
+942007	42	1|decorate_3|42007		1|decorate_5|42006		0
+942008	42		1|decorate_6|42004		1|decorate_30	1|decorate_2|42005
+942009	42	1|decorate_7|42003		1|decorate_8|42002		0
+942010	42		0		0	1|decorate_9|42001
+943001	43	1|decorate_28			1|decorate_18|43015	
+943002	43	1|decorate_27|43013			0	1|decorate_8|43014
+943003	43		0	1|decorate_17|43012	0	
+943004	43	1|decorate_26|43011	1|decorate_9			1|decorate_7|43010
+943005	43	0		1|decorate_16|43009	0	
+943006	43	1|decorate_25|43007			1|decorate_19	1|decorate_6|43008
+943007	43		0	1|decorate_15|43006	0	0
+943008	43	1|decorate_24|43004				1|decorate_21|43005
+943009	43		0	1|decorate_12|43003	0	
+943010	43	1|decorate_22|43001	1|decorate_8		1|decorate_4	1|decorate_20|43002
+944001	44		1|decorate_8	1|decorate_12|44014	1|decorate_29|44015	
+944002	44	1|decorate_5|44013				
+944003	44	0	1|decorate_5|44012	1|decorate_24	1|decorate_18|44011	0
+944004	44	1|decorate_23|44009		1|decorate_12|44008		1|decorate_2|44010
+944005	44		0		0	
+944006	44		1|decorate_4	1|decorate_23|44007		1|decorate_4
+944007	44	1|decorate_22|44005			0	1|decorate_9|44006
+944008	44	1|decorate_21	1|decorate_3|44004		1|decorate_9	
+944009	44	1|decorate_20|44003		0	1|decorate_17|44002	1|decorate_15
+944010	44		1|decorate_25			1|decorate_7|44001
+945001	45	1|decorate_19|45015	0	1|decorate_14	0	1|decorate_29
+945002	45			1|decorate_18|45014		0
+945003	45	1|decorate_29|45012		1|decorate_22		1|decorate_17|45013
+945004	45		0		0	1|decorate_11
+945005	45	0	1|decorate_10|45011		1|decorate_28|45010	
+945006	45	1|decorate_25|45008			0	1|decorate_21|45009
+945007	45		1|decorate_6	1|decorate_24|45007		0
+945008	45	1|decorate_22|45005		0		1|decorate_15|45006
+945009	45	0	1|decorate_2|45004		1|decorate_30|45003	
+945010	45	1|decorate_18|45001		1|decorate_11		1|decorate_9|45002
+946001	46	0	1|decorate_2|46015		1|decorate_6	
+946002	46	1|decorate_17|46014		1|decorate_22|46012		1|decorate_30|46013
+946003	46	0		1|decorate_10		0
+946004	46	0	1|decorate_7|46011	0		1|decorate_23
+946005	46	1|decorate_16|46010		1|decorate_9|46009		0
+946006	46	0			0	1|decorate_13|46008
+946007	46	1|decorate_15|46007		1|decorate_7|46006		0
+946008	46		1|decorate_8|46004		1|decorate_11	1|decorate_3|46005
+946009	46	1|decorate_14|46003		1|decorate_6|46002		0
+946010	46		0		0	1|decorate_24|46001
+947001	47	1|decorate_13|47015	0	1|decorate_7	0	1|decorate_29
+947002	47			1|decorate_6|47014		0
+947003	47	1|decorate_12|47012		1|decorate_5		1|decorate_30|47013
+947004	47		0		0	1|decorate_22
+947005	47	0	1|decorate_4|47011		1|decorate_27|47010	
+947006	47	1|decorate_11|47008			0	1|decorate_26|47009
+947007	47		1|decorate_3	1|decorate_3|47007		0
+947008	47	1|decorate_10|47005		0		1|decorate_18|47006
+947009	47	0	1|decorate_2|47004		1|decorate_20|47003	
+947010	47	1|decorate_9|47001		1|decorate_20		1|decorate_19|47002
+948001	48	0	1|decorate_21|48015		1|decorate_18	
+948002	48	1|decorate_22|48014		1|decorate_16|48012		1|decorate_17|48013
+948003	48	0		1|decorate_15		0
+948004	48	0	1|decorate_13|48011	0		1|decorate_14
+948005	48	1|decorate_12|48010		1|decorate_11|48009		0
+948006	48	0			0	1|decorate_10|48008
+948007	48	1|decorate_9|48007		1|decorate_8|48006		0
+948008	48		1|decorate_7|48004		1|decorate_6	1|decorate_5|48005
+948009	48	1|decorate_4|48003		1|decorate_3|48002		0
+948010	48		0		0	1|decorate_2|48001
+949001	49	1|decorate_13|49015	0	1|decorate_7	0	1|decorate_29
+949002	49			1|decorate_6|49014		0
+949003	49	1|decorate_12|49012		1|decorate_5		1|decorate_30|49013
+949004	49		0		0	1|decorate_22
+949005	49	0	1|decorate_4|49011		1|decorate_27|49010	
+949006	49	1|decorate_11|49008			0	1|decorate_26|49009
+949007	49		1|decorate_3	1|decorate_3|49007		0
+949008	49	1|decorate_10|49005		0		1|decorate_18|49006
+949009	49	0	1|decorate_2|49004		1|decorate_20|49003	
+949010	49	1|decorate_9|49001		1|decorate_20		1|decorate_19|49002
+950001	50	0	1|decorate_21|50015		1|decorate_18	
+950002	50	1|decorate_22|50014		1|decorate_16|50012		1|decorate_17|50013
+950003	50	0		1|decorate_15		0
+950004	50	0	1|decorate_13|50011	0		1|decorate_14
+950005	50	1|decorate_12|50010		1|decorate_11|50009		0
+950006	50	0			0	1|decorate_10|50008
+950007	50	1|decorate_9|50007		1|decorate_8|50006		0
+950008	50		1|decorate_7|50004		1|decorate_6	1|decorate_5|50005
+950009	50	1|decorate_4|50003		1|decorate_3|50002		0
+950010	50		0		0	1|decorate_2|50001
+951001	51	1|decorate_2|51015	0	1|decorate_7	0	1|decorate_17
+951002	51			1|decorate_9|51014		0
+951003	51	1|decorate_30|51012		1|decorate_6		1|decorate_19|51013
+951004	51		0		0	1|decorate_18
+951005	51	0	1|decorate_28|51011		1|decorate_5|51010	
+951006	51	1|decorate_29|51008			0	1|decorate_2|51009
+951007	51		1|decorate_9	1|decorate_24|51007		0
+951008	51	1|decorate_8|51005		0		1|decorate_15|51006
+951009	51	0	1|decorate_14|51004		1|decorate_10|51003	
+951010	51	1|decorate_18|51001		1|decorate_17		1|decorate_16|51002
+952001	52	0	1|decorate_21|52015		1|decorate_20	
+952002	52	1|decorate_22|52014		1|decorate_23|52012		1|decorate_6|52013
+952003	52	0		1|decorate_24		0
+952004	52	0	1|decorate_25|52011	0		1|decorate_16
+952005	52	1|decorate_2|52010		1|decorate_3|52009		0
+952006	52	0			0	1|decorate_4|52008
+952007	52	1|decorate_3|52007		1|decorate_5|52006		0
+952008	52		1|decorate_6|52004		1|decorate_30	1|decorate_2|52005
+952009	52	1|decorate_7|52003		1|decorate_8|52002		0
+952010	52		0		0	1|decorate_9|52001
+953001	53	1|decorate_28			1|decorate_18|53015	
+953002	53	1|decorate_27|53013			0	1|decorate_8|53014
+953003	53		0	1|decorate_17|53012	0	
+953004	53	1|decorate_26|53011	1|decorate_9			1|decorate_7|53010
+953005	53	0		1|decorate_16|53009	0	
+953006	53	1|decorate_25|53007			1|decorate_19	1|decorate_6|53008
+953007	53		0	1|decorate_15|53006	0	0
+953008	53	1|decorate_24|53004				1|decorate_21|53005
+953009	53		0	1|decorate_12|53003	0	
+953010	53	1|decorate_22|53001	1|decorate_8		1|decorate_4	1|decorate_20|53002
+954001	54		1|decorate_8	1|decorate_12|54014	1|decorate_29|54015	
+954002	54	1|decorate_5|54013				
+954003	54	0	1|decorate_5|54012	1|decorate_24	1|decorate_18|54011	0
+954004	54	1|decorate_23|54009		1|decorate_12|54008		1|decorate_2|54010
+954005	54		0		0	
+954006	54		1|decorate_4	1|decorate_23|54007		1|decorate_4
+954007	54	1|decorate_22|54005			0	1|decorate_9|54006
+954008	54	1|decorate_21	1|decorate_3|54004		1|decorate_9	
+954009	54	1|decorate_20|54003		0	1|decorate_17|54002	1|decorate_15
+954010	54		1|decorate_25			1|decorate_7|54001
+955001	55	1|decorate_19|55015	0	1|decorate_14	0	1|decorate_29
+955002	55			1|decorate_18|55014		0
+955003	55	1|decorate_29|55012		1|decorate_22		1|decorate_17|55013
+955004	55		0		0	1|decorate_11
+955005	55	0	1|decorate_10|55011		1|decorate_28|55010	
+955006	55	1|decorate_25|55008			0	1|decorate_21|55009
+955007	55		1|decorate_6	1|decorate_24|55007		0
+955008	55	1|decorate_22|55005		0		1|decorate_15|55006
+955009	55	0	1|decorate_2|55004		1|decorate_30|55003	
+955010	55	1|decorate_18|55001		1|decorate_11		1|decorate_9|55002
+956001	56	0	1|decorate_2|56015		1|decorate_6	
+956002	56	1|decorate_17|56014		1|decorate_22|56012		1|decorate_30|56013
+956003	56	0		1|decorate_10		0
+956004	56	0	1|decorate_7|56011	0		1|decorate_23
+956005	56	1|decorate_16|56010		1|decorate_9|56009		0
+956006	56	0			0	1|decorate_13|56008
+956007	56	1|decorate_15|56007		1|decorate_7|56006		0
+956008	56		1|decorate_8|56004		1|decorate_11	1|decorate_3|56005
+956009	56	1|decorate_14|56003		1|decorate_6|56002		0
+956010	56		0		0	1|decorate_24|56001
+957001	57	1|decorate_13|57015	0	1|decorate_7	0	1|decorate_29
+957002	57			1|decorate_6|57014		0
+957003	57	1|decorate_12|57012		1|decorate_5		1|decorate_30|57013
+957004	57		0		0	1|decorate_22
+957005	57	0	1|decorate_4|57011		1|decorate_27|57010	
+957006	57	1|decorate_11|57008			0	1|decorate_26|57009
+957007	57		1|decorate_3	1|decorate_3|57007		0
+957008	57	1|decorate_10|57005		0		1|decorate_18|57006
+957009	57	0	1|decorate_2|57004		1|decorate_20|57003	
+957010	57	1|decorate_9|57001		1|decorate_20		1|decorate_19|57002
+958001	58	0	1|decorate_21|58015		1|decorate_18	
+958002	58	1|decorate_22|58014		1|decorate_16|58012		1|decorate_17|58013
+958003	58	0		1|decorate_15		0
+958004	58	0	1|decorate_13|58011	0		1|decorate_14
+958005	58	1|decorate_12|58010		1|decorate_11|58009		0
+958006	58	0			0	1|decorate_10|58008
+958007	58	1|decorate_9|58007		1|decorate_8|58006		0
+958008	58		1|decorate_7|58004		1|decorate_6	1|decorate_5|58005
+958009	58	1|decorate_4|58003		1|decorate_3|58002		0
+958010	58		0		0	1|decorate_2|58001
+959001	59	1|decorate_13|59015	0	1|decorate_7	0	1|decorate_29
+959002	59			1|decorate_6|59014		0
+959003	59	1|decorate_12|59012		1|decorate_5		1|decorate_30|59013
+959004	59		0		0	1|decorate_22
+959005	59	0	1|decorate_4|59011		1|decorate_27|59010	
+959006	59	1|decorate_11|59008			0	1|decorate_26|59009
+959007	59		1|decorate_3	1|decorate_3|59007		0
+959008	59	1|decorate_10|59005		0		1|decorate_18|59006
+959009	59	0	1|decorate_2|59004		1|decorate_20|59003	
+959010	59	1|decorate_9|59001		1|decorate_20		1|decorate_19|59002
+960001	60	0	1|decorate_21|60015		1|decorate_18	
+960002	60	1|decorate_22|60014		1|decorate_16|60012		1|decorate_17|60013
+960003	60	0		1|decorate_15		0
+960004	60	0	1|decorate_13|60011	0		1|decorate_14
+960005	60	1|decorate_12|60010		1|decorate_11|60009		0
+960006	60	0			0	1|decorate_10|60008
+960007	60	1|decorate_9|60007		1|decorate_8|60006		0
+960008	60		1|decorate_7|60004		1|decorate_6	1|decorate_5|60005
+960009	60	1|decorate_4|60003		1|decorate_3|60002		0
+960010	60		0		0	1|decorate_2|60001
+961001	61	1|decorate_2|61015	0	1|decorate_7	0	1|decorate_17
+961002	61			1|decorate_9|61014		0
+961003	61	1|decorate_30|61012		1|decorate_6		1|decorate_19|61013
+961004	61		0		0	1|decorate_18
+961005	61	0	1|decorate_28|61011		1|decorate_5|61010	
+961006	61	1|decorate_29|61008			0	1|decorate_2|61009
+961007	61		1|decorate_9	1|decorate_24|61007		0
+961008	61	1|decorate_8|61005		0		1|decorate_15|61006
+961009	61	0	1|decorate_14|61004		1|decorate_10|61003	
+961010	61	1|decorate_18|61001		1|decorate_17		1|decorate_16|61002
+962001	62	0	1|decorate_21|62015		1|decorate_20	
+962002	62	1|decorate_22|62014		1|decorate_23|62012		1|decorate_6|62013
+962003	62	0		1|decorate_24		0
+962004	62	0	1|decorate_25|62011	0		1|decorate_16
+962005	62	1|decorate_2|62010		1|decorate_3|62009		0
+962006	62	0			0	1|decorate_4|62008
+962007	62	1|decorate_3|62007		1|decorate_5|62006		0
+962008	62		1|decorate_6|62004		1|decorate_30	1|decorate_2|62005
+962009	62	1|decorate_7|62003		1|decorate_8|62002		0
+962010	62		0		0	1|decorate_9|62001
+963001	63	1|decorate_28			1|decorate_18|63015	
+963002	63	1|decorate_27|63013			0	1|decorate_8|63014
+963003	63		0	1|decorate_17|63012	0	
+963004	63	1|decorate_26|63011	1|decorate_9			1|decorate_7|63010
+963005	63	0		1|decorate_16|63009	0	
+963006	63	1|decorate_25|63007			1|decorate_19	1|decorate_6|63008
+963007	63		0	1|decorate_15|63006	0	0
+963008	63	1|decorate_24|63004				1|decorate_21|63005
+963009	63		0	1|decorate_12|63003	0	
+963010	63	1|decorate_22|63001	1|decorate_8		1|decorate_4	1|decorate_20|63002
+964001	64		1|decorate_8	1|decorate_12|64014	1|decorate_29|64015	
+964002	64	1|decorate_5|64013				
+964003	64	0	1|decorate_5|64012	1|decorate_24	1|decorate_18|64011	0
+964004	64	1|decorate_23|64009		1|decorate_12|64008		1|decorate_2|64010
+964005	64		0		0	
+964006	64		1|decorate_4	1|decorate_23|64007		1|decorate_4
+964007	64	1|decorate_22|64005			0	1|decorate_9|64006
+964008	64	1|decorate_21	1|decorate_3|64004		1|decorate_9	
+964009	64	1|decorate_20|64003		0	1|decorate_17|64002	1|decorate_15
+964010	64		1|decorate_25			1|decorate_7|64001
+965001	65	1|decorate_19|65015	0	1|decorate_14	0	1|decorate_29
+965002	65			1|decorate_18|65014		0
+965003	65	1|decorate_29|65012		1|decorate_22		1|decorate_17|65013
+965004	65		0		0	1|decorate_11
+965005	65	0	1|decorate_10|65011		1|decorate_28|65010	
+965006	65	1|decorate_25|65008			0	1|decorate_21|65009
+965007	65		1|decorate_6	1|decorate_24|65007		0
+965008	65	1|decorate_22|65005		0		1|decorate_15|65006
+965009	65	0	1|decorate_2|65004		1|decorate_30|65003	
+965010	65	1|decorate_18|65001		1|decorate_11		1|decorate_9|65002
+966001	66	0	1|decorate_2|66015		1|decorate_6	
+966002	66	1|decorate_17|66014		1|decorate_22|66012		1|decorate_30|66013
+966003	66	0		1|decorate_10		0
+966004	66	0	1|decorate_7|66011	0		1|decorate_23
+966005	66	1|decorate_16|66010		1|decorate_9|66009		0
+966006	66	0			0	1|decorate_13|66008
+966007	66	1|decorate_15|66007		1|decorate_7|66006		0
+966008	66		1|decorate_8|66004		1|decorate_11	1|decorate_3|66005
+966009	66	1|decorate_14|66003		1|decorate_6|66002		0
+966010	66		0		0	1|decorate_24|66001
+967001	67	1|decorate_13|67015	0	1|decorate_7	0	1|decorate_29
+967002	67			1|decorate_6|67014		0
+967003	67	1|decorate_12|67012		1|decorate_5		1|decorate_30|67013
+967004	67		0		0	1|decorate_22
+967005	67	0	1|decorate_4|67011		1|decorate_27|67010	
+967006	67	1|decorate_11|67008			0	1|decorate_26|67009
+967007	67		1|decorate_3	1|decorate_3|67007		0
+967008	67	1|decorate_10|67005		0		1|decorate_18|67006
+967009	67	0	1|decorate_2|67004		1|decorate_20|67003	
+967010	67	1|decorate_9|67001		1|decorate_20		1|decorate_19|67002
+968001	68	0	1|decorate_21|68015		1|decorate_18	
+968002	68	1|decorate_22|68014		1|decorate_16|68012		1|decorate_17|68013
+968003	68	0		1|decorate_15		0
+968004	68	0	1|decorate_13|68011	0		1|decorate_14
+968005	68	1|decorate_12|68010		1|decorate_11|68009		0
+968006	68	0			0	1|decorate_10|68008
+968007	68	1|decorate_9|68007		1|decorate_8|68006		0
+968008	68		1|decorate_7|68004		1|decorate_6	1|decorate_5|68005
+968009	68	1|decorate_4|68003		1|decorate_3|68002		0
+968010	68		0		0	1|decorate_2|68001
+969001	69	1|decorate_13|69015	0	1|decorate_7	0	1|decorate_29
+969002	69			1|decorate_6|69014		0
+969003	69	1|decorate_12|69012		1|decorate_5		1|decorate_30|69013
+969004	69		0		0	1|decorate_22
+969005	69	0	1|decorate_4|69011		1|decorate_27|69010	
+969006	69	1|decorate_11|69008			0	1|decorate_26|69009
+969007	69		1|decorate_3	1|decorate_3|69007		0
+969008	69	1|decorate_10|69005		0		1|decorate_18|69006
+969009	69	0	1|decorate_2|69004		1|decorate_20|69003	
+969010	69	1|decorate_9|69001		1|decorate_20		1|decorate_19|69002
+970001	70	0	1|decorate_21|70015		1|decorate_18	
+970002	70	1|decorate_22|70014		1|decorate_16|70012		1|decorate_17|70013
+970003	70	0		1|decorate_15		0
+970004	70	0	1|decorate_13|70011	0		1|decorate_14
+970005	70	1|decorate_12|70010		1|decorate_11|70009		0
+970006	70	0			0	1|decorate_10|70008
+970007	70	1|decorate_9|70007		1|decorate_8|70006		0
+970008	70		1|decorate_7|70004		1|decorate_6	1|decorate_5|70005
+970009	70	1|decorate_4|70003		1|decorate_3|70002		0
+970010	70		0		0	1|decorate_2|70001
+971001	71	1|decorate_2|71015	0	1|decorate_7	0	1|decorate_17
+971002	71			1|decorate_9|71014		0
+971003	71	1|decorate_30|71012		1|decorate_6		1|decorate_19|71013
+971004	71		0		0	1|decorate_18
+971005	71	0	1|decorate_28|71011		1|decorate_5|71010	
+971006	71	1|decorate_29|71008			0	1|decorate_2|71009
+971007	71		1|decorate_9	1|decorate_24|71007		0
+971008	71	1|decorate_8|71005		0		1|decorate_15|71006
+971009	71	0	1|decorate_14|71004		1|decorate_10|71003	
+971010	71	1|decorate_18|71001		1|decorate_17		1|decorate_16|71002
+972001	72	0	1|decorate_21|72015		1|decorate_20	
+972002	72	1|decorate_22|72014		1|decorate_23|72012		1|decorate_6|72013
+972003	72	0		1|decorate_24		0
+972004	72	0	1|decorate_25|72011	0		1|decorate_16
+972005	72	1|decorate_2|72010		1|decorate_3|72009		0
+972006	72	0			0	1|decorate_4|72008
+972007	72	1|decorate_3|72007		1|decorate_5|72006		0
+972008	72		1|decorate_6|72004		1|decorate_30	1|decorate_2|72005
+972009	72	1|decorate_7|72003		1|decorate_8|72002		0
+972010	72		0		0	1|decorate_9|72001
+973001	73	1|decorate_28			1|decorate_18|73015	
+973002	73	1|decorate_27|73013			0	1|decorate_8|73014
+973003	73		0	1|decorate_17|73012	0	
+973004	73	1|decorate_26|73011	1|decorate_9			1|decorate_7|73010
+973005	73	0		1|decorate_16|73009	0	
+973006	73	1|decorate_25|73007			1|decorate_19	1|decorate_6|73008
+973007	73		0	1|decorate_15|73006	0	0
+973008	73	1|decorate_24|73004				1|decorate_21|73005
+973009	73		0	1|decorate_12|73003	0	
+973010	73	1|decorate_22|73001	1|decorate_8		1|decorate_4	1|decorate_20|73002
+974001	74		1|decorate_8	1|decorate_12|74014	1|decorate_29|74015	
+974002	74	1|decorate_5|74013				
+974003	74	0	1|decorate_5|74012	1|decorate_24	1|decorate_18|74011	0
+974004	74	1|decorate_23|74009		1|decorate_12|74008		1|decorate_2|74010
+974005	74		0		0	
+974006	74		1|decorate_4	1|decorate_23|74007		1|decorate_4
+974007	74	1|decorate_22|74005			0	1|decorate_9|74006
+974008	74	1|decorate_21	1|decorate_3|74004		1|decorate_9	
+974009	74	1|decorate_20|74003		0	1|decorate_17|74002	1|decorate_15
+974010	74		1|decorate_25			1|decorate_7|74001
+975001	75	1|decorate_19|75015	0	1|decorate_14	0	1|decorate_29
+975002	75			1|decorate_18|75014		0
+975003	75	1|decorate_29|75012		1|decorate_22		1|decorate_17|75013
+975004	75		0		0	1|decorate_11
+975005	75	0	1|decorate_10|75011		1|decorate_28|75010	
+975006	75	1|decorate_25|75008			0	1|decorate_21|75009
+975007	75		1|decorate_6	1|decorate_24|75007		0
+975008	75	1|decorate_22|75005		0		1|decorate_15|75006
+975009	75	0	1|decorate_2|75004		1|decorate_30|75003	
+975010	75	1|decorate_18|75001		1|decorate_11		1|decorate_9|75002
+976001	76	0	1|decorate_2|76015		1|decorate_6	
+976002	76	1|decorate_17|76014		1|decorate_22|76012		1|decorate_30|76013
+976003	76	0		1|decorate_10		0
+976004	76	0	1|decorate_7|76011	0		1|decorate_23
+976005	76	1|decorate_16|76010		1|decorate_9|76009		0
+976006	76	0			0	1|decorate_13|76008
+976007	76	1|decorate_15|76007		1|decorate_7|76006		0
+976008	76		1|decorate_8|76004		1|decorate_11	1|decorate_3|76005
+976009	76	1|decorate_14|76003		1|decorate_6|76002		0
+976010	76		0		0	1|decorate_24|76001
+977001	77	1|decorate_13|77015	0	1|decorate_7	0	1|decorate_29
+977002	77			1|decorate_6|77014		0
+977003	77	1|decorate_12|77012		1|decorate_5		1|decorate_30|77013
+977004	77		0		0	1|decorate_22
+977005	77	0	1|decorate_4|77011		1|decorate_27|77010	
+977006	77	1|decorate_11|77008			0	1|decorate_26|77009
+977007	77		1|decorate_3	1|decorate_3|77007		0
+977008	77	1|decorate_10|77005		0		1|decorate_18|77006
+977009	77	0	1|decorate_2|77004		1|decorate_20|77003	
+977010	77	1|decorate_9|77001		1|decorate_20		1|decorate_19|77002
+978001	78	0	1|decorate_21|78015		1|decorate_18	
+978002	78	1|decorate_22|78014		1|decorate_16|78012		1|decorate_17|78013
+978003	78	0		1|decorate_15		0
+978004	78	0	1|decorate_13|78011	0		1|decorate_14
+978005	78	1|decorate_12|78010		1|decorate_11|78009		0
+978006	78	0			0	1|decorate_10|78008
+978007	78	1|decorate_9|78007		1|decorate_8|78006		0
+978008	78		1|decorate_7|78004		1|decorate_6	1|decorate_5|78005
+978009	78	1|decorate_4|78003		1|decorate_3|78002		0
+978010	78		0		0	1|decorate_2|78001
+979001	79	1|decorate_13|79015	0	1|decorate_7	0	1|decorate_29
+979002	79			1|decorate_6|79014		0
+979003	79	1|decorate_12|79012		1|decorate_5		1|decorate_30|79013
+979004	79		0		0	1|decorate_22
+979005	79	0	1|decorate_4|79011		1|decorate_27|79010	
+979006	79	1|decorate_11|79008			0	1|decorate_26|79009
+979007	79		1|decorate_3	1|decorate_3|79007		0
+979008	79	1|decorate_10|79005		0		1|decorate_18|79006
+979009	79	0	1|decorate_2|79004		1|decorate_20|79003	
+979010	79	1|decorate_9|79001		1|decorate_20		1|decorate_19|79002
+980001	80	0	1|decorate_21|80015		1|decorate_18	
+980002	80	1|decorate_22|80014		1|decorate_16|80012		1|decorate_17|80013
+980003	80	0		1|decorate_15		0
+980004	80	0	1|decorate_13|80011	0		1|decorate_14
+980005	80	1|decorate_12|80010		1|decorate_11|80009		0
+980006	80	0			0	1|decorate_10|80008
+980007	80	1|decorate_9|80007		1|decorate_8|80006		0
+980008	80		1|decorate_7|80004		1|decorate_6	1|decorate_5|80005
+980009	80	1|decorate_4|80003		1|decorate_3|80002		0
+980010	80		0		0	1|decorate_2|80001
+981001	81			0	1|decorate_5|81015	
+981002	81		1|decorate_9|81013	1|decorate_7|81014	0	
+981003	81	0				
+981004	81	1|decorate_3|81012	1|decorate_2|81011		1|decorate_18	
+981005	81		0	1|decorate_14|81010		1|decorate_13|81009
+981006	81		1|decorate_18|81007		1|decorate_17|81008	
+981007	81	1|decorate_19|81006		1|decorate_24|81005		
+981008	81	0	1|decorate_29		1|decorate_23	1|decorate_21|81004
+981009	81		1|decorate_26|81002		1|decorate_25|81003	
+981010	81	1|decorate_30|81001	0			
+982001	82	0	1|decorate_21|82015		1|decorate_18	
+982002	82	1|decorate_22|82014		1|decorate_16|82012		1|decorate_17|82013
+982003	82	0		0		0
+982004	82	0	1|decorate_13|82011	1|decorate_15		1|decorate_14
+982005	82	1|decorate_12|82010		1|decorate_11|82009		0
+982006	82	0			0	1|decorate_10|82008
+982007	82	1|decorate_9|82006		1|decorate_8|82007		0
+982008	82		1|decorate_7|82004		1|decorate_6	1|decorate_5|82005
+982009	82	1|decorate_4|82003		1|decorate_3|82002		0
+982010	82		0		0	1|decorate_2|82001
+983001	83				1|decorate_11|83015	
+983002	83		1|decorate_11|83013	0	1|decorate_11|83014	0
+983003	83	1|decorate_11|83012		1|decorate_17		
+983004	83	0	1|decorate_11|83011		1|decorate_19|83010	1|decorate_15|83009
+983005	83	1|decorate_3|83007	0	1|decorate_19	1|decorate_4|83008	
+983006	83	0				
+983007	83	1|decorate_11|83006	0	0		
+983008	83		0	1|decorate_15	1|decorate_10|83005	
+983009	83	1|decorate_27|83002		1|decorate_7|83003		1|decorate_9|83004
+983010	83		0	1|decorate_28|83001	0	
+984001	84		1|decorate_8	1|decorate_12|84014	1|decorate_29|84015	
+984002	84	1|decorate_5|84013				
+984003	84	0	1|decorate_5|84012	1|decorate_24	1|decorate_18|84011	0
+984004	84	1|decorate_23|84009		1|decorate_12|84008		1|decorate_2|84010
+984005	84		0		0	
+984006	84		1|decorate_4	1|decorate_23|84007		1|decorate_4
+984007	84	1|decorate_22|84005			0	1|decorate_9|84006
+984008	84	1|decorate_21	1|decorate_3|84004		1|decorate_9	
+984009	84	1|decorate_20|84003		0	1|decorate_17|84002	1|decorate_15
+984010	84		1|decorate_25			1|decorate_7|84001
+985001	85	1|decorate_19|85015	1|decorate_24	1|decorate_14	0	1|decorate_29
+985002	85			1|decorate_18|85014		0
+985003	85		1|decorate_29|85012	1|decorate_22		1|decorate_17|85013
+985004	85		0		0	1|decorate_11
+985005	85	0	1|decorate_10|85011		1|decorate_28|85010	
+985006	85	1|decorate_25|85008			0	1|decorate_21|85009
+985007	85		1|decorate_6	1|decorate_24|85007		0
+985008	85	1|decorate_22|85005		0		1|decorate_15|85006
+985009	85	0	1|decorate_2|85004		1|decorate_30|85003	
+985010	85			1|decorate_7|85001	1|decorate_17|85002	
+986001	86	0	1|decorate_21|86015		1|decorate_18	
+986002	86	1|decorate_22|86014		1|decorate_16|86012		1|decorate_17|86013
+986003	86	0		1|decorate_15		0
+986004	86	0	1|decorate_13|86011	0		1|decorate_14
+986005	86	1|decorate_12|86010		1|decorate_11|86009		0
+986006	86	0			0	1|decorate_10|86008
+986007	86	1|decorate_9|86007		1|decorate_8|86006		0
+986008	86		1|decorate_7|86004		1|decorate_6	1|decorate_5|86005
+986009	86	1|decorate_4|86003		1|decorate_3|86002		0
+986010	86		0		0	1|decorate_2|86001
+987001	87			1|decorate_7|87014		1|decorate_5|87015
+987002	87	0	1|decorate_9|87013	0	0	
+987003	87	1|decorate_3|87012		0	1|decorate_14|87010	
+987004	87		1|decorate_2|87011		0	
+987005	87		0	1|decorate_17|87008		1|decorate_13|87009
+987006	87		1|decorate_18|87007			
+987007	87	1|decorate_19|87006		1|decorate_24|87005		1|decorate_21|87004
+987008	87	0	1|decorate_29		1|decorate_23	
+987009	87			1|decorate_20	1|decorate_25|87003	
+987010	87	1|decorate_30|87001	1|decorate_26|87002			
+988001	88		1|decorate_8	1|decorate_12|88014	1|decorate_29|88015	
+988002	88	1|decorate_5|88013				
+988003	88	0	1|decorate_5|88012	1|decorate_24	1|decorate_18|88011	0
+988004	88	1|decorate_23|88009		1|decorate_12|88008		1|decorate_2|88010
+988005	88		0		0	
+988006	88		1|decorate_4	1|decorate_23|88007		1|decorate_4
+988007	88	1|decorate_22|88005			0	1|decorate_9|88006
+988008	88	1|decorate_21	1|decorate_3|88004		1|decorate_9	
+988009	88	1|decorate_20|88003		0	1|decorate_17|88002	1|decorate_15
+988010	88		1|decorate_25			1|decorate_7|88001
+989001	89		1|decorate_11|89014	0	1|decorate_11|89015	
+989002	89	1|decorate_11|89013			0	
+989003	89		1|decorate_11|89012	1|decorate_17	1|decorate_19|89010	
+989004	89	1|decorate_11|89011				1|decorate_15|89009
+989005	89			1|decorate_19		1|decorate_4|89008
+989006	89		1|decorate_3|89007		0	
+989007	89	1|decorate_11|89006		0		
+989008	89		0	1|decorate_15	1|decorate_10|89005	0
+989009	89	1|decorate_7|89002		1|decorate_27|89003		1|decorate_9|89004
+989010	89		0	1|decorate_28|89001	0	
+990001	90	0	1|decorate_21|90015		1|decorate_18	
+990002	90	1|decorate_22|90014		1|decorate_16|90012		1|decorate_17|90013
+990003	90	0		1|decorate_15		0
+990004	90	0	1|decorate_13|90011	0		1|decorate_14
+990005	90	1|decorate_12|90010		1|decorate_11|90009		0
+990006	90	0			0	1|decorate_10|90008
+990007	90	1|decorate_9|90007		1|decorate_8|90006		0
+990008	90		1|decorate_7|90004		1|decorate_6	1|decorate_5|90005
+990009	90	1|decorate_4|90003		1|decorate_3|90002		0
+990010	90		0		0	1|decorate_2|90001

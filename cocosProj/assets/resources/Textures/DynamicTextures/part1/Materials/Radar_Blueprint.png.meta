@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "f41437cf-8ac1-4491-91d5-f8364a3f727d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Radar_Blueprint": {
+      "ver": "1.0.4",
+      "uuid": "ff0fb1b2-a03d-4f91-aeb4-43513f40315e",
+      "rawTextureUuid": "f41437cf-8ac1-4491-91d5-f8364a3f727d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -5,
+      "offsetY": -0.5,
+      "trimX": 45,
+      "trimY": 46,
+      "width": 100,
+      "height": 109,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

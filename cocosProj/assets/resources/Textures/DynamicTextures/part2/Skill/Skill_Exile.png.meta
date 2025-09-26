@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "fd68103e-3baa-40df-aee9-1ca10cc3c96e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 107,
+  "height": 107,
+  "platformSettings": {},
+  "subMetas": {
+    "Skill_Exile": {
+      "ver": "1.0.4",
+      "uuid": "be86120c-92b1-4a5c-a023-1d08127fcad5",
+      "rawTextureUuid": "fd68103e-3baa-40df-aee9-1ca10cc3c96e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -2,
+      "trimX": 11,
+      "trimY": 10,
+      "width": 85,
+      "height": 91,
+      "rawWidth": 107,
+      "rawHeight": 107,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

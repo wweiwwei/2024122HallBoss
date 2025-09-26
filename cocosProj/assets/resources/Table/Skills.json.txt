@@ -1,0 +1,446 @@
+id	Name	text1	Img	Quality	BuffType	Description	text2	Negotiation	Explore	Show
+ID	名称	名称	图片资源	品质	Buff类型	描述	描述	战力	探险推荐权重	展示BUFF
+int	string	string	string	int	int[]	string[]	string[]	int	int	int
+2001	gkey_0222	腹肌四块	Skill_Muscle	0	0|2|5	gkey_0611|gkey_2899	力量+xxx_1|5	0	0	
+2002	gkey_0223	作弊高手	Skill_Intelligence	0	0|3|5	gkey_0612|gkey_2899	智力+xxx_1|5	0	0	
+2003	gkey_0224	迅捷如风	Skill_Speed	0	0|4|5	gkey_0613|gkey_2899	速度+xxx_1|5	0	0	
+2004	gkey_0225	腹肌六块	Skill_Muscle	1	0|2|10	gkey_0611|gkey_2900	力量+xxx_1|10	0	0	
+2005	gkey_0226	高考状元	Skill_Intelligence	1	0|3|10	gkey_0612|gkey_2900	智力+xxx_1|10	0	0	
+2006	gkey_0227	一飞冲天	Skill_Speed	1	0|4|10	gkey_0613|gkey_2900	速度+xxx_1|10	0	0	
+2007	gkey_0228	腹肌八块	Skill_Muscle	2	0|2|15	gkey_0611|gkey_2901	力量+xxx_1|15	0	0	
+2008	gkey_0229	头发稀疏	Skill_Intelligence	2	0|3|15	gkey_0612|gkey_2901	智力+xxx_1|15	0	0	
+2009	gkey_0230	单身多年	Skill_Speed	2	0|4|15	gkey_0613|gkey_2901	速度+xxx_1|15	0	0	
+2010	gkey_0231	力大如牛	Skill_Muscle	3	0|2|25	gkey_0611|gkey_2902	力量+xxx_1|25	0	0	
+2011	gkey_0232	智多近妖	Skill_Intelligence	3	0|3|25	gkey_0612|gkey_2902	智力+xxx_1|25	0	0	
+2012	gkey_0233	快如闪电	Skill_Speed	3	0|4|25	gkey_0613|gkey_2902	速度+xxx_1|25	0	0	
+2013	gkey_0234	跑腿小弟	Skill_Upgrade	0	13|0|500	gkey_0614|gkey_2903	探险收益+xxx_1|5%	200	500	
+2014	gkey_0235	老商务	Skill_Upgrade	1	13|0|1000	gkey_0614|gkey_2904	探险收益+xxx_1|10%	400	1000	
+2015	gkey_0236	谈判专家	Skill_Upgrade	2	13|0|1500	gkey_0614|gkey_2905	探险收益+xxx_1|15%	600	1500	
+2016	gkey_0237	职场新人	Skill_cat	0	2|110001|500	gkey_0615|gkey_2903	猫粑粑产出总量+xxx_1|5%	200	0	
+2017	gkey_0238	带薪拉屎	Skill_cat	1	2|110001|1000	gkey_0615|gkey_2904	猫粑粑产出总量+xxx_1|10%	400	0	
+2018	gkey_0239	老油条	Skill_cat	2	2|110001|1500	gkey_0615|gkey_2905	猫粑粑产出总量+xxx_1|15%	600	0	
+2019	gkey_0240	健身小白	Skill_Sweat	0	2|110003|500	gkey_0616|gkey_2903	水产出总量+xxx_1|5%	200	0	
+2020	gkey_0241	撸铁达人	Skill_Sweat	1	2|110003|1000	gkey_0616|gkey_2904	水产出总量+xxx_1|10%	400	0	
+2021	gkey_0242	健身教练	Skill_Sweat	2	2|110003|1500	gkey_0616|gkey_2905	水产出总量+xxx_1|15%	600	0	
+2022	gkey_0243	打卡社畜	Skill_jiuce	0	2|110004|500	gkey_0617|gkey_2903	果汁产出总量+xxx_1|5%	200	0	
+2023	gkey_0244	踩点上班	Skill_jiuce	1	2|110004|1000	gkey_0617|gkey_2904	果汁产出总量+xxx_1|10%	400	0	
+2024	gkey_0245	缩骨功	Skill_jiuce	2	2|110004|1500	gkey_0617|gkey_2905	果汁产出总量+xxx_1|15%	600	0	
+2025	gkey_0246	屡战屡败	Skill_Sashimi	0	2|110002|500	gkey_0618|gkey_2903	生鱼片产出总量+xxx_1|5%	200	0	
+2026	gkey_0247	疾风剑豪	Skill_Sashimi	1	2|110002|1000	gkey_0618|gkey_2904	生鱼片产出总量+xxx_1|10%	400	0	
+2027	gkey_0248	百战百胜	Skill_Sashimi	2	2|110002|1500	gkey_0618|gkey_2905	生鱼片产出总量+xxx_1|15%	600	0	
+2028	gkey_0249	肝帝	Skill_Daimon	0	16|30010|300	gkey_0619|gkey_2906	探险获得经验石概率+xxx_1|3%	200	300	
+2029	gkey_0250	月卡党	Skill_Daimon	1	16|30010|500	gkey_0619|gkey_2903	探险获得经验石概率+xxx_1|5%	400	500	
+2030	gkey_0251	老流氓	Skill_Daimon	2	16|30010|800	gkey_0619|gkey_2907	探险获得经验石概率+xxx_1|8%	600	800	
+2031	gkey_0252	搬砖人	Skill_Nail	0	16|30011|300	gkey_0620|gkey_2906	探险获得铁钉概率+xxx_1|3%	200	300	
+2032	gkey_0253	包工头	Skill_Nail	1	16|30011|500	gkey_0620|gkey_2903	探险获得铁钉概率+xxx_1|5%	400	500	
+2033	gkey_0254	地产大亨	Skill_Nail	2	16|30011|800	gkey_0620|gkey_2907	探险获得铁钉概率+xxx_1|8%	600	800	
+2034	gkey_0255	四十四十!	Skill_Hammer	0	16|30012|300	gkey_0621|gkey_2906	探险获得铁锤概率+xxx_1|3%	200	300	
+2035	gkey_0256	八十八十!	Skill_Hammer	1	16|30012|500	gkey_0621|gkey_2903	探险获得铁锤概率+xxx_1|5%	400	500	
+2036	gkey_0257	吃瓜实锤	Skill_Hammer	2	16|30012|800	gkey_0621|gkey_2907	探险获得铁锤概率+xxx_1|8%	600	800	
+2037	gkey_0258	超核玩家	Skill_Daimon	3	16|30010|1200	gkey_0619|gkey_2908	探险获得经验石概率+xxx_1|12%	800	1200	
+2038	gkey_0259	看尽签凢	Skill_Nail	3	16|30011|1200	gkey_0620|gkey_2908	探险获得铁钉概率+xxx_1|12%	800	1200	
+2039	gkey_0260	一锤定音	Skill_Hammer	3	16|30012|1200	gkey_0621|gkey_2908	探险获得铁锤概率+xxx_1|12%	800	1200	
+2044	gkey_0261	商道高手	Skill_Upgrade	3	13|0|2000	gkey_0614|gkey_2909	探险收益+xxx_1|20%	800	2000	
+2045	gkey_0262	躺平赚钱	Skill_cat	3	2|110001|2000	gkey_0615|gkey_2909	猫粑粑产出总量+xxx_1|20%	800	0	
+2046	gkey_0263	健美冠军	Skill_Sweat	3	2|110003|2000	gkey_0616|gkey_2909	水产出总量+xxx_1|20%	800	0	
+2047	gkey_0264	一滴不剩	Skill_jiuce	3	2|110004|2000	gkey_0617|gkey_2909	果汁产出总量+xxx_1|20%	800	0	
+2048	gkey_0265	庖丁解牛	Skill_Sashimi	3	2|110002|2000	gkey_0618|gkey_2909	生鱼片产出总量+xxx_1|20%	800	0	
+2060	gkey_0266	一口一片	Skill_nurse0	0	2|110005|500	gkey_0622|gkey_2903	竹片产出总量+xxx_1|5%	200	0	
+2061	gkey_0267	一口二片	Skill_nurse1	1	2|110005|1000	gkey_0622|gkey_2904	竹片产出总量+xxx_1|10%	400	0	
+2062	gkey_0268	一口三片	Skill_nurse2	2	2|110005|1500	gkey_0622|gkey_2905	竹片产出总量+xxx_1|15%	600	0	
+2063	gkey_0269	一口四片	Skill_nurse3	3	2|110005|2000	gkey_0622|gkey_2909	竹片产出总量+xxx_1|20%	800	0	
+20010	gkey_0270	力可撼山	Skill_Muscle	3	0|2|38	gkey_0611|gkey_2910	力量+xxx_1|38			
+20011	gkey_0271	智冠古今	Skill_Intelligence	3	0|3|38	gkey_0612|gkey_2910	智力+xxx_1|38			
+20012	gkey_0272	速可逐光	Skill_Speed	3	0|4|38	gkey_0613|gkey_2910	速度+xxx_1|38			
+20037	gkey_0258	超核玩家	Skill_Daimon	3	16|30010|1800	gkey_0619|gkey_2911	探险获得经验石概率+xxx_1|18%		1800	
+20038	gkey_0259	看尽签凢	Skill_Nail	3	16|30011|1800	gkey_0620|gkey_2911	探险获得铁钉概率+xxx_1|18%		1800	
+20039	gkey_0260	一锤定音	Skill_Hammer	3	16|30012|1800	gkey_0621|gkey_2911	探险获得铁锤概率+xxx_1|18%		1800	
+20044	gkey_0261	商道高手	Skill_Upgrade	3	13|0|3000	gkey_0614|gkey_2912	探险收益+xxx_1|30%		3000	
+20045	gkey_0262	躺平赚钱	Skill_cat	3	2|110001|3000	gkey_0615|gkey_2912	猫粑粑产出总量+xxx_1|30%			
+20046	gkey_0263	健美冠军	Skill_Sweat	3	2|110003|3000	gkey_0616|gkey_2912	水产出总量+xxx_1|30%			
+20047	gkey_0264	一滴不剩	Skill_jiuce	3	2|110004|3000	gkey_0617|gkey_2912	果汁产出总量+xxx_1|30%			
+20048	gkey_0265	庖丁解牛	Skill_Sashimi	3	2|110002|3000	gkey_0618|gkey_2912	生鱼片产出总量+xxx_1|30%			
+20063	gkey_0273	一口五片	Skill_nurse3	3	2|110005|3000	gkey_0622|gkey_2912	竹片产出总量+xxx_1|30%			
+2040	gkey_0274	血轮眼	Skill_Eye	3	20|0|1000	gkey_0623|gkey_2904	进驻店铺后，制作食物时xxx_1概率不消耗材料|10%	1000	0	
+20401	gkey_0275	血轮眼Ⅰ	Skill_Eye	3	20|0|1200	gkey_0623|gkey_2908	进驻店铺后，制作食物时xxx_1概率不消耗材料|12%	1200	0	
+20402	gkey_0276	血轮眼Ⅱ	Skill_Eye	3	20|0|1400	gkey_0623|gkey_2913	进驻店铺后，制作食物时xxx_1概率不消耗材料|14%	1400	0	
+20403	gkey_0277	血轮眼Ⅲ	Skill_Eye	3	20|0|1600	gkey_0623|gkey_2914	进驻店铺后，制作食物时xxx_1概率不消耗材料|16%	1600	0	
+20404	gkey_0278	血轮眼Ⅳ	Skill_Eye	3	20|0|1800	gkey_0623|gkey_2911	进驻店铺后，制作食物时xxx_1概率不消耗材料|18%	1800	0	
+20405	gkey_0279	血轮眼Ⅴ	Skill_Eye	3	20|0|2000	gkey_0623|gkey_2909	进驻店铺后，制作食物时xxx_1概率不消耗材料|20%	2000	0	
+20406	gkey_0280	血轮眼Ⅵ	Skill_Eye	3	20|0|2200	gkey_0623|gkey_2915	进驻店铺后，制作食物时xxx_1概率不消耗材料|22%	2400	0	
+20407	gkey_0281	血轮眼VII	Skill_Eye	3	20|0|2500	gkey_0623|gkey_2916	进驻店铺后，制作食物时xxx_1概率不消耗材料|25%	3500	0	
+20408	gkey_0282	血轮眼X	Skill_Eye	4	20|0|3000	gkey_0623|gkey_2912	进驻店铺后，制作食物时xxx_1概率不消耗材料|30%	5000	0	
+2041	gkey_0283	火之呼吸	Skill_Breath	3	31|120006|2000	gkey_0624|gkey_2909	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|20%	1000	0	
+20411	gkey_0284	火之呼吸Ⅰ	Skill_Breath	3	31|120006|2200	gkey_0624|gkey_2915	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|22%	1200	0	
+20412	gkey_0285	火之呼吸Ⅱ	Skill_Breath	3	31|120006|2400	gkey_0624|gkey_2917	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|24%	1400	0	
+20413	gkey_0286	火之呼吸Ⅲ	Skill_Breath	3	31|120006|2600	gkey_0624|gkey_2918	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|26%	1600	0	
+20414	gkey_0287	火之呼吸Ⅳ	Skill_Breath	3	31|120006|2800	gkey_0624|gkey_2919	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|28%	1800	0	
+20415	gkey_0288	火之呼吸Ⅴ	Skill_Breath	3	31|120006|3000	gkey_0624|gkey_2912	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|30%	2000	0	
+20416	gkey_0289	火之呼吸Ⅵ	Skill_Breath	3	31|120006|3200	gkey_0624|gkey_2920	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|32%	2400	0	
+20417	gkey_0290	火之呼吸VII	Skill_Breath	3	31|120006|3500	gkey_0624|gkey_2921	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|35%	3500	0	
+20418	gkey_0291	火之呼吸X	Skill_Breath	4	31|120006|4000	gkey_0624|gkey_2922	进驻猛牛烧烤店后，食物制作材料消耗减少xxx_1|40%	5000	0	
+2042	gkey_0292	无中生有	Skill_Magic	3	12|0|5000	gkey_0625|gkey_2923	挖矿时xxx_1概率额外获得1个物品|50%	1000	0	
+20421	gkey_0293	无中生有Ⅰ	Skill_Magic	3	12|0|6000	gkey_0625|gkey_2924	挖矿时xxx_1概率额外获得1个物品|60%	1200	0	
+20422	gkey_0294	无中生有Ⅱ	Skill_Magic	3	12|0|7000	gkey_0625|gkey_2925	挖矿时xxx_1概率额外获得1个物品|70%	1400	0	
+20423	gkey_0295	无中生有Ⅲ	Skill_Magic	3	12|0|8000	gkey_0625|gkey_2926	挖矿时xxx_1概率额外获得1个物品|80%	1600	0	
+20424	gkey_0296	无中生有Ⅳ	Skill_Magic	3	12|0|8000	gkey_0625|gkey_2927	挖矿时xxx_1概率额外获得1个物品|90%	1800	0	
+20425	gkey_0297	无中生有Ⅴ	Skill_Magic	3	12|0|10000	gkey_0625|gkey_2928	挖矿时xxx_1概率额外获得1个物品|100%	2000	0	
+20426	gkey_0298	无中生有Ⅵ	Skill_Magic	3	12|0|10000	gkey_0625|gkey_2928	挖矿时xxx_1概率额外获得1个物品|100%	2400	0	
+20427	gkey_0299	无中生有VII	Skill_Magic	3	12|0|10000	gkey_0625|gkey_2928	挖矿时xxx_1概率额外获得1个物品|100%	3500	0	
+20428	gkey_0300	无中生有X	Skill_Magic	4	12|0|10000	gkey_0625|gkey_2928	挖矿时xxx_1概率额外获得1个物品|100%	5000	0	
+2043	gkey_0301	无间道	Skill_Agent	3	21|0|5000	gkey_0626|gkey_2923	探险时xxx_1概率奖励翻倍|50%	1000	5000	
+20431	gkey_0302	无间道Ⅰ	Skill_Agent	3	21|0|5500	gkey_0626|gkey_2929	探险时xxx_1概率奖励翻倍|55%	1200	5000	
+20432	gkey_0303	无间道Ⅱ	Skill_Agent	3	21|0|6000	gkey_0626|gkey_2924	探险时xxx_1概率奖励翻倍|60%	1400	5000	
+20433	gkey_0304	无间道Ⅲ	Skill_Agent	3	21|0|6500	gkey_0626|gkey_2930	探险时xxx_1概率奖励翻倍|65%	1600	5000	
+20434	gkey_0305	无间道Ⅳ	Skill_Agent	3	21|0|7000	gkey_0626|gkey_2925	探险时xxx_1概率奖励翻倍|70%	1800	5000	
+20435	gkey_0306	无间道Ⅴ	Skill_Agent	3	21|0|7500	gkey_0626|gkey_2931	探险时xxx_1概率奖励翻倍|75%	2000	5000	
+20436	gkey_0307	无间道Ⅵ	Skill_Agent	3	21|0|8000	gkey_0626|gkey_2926	探险时xxx_1概率奖励翻倍|80%	2400	5000	
+20437	gkey_0308	无间道VII	Skill_Agent	3	21|0|8500	gkey_0626|gkey_2932	探险时xxx_1概率奖励翻倍|85%	3500	5000	
+20438	gkey_0309	无间道X	Skill_Agent	4	21|0|10000	gkey_0626|gkey_2928	探险时xxx_1概率奖励翻倍|100%	5000	5000	
+2049	gkey_0310	开箱小丑	Skill_Clown	3	14|71004|500	gkey_0627|gkey_2903	探险时豪华食神宝盒获得概率增加xxx_1|5%	1000	0	
+20491	gkey_0311	开箱小丑Ⅰ	Skill_Clown	3	14|71004|600	gkey_0627|gkey_2933	探险时豪华食神宝盒获得概率增加xxx_1|6%	1200	0	
+20492	gkey_0312	开箱小丑Ⅱ	Skill_Clown	3	14|71004|700	gkey_0627|gkey_2934	探险时豪华食神宝盒获得概率增加xxx_1|7%	1400	0	
+20493	gkey_0313	开箱小丑Ⅲ	Skill_Clown	3	14|71004|800	gkey_0627|gkey_2907	探险时豪华食神宝盒获得概率增加xxx_1|8%	1600	0	
+20494	gkey_0314	开箱小丑Ⅳ	Skill_Clown	3	14|71004|900	gkey_0627|gkey_2935	探险时豪华食神宝盒获得概率增加xxx_1|9%	1800	0	
+20495	gkey_0315	开箱小丑Ⅴ	Skill_Clown	3	14|71004|1000	gkey_0627|gkey_2904	探险时豪华食神宝盒获得概率增加xxx_1|10%	2000	0	
+20496	gkey_0316	开箱小丑Ⅵ	Skill_Clown	3	14|71004|1200	gkey_0627|gkey_2908	探险时豪华食神宝盒获得概率增加xxx_1|12%	2400	0	
+20497	gkey_0317	开箱小丑VII	Skill_Clown	3	14|71004|1400	gkey_0627|gkey_2913	探险时豪华食神宝盒获得概率增加xxx_1|14%	3500	0	
+20498	gkey_0318	开箱小丑X	Skill_Clown	4	14|71004|1800	gkey_0627|gkey_2911	探险时豪华食神宝盒获得概率增加xxx_1|18%	5000	0	
+2050	gkey_0319	厨神	Skill_Chef	3	19|0|1000	gkey_0628|gkey_2904	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|10%	1000	0	
+20501	gkey_0320	厨神Ⅰ	Skill_Chef	3	19|0|1200	gkey_0628|gkey_2908	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|12%	1200	0	
+20502	gkey_0321	厨神Ⅱ	Skill_Chef	3	19|0|1400	gkey_0628|gkey_2913	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|14%	1400	0	
+20503	gkey_0322	厨神Ⅲ	Skill_Chef	3	19|0|1600	gkey_0628|gkey_2914	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|16%	1600	0	
+20504	gkey_0323	厨神Ⅳ	Skill_Chef	3	19|0|1800	gkey_0628|gkey_2911	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|18%	1800	0	
+20505	gkey_0324	厨神Ⅴ	Skill_Chef	3	19|0|2000	gkey_0628|gkey_2909	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|20%	2000	0	
+20506	gkey_0325	厨神Ⅵ	Skill_Chef	3	19|0|2200	gkey_0628|gkey_2915	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|22%	2400	0	
+20507	gkey_0326	厨神VII	Skill_Chef	3	19|0|2500	gkey_0628|gkey_2916	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|25%	3500	0	
+20508	gkey_0327	厨神X	Skill_Chef	4	19|0|3000	gkey_0628|gkey_2912	进驻店铺后，制作食物有xxx_1概率额外获得1个食物|30%	5000	0	
+2054	gkey_0328	无所不能	Skill_Breath	3	31|120005|2000	gkey_0629|gkey_2909	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|20%	1000	0	
+20541	gkey_0329	无所不能Ⅰ	Skill_Breath	3	31|120005|2200	gkey_0629|gkey_2915	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|22%	1200	0	
+20542	gkey_0330	无所不能Ⅱ	Skill_Breath	3	31|120005|2400	gkey_0629|gkey_2917	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|24%	1400	0	
+20543	gkey_0331	无所不能Ⅲ	Skill_Breath	3	31|120005|2600	gkey_0629|gkey_2918	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|26%	1600	0	
+20544	gkey_0332	无所不能Ⅳ	Skill_Breath	3	31|120005|2800	gkey_0629|gkey_2919	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|28%	1800	0	
+20545	gkey_0333	无所不能Ⅴ	Skill_Breath	3	31|120005|3000	gkey_0629|gkey_2912	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|30%	2000	0	
+20546	gkey_0334	无所不能Ⅵ	Skill_Breath	3	31|120005|3200	gkey_0629|gkey_2920	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|32%	2400	0	
+20547	gkey_0335	无所不能VII	Skill_Breath	3	31|120005|3500	gkey_0629|gkey_2921	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|35%	3500	0	
+20548	gkey_0336	无所不能X	Skill_Breath	4	31|120005|4000	gkey_0629|gkey_2922	进驻沙貂实验室后，食物制作材料消耗减少xxx_1|40%	5000	0	
+2059	gkey_0337	针解压	Skill_nurse	3	15|0|10000	gkey_0630|gkey_2928	所有员工心情额外回复+xxx_1|100%	1200	0	
+20591	gkey_0338	针解压Ⅰ	Skill_nurse	3	15|0|11000	gkey_0630|gkey_2936	所有员工心情额外回复+xxx_1|110%	1500	0	
+20592	gkey_0339	针解压Ⅱ	Skill_nurse	3	15|0|12000	gkey_0630|gkey_2937	所有员工心情额外回复+xxx_1|120%	1800	0	
+20593	gkey_0340	针解压Ⅲ	Skill_nurse	3	15|0|13000	gkey_0630|gkey_2938	所有员工心情额外回复+xxx_1|130%	2100	0	
+20594	gkey_0341	针解压Ⅳ	Skill_nurse	3	15|0|14000	gkey_0630|gkey_2939	所有员工心情额外回复+xxx_1|140%	2400	0	
+20595	gkey_0342	针解压Ⅴ	Skill_nurse	3	15|0|15000	gkey_0630|gkey_2940	所有员工心情额外回复+xxx_1|150%	2700	0	
+20596	gkey_0343	针解压Ⅵ	Skill_nurse	3	15|0|16000	gkey_0630|gkey_2941	所有员工心情额外回复+xxx_1|160%	3000	0	
+20597	gkey_0344	针解压VII	Skill_nurse	3	15|0|17500	gkey_0630|gkey_2942	所有员工心情额外回复+xxx_1|175%	3500	0	
+20598	gkey_0345	针解压X	Skill_nurse	4	15|0|20000	gkey_0630|gkey_2943	所有员工心情额外回复+xxx_1|200%	5000	0	
+2064	gkey_0346	收纳大师	Skill_Space	3	27|0|15000	gkey_0631|gkey_2940	进驻店铺后，店铺仓库容量+xxx_1|150%	1000	0	
+20641	gkey_0347	收纳大师Ⅰ	Skill_Space	3	27|0|19000	gkey_0631|gkey_5891	进驻店铺后，店铺仓库容量+xxx_1|190%	1200	0	
+20642	gkey_0348	收纳大师Ⅱ	Skill_Space	3	27|0|23000	gkey_0631|gkey_5892	进驻店铺后，店铺仓库容量+xxx_1|230%	1400	0	
+20643	gkey_0349	收纳大师Ⅲ	Skill_Space	3	27|0|27000	gkey_0631|gkey_5893	进驻店铺后，店铺仓库容量+xxx_1|270%	1600	0	
+20644	gkey_0350	收纳大师Ⅳ	Skill_Space	3	27|0|31000	gkey_0631|gkey_5894	进驻店铺后，店铺仓库容量+xxx_1|310%	1800	0	
+20645	gkey_0351	收纳大师Ⅴ	Skill_Space	3	27|0|35000	gkey_0631|gkey_2947	进驻店铺后，店铺仓库容量+xxx_1|350%	2000	0	
+20646	gkey_0352	收纳大师Ⅵ	Skill_Space	3	27|0|39000	gkey_0631|gkey_5895	进驻店铺后，店铺仓库容量+xxx_1|390%	2400	0	
+20647	gkey_0353	收纳大师VII	Skill_Space	3	27|0|43000	gkey_0631|gkey_5896	进驻店铺后，店铺仓库容量+xxx_1|430%	3500	0	
+20648	gkey_0354	收纳大师X	Skill_Space	4	27|0|47000	gkey_0631|gkey_5897	进驻店铺后，店铺仓库容量+xxx_1|470%	5000	0	
+2065	gkey_0355	拍下证据	Skill_travel	3	91001	gkey_0632|gkey_2948	谈判时，敌方攻击-xxx_1|4%	1000	0	
+20651	gkey_0356	拍下证据Ⅰ	Skill_travel	3	91002	gkey_0632|gkey_2933	谈判时，敌方攻击-xxx_1|6%	1200	0	
+20652	gkey_0357	拍下证据Ⅱ	Skill_travel	3	91003	gkey_0632|gkey_2907	谈判时，敌方攻击-xxx_1|8%	1400	0	
+20653	gkey_0358	拍下证据Ⅲ	Skill_travel	3	91004	gkey_0632|gkey_2904	谈判时，敌方攻击-xxx_1|10%	1600	0	
+20654	gkey_0359	拍下证据Ⅳ	Skill_travel	3	91005	gkey_0632|gkey_2908	谈判时，敌方攻击-xxx_1|12%	1800	0	
+20655	gkey_0360	拍下证据Ⅴ	Skill_travel	3	91006	gkey_0632|gkey_2905	谈判时，敌方攻击-xxx_1|15%	2000	0	
+20656	gkey_0361	拍下证据Ⅵ	Skill_travel	3	910006	gkey_0632|gkey_2909	谈判时，敌方攻击-xxx_1|20%	2500	0	
+20657	gkey_0362	拍下证据VII	Skill_travel	3	910007	gkey_0632|gkey_2916	谈判时，敌方攻击-xxx_1|25%	3500	0	
+20658	gkey_0363	拍下证据X	Skill_travel	4	910008	gkey_0632|gkey_2922	谈判时，敌方攻击-xxx_1|40%	5000	0	
+2066	gkey_0364	傲娇公主	Skill_ji	3	91007	gkey_0633|gkey_2906	谈判时，自己闪避+xxx_1|3%	1000	0	
+20661	gkey_0365	傲娇公主Ⅰ	Skill_ji	3	91008	gkey_0633|gkey_2933	谈判时，自己闪避+xxx_1|6%	1200	0	
+20662	gkey_0366	傲娇公主Ⅱ	Skill_ji	3	91009	gkey_0633|gkey_2935	谈判时，自己闪避+xxx_1|9%	1400	0	
+20663	gkey_0367	傲娇公主Ⅲ	Skill_ji	3	91010	gkey_0633|gkey_2908	谈判时，自己闪避+xxx_1|12%	1600	0	
+20664	gkey_0368	傲娇公主Ⅳ	Skill_ji	3	91011	gkey_0633|gkey_2905	谈判时，自己闪避+xxx_1|15%	1800	0	
+20665	gkey_0369	傲娇公主Ⅴ	Skill_ji	3	91012	gkey_0633|gkey_2911	谈判时，自己闪避+xxx_1|18%	2000	0	
+20666	gkey_0370	傲娇公主Ⅵ	Skill_ji	3	910016	gkey_0633|gkey_2915	谈判时，自己闪避+xxx_1|22%	2500	0	
+20667	gkey_0371	傲娇公主VII	Skill_ji	3	910017	gkey_0633|gkey_2918	谈判时，自己闪避+xxx_1|26%	3500	0	
+20668	gkey_0372	傲娇公主X	Skill_ji	4	910018	gkey_0633|gkey_2921	谈判时，自己闪避+xxx_1|35%	5000	0	
+2067	gkey_0373	战争号角	Skill_trumpet	3	91013	gkey_0634|gkey_2904	友方全体攻击+xxx_1|10%	1200	0	1
+20671	gkey_0374	战争号角Ⅰ	Skill_trumpet	3	91014	gkey_0634|gkey_2908	友方全体攻击+xxx_1|12%	1500	0	1
+20672	gkey_0375	战争号角Ⅱ	Skill_trumpet	3	91015	gkey_0634|gkey_2913	友方全体攻击+xxx_1|14%	1800	0	1
+20673	gkey_0376	战争号角Ⅲ	Skill_trumpet	3	91016	gkey_0634|gkey_2914	友方全体攻击+xxx_1|16%	2100	0	1
+20674	gkey_0377	战争号角Ⅳ	Skill_trumpet	3	91017	gkey_0634|gkey_2911	友方全体攻击+xxx_1|18%	2400	0	1
+20675	gkey_0378	战争号角Ⅴ	Skill_trumpet	3	91018	gkey_0634|gkey_2909	友方全体攻击+xxx_1|20%	2700	0	1
+20676	gkey_0379	战争号角Ⅵ	Skill_trumpet	3	910026	gkey_0634|gkey_2915	友方全体攻击+xxx_1|22%	3000	0	1
+20677	gkey_0380	战争号角VII	Skill_trumpet	3	910027	gkey_0634|gkey_2916	友方全体攻击+xxx_1|25%	3500	0	1
+20678	gkey_0381	战争号角X	Skill_trumpet	4	910028	gkey_0634|gkey_2921	友方全体攻击+xxx_1|35%	5000	0	1
+2068	gkey_0382	统帅之力	Skill_snowman	3	91019	gkey_0635|gkey_2904	友方全体生命+xxx_1|10%	1200	0	1
+20681	gkey_0383	统帅之力Ⅰ	Skill_snowman	3	91020	gkey_0635|gkey_2913	友方全体生命+xxx_1|14%	1500	0	1
+20682	gkey_0384	统帅之力Ⅱ	Skill_snowman	3	91021	gkey_0635|gkey_2911	友方全体生命+xxx_1|18%	1800	0	1
+20683	gkey_0385	统帅之力Ⅲ	Skill_snowman	3	91022	gkey_0635|gkey_2915	友方全体生命+xxx_1|22%	2100	0	1
+20684	gkey_0386	统帅之力Ⅳ	Skill_snowman	3	91023	gkey_0635|gkey_2918	友方全体生命+xxx_1|26%	2400	0	1
+20685	gkey_0387	统帅之力Ⅴ	Skill_snowman	3	91024	gkey_0635|gkey_2912	友方全体生命+xxx_1|30%	2700	0	1
+20686	gkey_0388	统帅之力Ⅵ	Skill_snowman	3	910036	gkey_0635|gkey_2949	友方全体生命+xxx_1|34%	3000	0	1
+20687	gkey_0389	统帅之力VII	Skill_snowman	3	910037	gkey_0635|gkey_2950	友方全体生命+xxx_1|38%	3500	0	1
+20688	gkey_0390	统帅之力X	Skill_snowman	4	910038	gkey_0635|gkey_2951	友方全体生命+xxx_1|45%	5000	0	1
+2069	gkey_0391	攻击Ⅰ	Skill_attack	0	91025	gkey_0636|gkey_2952	攻击+xxx_1|2%	300	0	
+20691	gkey_0392	攻击Ⅱ	Skill_attack	1	91026	gkey_0636|gkey_2948	攻击+xxx_1|4%	500	0	
+20692	gkey_0393	攻击Ⅲ	Skill_attack	2	91027	gkey_0636|gkey_2933	攻击+xxx_1|6%	700	0	
+20693	gkey_0394	攻击Ⅳ	Skill_attack	3	91028	gkey_0636|gkey_2907	攻击+xxx_1|8%	1000	0	
+20694	gkey_0395	攻击X	Skill_attack	4	910280	gkey_0636|gkey_2905	攻击+xxx_1|15%	1500	0	
+2070	gkey_0396	谈判Ⅰ	Skill_negotiation	0	91029	gkey_0637|gkey_2952	生命+xxx_1|2%	300	0	
+20701	gkey_0397	谈判Ⅱ	Skill_negotiation	1	91030	gkey_0637|gkey_2948	生命+xxx_1|4%	500	0	
+20702	gkey_0398	谈判Ⅲ	Skill_negotiation	2	91031	gkey_0637|gkey_2933	生命+xxx_1|6%	700	0	
+20703	gkey_0399	谈判Ⅳ	Skill_negotiation	3	91032	gkey_0637|gkey_2907	生命+xxx_1|8%	1000	0	
+20704	gkey_0400	谈判X	Skill_negotiation	4	910320	gkey_0637|gkey_2905	生命+xxx_1|15%	1500	0	
+2071	gkey_0401	命中Ⅰ	Skill_hit	0	91033	gkey_0638|gkey_2906	命中+xxx_1|3%	300	0	
+20711	gkey_0402	命中Ⅱ	Skill_hit	1	91034	gkey_0638|gkey_2933	命中+xxx_1|6%	500	0	
+20712	gkey_0403	命中Ⅲ	Skill_hit	2	91035	gkey_0638|gkey_2935	命中+xxx_1|9%	700	0	
+20713	gkey_0404	命中Ⅳ	Skill_hit	3	91036	gkey_0638|gkey_2908	命中+xxx_1|12%	1000	0	
+20714	gkey_0405	命中X	Skill_hit	4	910360	gkey_0638|gkey_2909	命中+xxx_1|20%	1500	0	
+2072	gkey_0406	闪避Ⅰ	Skill_dodge	0	91037	gkey_0639|gkey_2906	闪避+xxx_1|3%	300	0	
+20721	gkey_0407	闪避Ⅱ	Skill_dodge	1	91038	gkey_0639|gkey_2948	闪避+xxx_1|4%	500	0	
+20722	gkey_0408	闪避Ⅲ	Skill_dodge	2	91039	gkey_0639|gkey_2903	闪避+xxx_1|5%	700	0	
+20723	gkey_0409	闪避Ⅳ	Skill_dodge	3	91040	gkey_0639|gkey_2933	闪避+xxx_1|6%	1000	0	
+20724	gkey_0410	闪避X	Skill_dodge	4	910400	gkey_0639|gkey_2908	闪避+xxx_1|12%	1500	0	
+2073	gkey_0411	暴击Ⅰ	Skill_crit	0	91041	gkey_0640|gkey_2906	暴击+xxx_1|3%	300	0	
+20731	gkey_0412	暴击Ⅱ	Skill_crit	1	91042	gkey_0640|gkey_4958	暴击+xxx_1|4.5%	500	0	
+20732	gkey_0413	暴击Ⅲ	Skill_crit	2	91043	gkey_0640|gkey_2933	暴击+xxx_1|6%	700	0	
+20733	gkey_0414	暴击Ⅳ	Skill_crit	3	91044	gkey_0640|gkey_4960	暴击+xxx_1|7.5%	1000	0	
+20734	gkey_0415	暴击X	Skill_crit	4	910440	gkey_0640|gkey_2905	暴击+xxx_1|15%	1500	0	
+2074	gkey_0150	虎虎生威	Skill_tiger	3	32|0|500	gkey_0641|gkey_2903	完成订单时奖杯+xxx_1|5%	1000	0	
+20741	gkey_0416	虎虎生威Ⅰ	Skill_tiger	3	32|0|600	gkey_0641|gkey_2933	完成订单时奖杯+xxx_1|6%	1200	0	
+20742	gkey_0417	虎虎生威Ⅱ	Skill_tiger	3	32|0|700	gkey_0641|gkey_2934	完成订单时奖杯+xxx_1|7%	1400	0	
+20743	gkey_0418	虎虎生威Ⅲ	Skill_tiger	3	32|0|800	gkey_0641|gkey_2907	完成订单时奖杯+xxx_1|8%	1600	0	
+20744	gkey_0419	虎虎生威Ⅳ	Skill_tiger	3	32|0|900	gkey_0641|gkey_2935	完成订单时奖杯+xxx_1|9%	1800	0	
+20745	gkey_0420	虎虎生威Ⅴ	Skill_tiger	3	32|0|1000	gkey_0641|gkey_2904	完成订单时奖杯+xxx_1|10%	2000	0	
+20746	gkey_0421	虎虎生威Ⅵ	Skill_tiger	3	32|0|1200	gkey_0641|gkey_2908	完成订单时奖杯+xxx_1|12%	2500	0	
+20747	gkey_0422	虎虎生威VII	Skill_tiger	3	32|0|1400	gkey_0641|gkey_2913	完成订单时奖杯+xxx_1|14%	3500	0	
+20748	gkey_0423	虎虎生威X	Skill_tiger	4	32|0|2000	gkey_0641|gkey_2909	完成订单时奖杯+xxx_1|20%	5000	0	
+2075	gkey_0424	暴食者	Skill_eat	3	91045	gkey_0642|gkey_2955	谈判时，攻击+xxx_1|300	1000	0	
+20751	gkey_0425	暴食者Ⅰ	Skill_eat	3	91046	gkey_0642|gkey_2956	谈判时，攻击+xxx_1|600	1200	0	
+20752	gkey_0426	暴食者Ⅱ	Skill_eat	3	91047	gkey_0642|gkey_2957	谈判时，攻击+xxx_1|900	1400	0	
+20753	gkey_0427	暴食者Ⅲ	Skill_eat	3	91048	gkey_0642|gkey_2958	谈判时，攻击+xxx_1|1200	1600	0	
+20754	gkey_0428	暴食者Ⅳ	Skill_eat	3	91049	gkey_0642|gkey_2959	谈判时，攻击+xxx_1|1500	1800	0	
+20755	gkey_0429	暴食者Ⅴ	Skill_eat	3	91050	gkey_0642|gkey_2960	谈判时，攻击+xxx_1|2000	2000	0	
+20756	gkey_0430	暴食者Ⅵ	Skill_eat	3	910046	gkey_0642|gkey_2961	谈判时，攻击+xxx_1|2500	2500	0	
+20757	gkey_0431	暴食者VII	Skill_eat	3	910047	gkey_0642|gkey_2962	谈判时，攻击+xxx_1|3000	3500	0	
+20758	gkey_0432	暴食者X	Skill_eat	4	910048	gkey_0642|gkey_2963	谈判时，攻击+xxx_1|5000	5000	0	
+2076	gkey_0433	伤害印记	Skill_toad	3	91063	gkey_0643|gkey_2903	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|5%	1000	0	
+20761	gkey_0434	伤害印记Ⅰ	Skill_toad	3	91064	gkey_0643|gkey_2933	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|6%	1200	0	
+20762	gkey_0435	伤害印记Ⅱ	Skill_toad	3	91065	gkey_0643|gkey_2934	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|7%	1400	0	
+20763	gkey_0436	伤害印记Ⅲ	Skill_toad	3	91066	gkey_0643|gkey_2907	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|8%	1600	0	
+20764	gkey_0437	伤害印记Ⅳ	Skill_toad	3	91067	gkey_0643|gkey_2935	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|9%	1800	0	
+20765	gkey_0438	伤害印记Ⅴ	Skill_toad	3	91068	gkey_0643|gkey_2904	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|10%	2000	0	
+20766	gkey_0439	伤害印记Ⅵ	Skill_toad	3	910068	gkey_0643|gkey_2964	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|11%	2500	0	
+20767	gkey_0440	伤害印记VII	Skill_toad	3	910069	gkey_0643|gkey_2908	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|12%	3500	0	
+20768	gkey_0441	伤害印记X	Skill_toad	4	910070	gkey_0643|gkey_2913	每被攻击1次，自身攻击增加xxx_1，最多可叠加20层|14%	5000	0	
+2077	gkey_0442	暴击印记	Skill_shark	3	91051	gkey_0644|gkey_2900	每xxx_1次攻击必定暴击|10	1000	0	
+20771	gkey_0443	暴击印记Ⅰ	Skill_shark	3	91052	gkey_0644|gkey_2965	每xxx_1次攻击必定暴击|9	1200	0	
+20772	gkey_0444	暴击印记Ⅱ	Skill_shark	3	91053	gkey_0644|gkey_2966	每xxx_1次攻击必定暴击|8	1400	0	
+20773	gkey_0445	暴击印记Ⅲ	Skill_shark	3	91054	gkey_0644|gkey_2967	每xxx_1次攻击必定暴击|7	1600	0	
+20774	gkey_0446	暴击印记Ⅳ	Skill_shark	3	91055	gkey_0644|gkey_2968	每xxx_1次攻击必定暴击|6	1800	0	
+20775	gkey_0447	暴击印记Ⅴ	Skill_shark	3	91056	gkey_0644|gkey_2899	每xxx_1次攻击必定暴击|5	2000	0	
+20776	gkey_0448	暴击印记Ⅵ	Skill_shark	3	910056	gkey_0644|gkey_2969	每xxx_1次攻击必定暴击|4	2500	0	
+20777	gkey_0449	暴击印记VII	Skill_shark	3	910057	gkey_0644|gkey_2970	每xxx_1次攻击必定暴击|3	3500	0	
+20778	gkey_0450	暴击印记X	Skill_shark	4	910058	gkey_0644|gkey_2943	每xxx_1次攻击必定暴击|2	5000	0	
+2078	gkey_0451	反击印记	Skill_kappa	3	91057	gkey_0645|gkey_2905	被攻击时有xxx_1概率反击，反击伤害100%|15%	1000	0	
+20781	gkey_0452	反击印记Ⅰ	Skill_kappa	3	91058	gkey_0645|gkey_2911	被攻击时有xxx_1概率反击，反击伤害100%|18%	1200	0	
+20782	gkey_0453	反击印记Ⅱ	Skill_kappa	3	91059	gkey_0645|gkey_2972	被攻击时有xxx_1概率反击，反击伤害100%|21%	1400	0	
+20783	gkey_0454	反击印记Ⅲ	Skill_kappa	3	91060	gkey_0645|gkey_2917	被攻击时有xxx_1概率反击，反击伤害100%|24%	1600	0	
+20784	gkey_0455	反击印记Ⅳ	Skill_kappa	3	91061	gkey_0645|gkey_2973	被攻击时有xxx_1概率反击，反击伤害100%|27%	1800	0	
+20785	gkey_0456	反击印记Ⅴ	Skill_kappa	3	91062	gkey_0645|gkey_2912	被攻击时有xxx_1概率反击，反击伤害100%|30%	2000	0	
+20786	gkey_0457	反击印记Ⅵ	Skill_kappa	3	910062	gkey_0645|gkey_2921	被攻击时有xxx_1概率反击，反击伤害100%|35%	2500	0	
+20787	gkey_0458	反击印记VII	Skill_kappa	3	910063	gkey_0645|gkey_2922	被攻击时有xxx_1概率反击，反击伤害100%|40%	3500	0	
+20788	gkey_0459	反击印记X	Skill_kappa	4	910064	gkey_0645|gkey_2924	被攻击时有xxx_1概率反击，反击伤害100%|60%	5000	0	
+2079	gkey_0460	伤害加深Ⅰ	Skill_eat	0	93001	gkey_0646|gkey_2974	谈判时，伤害增加xxx_1|2.5%	250	0	
+20791	gkey_0461	伤害加深Ⅱ	Skill_eat	1	93002	gkey_0646|gkey_2903	谈判时，伤害增加xxx_1|5%	500	0	
+20792	gkey_0462	伤害加深Ⅲ	Skill_eat	2	93003	gkey_0646|gkey_4960	谈判时，伤害增加xxx_1|7.5%	750	0	
+20793	gkey_0463	伤害加深Ⅳ	Skill_eat	3	93004	gkey_0646|gkey_2904	谈判时，伤害增加xxx_1|10%	1000	0	
+20794	gkey_0464	伤害加深X	Skill_eat	4	930040	gkey_0646|gkey_2905	谈判时，伤害增加xxx_1|15%	1500		
+2080	gkey_0465	伤害减免Ⅰ	Skill_eat	0	93005	gkey_0647|gkey_2952	谈判时，伤害减少xxx_1|2%	200	0	
+20801	gkey_0466	伤害减免Ⅱ	Skill_eat	1	93006	gkey_0647|gkey_2948	谈判时，伤害减少xxx_1|4%	400	0	
+20802	gkey_0467	伤害减免Ⅲ	Skill_eat	2	93007	gkey_0647|gkey_2933	谈判时，伤害减少xxx_1|6%	600	0	
+20803	gkey_0468	伤害减免Ⅳ	Skill_eat	3	93008	gkey_0647|gkey_2907	谈判时，伤害减少xxx_1|8%	800	0	
+20804	gkey_0469	伤害减免X	Skill_eat	4	930080	gkey_0647|gkey_2908	谈判时，伤害减少xxx_1|12%	1200	0	
+2081	gkey_0470	暴击免疫Ⅰ	Skill_eat	0	93009	gkey_0648|gkey_2906	谈判时，受暴击机率减少xxx_1|3%	300	0	
+20811	gkey_0471	暴击免疫Ⅱ	Skill_eat	1	93010	gkey_0648|gkey_4958	谈判时，受暴击机率减少xxx_1|4.5%	450	0	
+20812	gkey_0472	暴击免疫Ⅲ	Skill_eat	2	93011	gkey_0648|gkey_2933	谈判时，受暴击机率减少xxx_1|6%	600	0	
+20813	gkey_0473	暴击免疫Ⅳ	Skill_eat	3	93012	gkey_0648|gkey_4960	谈判时，受暴击机率减少xxx_1|7.5%	750	0	
+20814	gkey_0474	暴击免疫X	Skill_eat	4	930120	gkey_0648|gkey_2908	谈判时，受暴击机率减少xxx_1|12%	1200	0	
+2082	gkey_0475	暴伤Ⅰ	Skill_eat	0	93013	gkey_0649|gkey_2906	谈判时，暴击伤害增加xxx_1|3%	300	0	
+20821	gkey_0476	暴伤Ⅱ	Skill_eat	1	93014	gkey_0649|gkey_4958	谈判时，暴击伤害增加xxx_1|4.5%	450	0	
+20822	gkey_0477	暴伤Ⅲ	Skill_eat	2	93015	gkey_0649|gkey_2933	谈判时，暴击伤害增加xxx_1|6%	600	0	
+20823	gkey_0478	暴伤Ⅳ	Skill_eat	3	93016	gkey_0649|gkey_4960	谈判时，暴击伤害增加xxx_1|7.5%	750	0	
+20824	gkey_0479	暴伤X	Skill_eat	4	930160	gkey_0649|gkey_2908	谈判时，暴击伤害增加xxx_1|12%	1200	0	
+2083	gkey_0480	韧性Ⅰ	Skill_eat	0	93017	gkey_0650|gkey_2906	谈判时，受暴击时伤害减少xxx_1|3%	300	0	
+20831	gkey_0481	韧性Ⅱ	Skill_eat	1	93018	gkey_0650|gkey_4958	谈判时，受暴击时伤害减少xxx_1|4.5%	450	0	
+20832	gkey_0482	韧性Ⅲ	Skill_eat	2	93019	gkey_0650|gkey_2933	谈判时，受暴击时伤害减少xxx_1|6%	600	0	
+20833	gkey_0483	韧性Ⅳ	Skill_eat	3	93020	gkey_0650|gkey_4960	谈判时，受暴击时伤害减少xxx_1|7.5%	750	0	
+20834	gkey_0484	韧性X	Skill_eat	4	930200	gkey_0650|gkey_2908	谈判时，受暴击时伤害减少xxx_1|12%	1200	0	
+2084	gkey_0485	斗战印记	Skill_wukong	3	91075	gkey_0651|gkey_2912	谈判时，同时对下一名敌人造成xxx_1伤害|30%	1000	0	
+20841	gkey_0486	斗战印记Ⅰ	Skill_wukong	3	91076	gkey_0651|gkey_2922	谈判时，同时对下一名敌人造成xxx_1伤害|40%	1200	0	
+20842	gkey_0487	斗战印记Ⅱ	Skill_wukong	3	91077	gkey_0651|gkey_2923	谈判时，同时对下一名敌人造成xxx_1伤害|50%	1400	0	
+20843	gkey_0488	斗战印记Ⅲ	Skill_wukong	3	91078	gkey_0651|gkey_2924	谈判时，同时对下一名敌人造成xxx_1伤害|60%	1600	0	
+20844	gkey_0489	斗战印记Ⅳ	Skill_wukong	3	91079	gkey_0651|gkey_2925	谈判时，同时对下一名敌人造成xxx_1伤害|70%	1800	0	
+20845	gkey_0490	斗战印记Ⅴ	Skill_wukong	3	91080	gkey_0651|gkey_2926	谈判时，同时对下一名敌人造成xxx_1伤害|80%	2000	0	
+20846	gkey_0491	斗战印记Ⅵ	Skill_wukong	3	910080	gkey_0651|gkey_2927	谈判时，同时对下一名敌人造成xxx_1伤害|90%	2500	0	
+20847	gkey_0492	斗战印记VII	Skill_wukong	3	910081	gkey_0651|gkey_2928	谈判时，同时对下一名敌人造成xxx_1伤害|100%	3500	0	
+20848	gkey_0493	斗战印记X	Skill_wukong	4	910082	gkey_0651|gkey_2938	谈判时，同时对下一名敌人造成xxx_1伤害|130%	5000	0	
+2085	gkey_0494	天工印记	Skill_zixiafairy	3	36|0|1000	gkey_0652|gkey_2904	制作初级幸运物时，有xxx_1概率提升1级等级|10%	1000	0	
+20851	gkey_0495	天工印记Ⅰ	Skill_zixiafairy	3	36|0|1300	gkey_0652|gkey_2975	制作初级幸运物时，有xxx_1概率提升1级等级|13%	1200	0	
+20852	gkey_0496	天工印记Ⅱ	Skill_zixiafairy	3	36|0|1600	gkey_0652|gkey_2914	制作初级幸运物时，有xxx_1概率提升1级等级|16%	1400	0	
+20853	gkey_0497	天工印记Ⅲ	Skill_zixiafairy	3	36|0|2100	gkey_0652|gkey_2972	制作初级幸运物时，有xxx_1概率提升1级等级|21%	1600	0	
+20854	gkey_0498	天工印记Ⅳ	Skill_zixiafairy	3	36|0|2500	gkey_0652|gkey_2916	制作初级幸运物时，有xxx_1概率提升1级等级|25%	1800	0	
+20855	gkey_0499	天工印记Ⅴ	Skill_zixiafairy	3	36|0|3000	gkey_0652|gkey_2912	制作初级幸运物时，有xxx_1概率提升1级等级|30%	2000	0	
+20856	gkey_0500	天工印记Ⅵ	Skill_zixiafairy	3	36|0|3500	gkey_0652|gkey_2921	制作初级幸运物时，有xxx_1概率提升1级等级|35%	2500	0	
+20857	gkey_0501	天工印记VII	Skill_zixiafairy	3	36|0|4000	gkey_0652|gkey_2922	制作初级幸运物时，有xxx_1概率提升1级等级|40%	3500	0	
+20858	gkey_0502	天工印记X	Skill_zixiafairy	4	36|0|5000	gkey_0652|gkey_2923	制作初级幸运物时，有xxx_1概率提升1级等级|50%	5000	0	
+2086	gkey_0503	碎碎念	Skill_tangs	3	91081	gkey_0653|gkey_2923	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|50%	1000	0	1
+20861	gkey_0504	碎碎念Ⅰ	Skill_tangs	3	91082	gkey_0653|gkey_2929	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|55%	1200	0	1
+20862	gkey_0505	碎碎念Ⅱ	Skill_tangs	3	91083	gkey_0653|gkey_2924	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|60%	1400	0	1
+20863	gkey_0506	碎碎念Ⅲ	Skill_tangs	3	91084	gkey_0653|gkey_2930	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|65%	1600	0	1
+20864	gkey_0507	碎碎念Ⅳ	Skill_tangs	3	91085	gkey_0653|gkey_2925	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|70%	1800	0	1
+20865	gkey_0508	碎碎念Ⅴ	Skill_tangs	3	91086	gkey_0653|gkey_2926	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|80%	2000	0	1
+20866	gkey_0509	碎碎念Ⅵ	Skill_tangs	3	910086	gkey_0653|gkey_2927	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|90%	2500	0	1
+20867	gkey_0510	碎碎念VII	Skill_tangs	3	910087	gkey_0653|gkey_2928	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|100%	3500	0	1
+20868	gkey_0511	碎碎念X	Skill_tangs	4	910088	gkey_0653|gkey_2928	唐长老在场时，有xxx_1概率对每名敌方员工附加一个随机负面效果|100%	5000	0	1
+2087	gkey_0512	目中无人	Skill_shas	3	91087|91093	gkey_0654|gkey_2912	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|30%	1000	0	
+20871	gkey_0513	目中无人Ⅰ	Skill_shas	3	91088|91094	gkey_0654|gkey_2976	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|36%	1200	0	
+20872	gkey_0514	目中无人Ⅱ	Skill_shas	3	91089|91095	gkey_0654|gkey_2977	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|42%	1400	0	
+20873	gkey_0515	目中无人Ⅲ	Skill_shas	3	91090|91096	gkey_0654|gkey_2978	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|48%	1600	0	
+20874	gkey_0516	目中无人Ⅳ	Skill_shas	3	91091|91097	gkey_0654|gkey_2979	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|54%	1800	0	
+20875	gkey_0517	目中无人Ⅴ	Skill_shas	3	91092|91098	gkey_0654|gkey_2924	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|60%	2000	0	
+20876	gkey_0518	目中无人Ⅵ	Skill_shas	3	910092|910098	gkey_0654|gkey_2980	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|66%	2500	0	
+20877	gkey_0519	目中无人VII	Skill_shas	3	910093|910099	gkey_0654|gkey_2981	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|72%	3500	0	
+20878	gkey_0520	目中无人X	Skill_shas	4	910094|910100	gkey_0654|gkey_2927	谈判时，降低自己40%命中，对敌方增加xxx_1伤害|90%	5000	0	
+2088	gkey_0521	贪婪	Skill_lobster	3	40|0|5000	gkey_0655|gkey_2982	增加老板订单奖励xxx_1倍|0.5	1000	0	
+20881	gkey_0522	贪婪Ⅰ	Skill_lobster	3	40|0|8000	gkey_0655|gkey_2983	增加老板订单奖励xxx_1倍|0.8	1200	0	
+20882	gkey_0523	贪婪Ⅱ	Skill_lobster	3	40|0|11000	gkey_0655|gkey_2984	增加老板订单奖励xxx_1倍|1.1	1400	0	
+20883	gkey_0524	贪婪Ⅲ	Skill_lobster	3	40|0|14000	gkey_0655|gkey_2985	增加老板订单奖励xxx_1倍|1.4	1600	0	
+20884	gkey_0525	贪婪Ⅳ	Skill_lobster	3	40|0|17000	gkey_0655|gkey_2986	增加老板订单奖励xxx_1倍|1.7	1800	0	
+20885	gkey_0526	贪婪Ⅴ	Skill_lobster	3	40|0|20000	gkey_0655|gkey_2971	增加老板订单奖励xxx_1倍|2	2000	0	
+20886	gkey_0527	贪婪Ⅵ	Skill_lobster	3	40|0|25000	gkey_0655|gkey_2987	增加老板订单奖励xxx_1倍|2.5	2500	0	
+20887	gkey_0528	贪婪VII	Skill_lobster	3	40|0|30000	gkey_0655|gkey_2970	增加老板订单奖励xxx_1倍|3	3500	0	
+20888	gkey_0529	贪婪X	Skill_lobster	4	40|0|40000	gkey_0655|gkey_2969	增加老板订单奖励xxx_1倍|4	5000	0	
+2089	gkey_0530	遗毒	Skill_seahorse	3	93028	gkey_0656|gkey_2988	被击败后对敌方造成xxx_1点伤害|10000	1000	0	
+20891	gkey_0531	遗毒Ⅰ	Skill_seahorse	3	93029	gkey_0656|gkey_2989	被击败后对敌方造成xxx_1点伤害|15000	1200	0	
+20892	gkey_0532	遗毒Ⅱ	Skill_seahorse	3	93030	gkey_0656|gkey_2990	被击败后对敌方造成xxx_1点伤害|20000	1400	0	
+20893	gkey_0533	遗毒Ⅲ	Skill_seahorse	3	93031	gkey_0656|gkey_2991	被击败后对敌方造成xxx_1点伤害|25000	1600	0	
+20894	gkey_0534	遗毒Ⅳ	Skill_seahorse	3	93032	gkey_0656|gkey_2992	被击败后对敌方造成xxx_1点伤害|30000	1800	0	
+20895	gkey_0535	遗毒Ⅴ	Skill_seahorse	3	93033	gkey_0656|gkey_2993	被击败后对敌方造成xxx_1点伤害|40000	2000	0	
+20896	gkey_0536	遗毒Ⅵ	Skill_seahorse	3	93034	gkey_0656|gkey_2994	被击败后对敌方造成xxx_1点伤害|50000	2500	0	
+20897	gkey_0537	遗毒VII	Skill_seahorse	3	930340	gkey_0656|gkey_2995	被击败后对敌方造成xxx_1点伤害|70000	3500	0	
+20898	gkey_0538	遗毒X	Skill_seahorse	4	930341	gkey_0656|gkey_2996	被击败后对敌方造成xxx_1点伤害|120000	5000	0	
+2090	gkey_0539	小无敌	Skill_witch	3	93021	gkey_0657|gkey_2912	每被攻击3次xxx_1概率进入无敌状态一回合|30%	1000	0	
+20901	gkey_0540	小无敌Ⅰ	Skill_witch	3	93022	gkey_0657|gkey_2922	每被攻击3次xxx_1概率进入无敌状态一回合|40%	1200	0	
+20902	gkey_0541	小无敌Ⅱ	Skill_witch	3	93023	gkey_0657|gkey_2923	每被攻击3次xxx_1概率进入无敌状态一回合|50%	1400	0	
+20903	gkey_0542	小无敌Ⅲ	Skill_witch	3	93024	gkey_0657|gkey_2924	每被攻击3次xxx_1概率进入无敌状态一回合|60%	1600	0	
+20904	gkey_0543	小无敌Ⅳ	Skill_witch	3	93025	gkey_0657|gkey_2925	每被攻击3次xxx_1概率进入无敌状态一回合|70%	1800	0	
+20905	gkey_0544	小无敌Ⅴ	Skill_witch	3	93026	gkey_0657|gkey_2926	每被攻击3次xxx_1概率进入无敌状态一回合|80%	2000	0	
+20906	gkey_0545	小无敌Ⅵ	Skill_witch	3	93027	gkey_0657|gkey_2927	每被攻击3次xxx_1概率进入无敌状态一回合|90%	2500	0	
+20907	gkey_0546	小无敌VII	Skill_witch	3	930270	gkey_0657|gkey_2928	每被攻击3次xxx_1概率进入无敌状态一回合|100%	3500	0	
+20908	gkey_0547	小无敌X	Skill_witch	4	930271	gkey_0657|gkey_2928	每被攻击3次xxx_1概率进入无敌状态一回合|100%	5000	0	
+2091	gkey_0548	恢复印记	Skill_drum	3	91069|93049	gkey_0658|gkey_2997	谈判战胜敌人后，恢复xxx_1|生命值15%	1000	0	
+20911	gkey_0549	恢复印记Ⅰ	Skill_drum	3	91070|93050	gkey_0659|gkey_2998	谈判时，攻击增加xxx_1|3%，谈判胜利后，恢复18%生命值	1200	0	
+20912	gkey_0550	恢复印记Ⅱ	Skill_drum	3	91071|93051	gkey_0659|gkey_2999	谈判时，攻击增加xxx_1|6%，谈判胜利后，恢复21%生命值	1400	0	
+20913	gkey_0551	恢复印记Ⅲ	Skill_drum	3	91072|93052	gkey_0659|gkey_3000	谈判时，攻击增加xxx_1|9%，谈判胜利后，恢复24%生命值	1600	0	
+20914	gkey_0552	恢复印记Ⅳ	Skill_drum	3	91073|93053	gkey_0659|gkey_3001	谈判时，攻击增加xxx_1|12%，谈判胜利后，恢复27%生命值	1800	0	
+20915	gkey_0553	恢复印记Ⅴ	Skill_drum	3	91074|93054	gkey_0659|gkey_3002	谈判时，攻击增加xxx_1|15%，谈判胜利后，恢复30%生命值	2000	0	
+20916	gkey_0554	恢复印记Ⅵ	Skill_drum	3	910074|93055	gkey_0659|gkey_3003	谈判时，攻击增加xxx_1|18%，谈判胜利后，恢复35%生命值	2500	0	
+20917	gkey_0555	恢复印记VII	Skill_drum	3	910075|930550	gkey_0659|gkey_3004	谈判时，攻击增加xxx_1|21%，谈判胜利后，恢复40%生命值	3500	0	
+20918	gkey_0556	恢复印记X	Skill_drum	4	910076|930551	gkey_0659|gkey_3005	谈判时，攻击增加xxx_1|30%，谈判胜利后，恢复50%生命值	5000	0	
+2092	gkey_0557	人鱼诅咒	Skill_mermaid	3	93035|93056	gkey_0660|gkey_3006	谈判被敌人击败后，降低随机2名对手xxx_1|减伤10%	1000	0	
+20921	gkey_0558	人鱼诅咒Ⅰ	Skill_mermaid	3	93036|93057	gkey_0660|gkey_3007	谈判被敌人击败后，降低随机2名对手xxx_1|减伤12%	1200	0	
+20922	gkey_0559	人鱼诅咒Ⅱ	Skill_mermaid	3	93037|93058	gkey_0661|gkey_3008	谈判被敌人击败后，降低随机3名对手xxx_1|减伤14%	1400	0	
+20923	gkey_0560	人鱼诅咒Ⅲ	Skill_mermaid	3	93038|93059	gkey_0661|gkey_3009	谈判被敌人击败后，降低随机3名对手xxx_1|减伤16%	1600	0	
+20924	gkey_0561	人鱼诅咒Ⅳ	Skill_mermaid	3	93039|93060	gkey_0661|gkey_3010	谈判被敌人击败后，降低随机3名对手xxx_1|减伤18%	1800	0	
+20925	gkey_0562	人鱼诅咒Ⅴ	Skill_mermaid	3	93040|93061	gkey_0662|gkey_3011	谈判被敌人击败后，降低随机4名对手xxx_1|减伤20%	2000	0	
+20926	gkey_0563	人鱼诅咒Ⅵ	Skill_mermaid	3	93041|93062	gkey_0662|gkey_3012	谈判被敌人击败后，降低随机4名对手xxx_1|减伤22%	2500	0	
+20927	gkey_0564	人鱼诅咒VII	Skill_mermaid	3	930410|930620	gkey_0663|gkey_3013	谈判被敌人击败后，降低随机5名对手xxx_1|减伤25%	3500	0	
+20928	gkey_0565	人鱼诅咒X	Skill_mermaid	4	930411|930621	gkey_0664|gkey_3014	谈判被敌人击败后，降低随机6名对手xxx_1|减伤30%	5000	0	
+2093	gkey_0566	九齿钉耙	Skill_bajie	3	93042	gkey_0665|gkey_3015	谈判时，有10%概率触发xxx_1|2倍攻击	1000	0	
+20931	gkey_0567	九齿钉耙Ⅰ	Skill_bajie	3	93043	gkey_0666|gkey_3016	谈判时，有12%概率触发xxx_1|2.4倍攻击	1200	0	
+20932	gkey_0568	九齿钉耙Ⅱ	Skill_bajie	3	93044	gkey_0667|gkey_3017	谈判时，有14%概率触发xxx_1|2.8倍攻击	1400	0	
+20933	gkey_0569	九齿钉耙Ⅲ	Skill_bajie	3	93045	gkey_0668|gkey_3018	谈判时，有16%概率触发xxx_1|3.2倍攻击	1600	0	
+20934	gkey_0570	九齿钉耙Ⅳ	Skill_bajie	3	93046	gkey_0669|gkey_3019	谈判时，有18%概率触发xxx_1|3.6倍攻击	1800	0	
+20935	gkey_0571	九齿钉耙Ⅴ	Skill_bajie	3	93047	gkey_0670|gkey_3020	谈判时，有20%概率触发xxx_1|4倍攻击	2000	0	
+20936	gkey_0572	九齿钉耙Ⅵ	Skill_bajie	3	93048	gkey_0671|gkey_3021	谈判时，有22%概率触发xxx_1|4.4倍攻击	2500	0	
+20937	gkey_0573	九齿钉耙VII	Skill_bajie	3	930480	gkey_0672|gkey_3021	谈判时，有25%概率触发xxx_1|4.4倍攻击	3500	0	
+20938	gkey_0574	九齿钉耙X	Skill_bajie	4	930481	gkey_0673|gkey_3021	谈判时，有30%概率触发xxx_1|4.4倍攻击	5000	0	
+2094	gkey_0575	黑暗料理	Skill_succuba	3	93063	gkey_0674|gkey_2922	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|40%	1000	0	1
+20941	gkey_0576	黑暗料理Ⅰ	Skill_succuba	3	93064	gkey_0674|gkey_2951	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|45%	1200	0	1
+20942	gkey_0577	黑暗料理Ⅱ	Skill_succuba	3	93065	gkey_0674|gkey_2923	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|50%	1400	0	1
+20943	gkey_0578	黑暗料理Ⅲ	Skill_succuba	3	93066	gkey_0674|gkey_2929	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|55%	1600	0	1
+20944	gkey_0579	黑暗料理Ⅳ	Skill_succuba	3	93067	gkey_0674|gkey_2924	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|60%	1800	0	1
+20945	gkey_0580	黑暗料理Ⅴ	Skill_succuba	3	93068	gkey_0674|gkey_2930	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|65%	2000	0	1
+20946	gkey_0581	黑暗料理Ⅵ	Skill_succuba	3	93069	gkey_0674|gkey_2925	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|70%	2500	0	1
+20947	gkey_0582	黑暗料理VII	Skill_succuba	3	930690	gkey_0674|gkey_2931	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|75%	3500	0	1
+20948	gkey_0583	黑暗料理X	Skill_succuba	4	930691	gkey_0674|gkey_2928	小厨娘在场时，有xxx_1概率降低对手20%力量/智力/速度|100%	5000	0	1
+2095	gkey_0584	面点大师	Skill_Hum	3	31|120009|2000	gkey_0675|gkey_2909	进驻汉堡店后，食物制作材料消耗减少xxx_1|20%	1000	0	
+20951	gkey_0585	面点大师Ⅰ	Skill_Hum	3	31|120009|2200	gkey_0675|gkey_2915	进驻汉堡店后，食物制作材料消耗减少xxx_1|22%	1200	0	
+20952	gkey_0586	面点大师Ⅱ	Skill_Hum	3	31|120009|2400	gkey_0675|gkey_2917	进驻汉堡店后，食物制作材料消耗减少xxx_1|24%	1400	0	
+20953	gkey_0587	面点大师Ⅲ	Skill_Hum	3	31|120009|2600	gkey_0675|gkey_2918	进驻汉堡店后，食物制作材料消耗减少xxx_1|26%	1600	0	
+20954	gkey_0588	面点大师Ⅳ	Skill_Hum	3	31|120009|2800	gkey_0675|gkey_2919	进驻汉堡店后，食物制作材料消耗减少xxx_1|28%	1800	0	
+20955	gkey_0589	面点大师Ⅴ	Skill_Hum	3	31|120009|3000	gkey_0675|gkey_2912	进驻汉堡店后，食物制作材料消耗减少xxx_1|30%	2000	0	
+20956	gkey_0590	面点大师Ⅵ	Skill_Hum	3	31|120009|3200	gkey_0675|gkey_2920	进驻汉堡店后，食物制作材料消耗减少xxx_1|32%	2400	0	
+20957	gkey_0591	面点大师VII	Skill_Hum	3	31|120009|3400	gkey_0675|gkey_2949	进驻汉堡店后，食物制作材料消耗减少xxx_1|34%	3500	0	
+20958	gkey_0592	面点大师X	Skill_Hum	4	31|120009|3800	gkey_0675|gkey_2950	进驻汉堡店后，食物制作材料消耗减少xxx_1|38%	5000	0	
+2096	gkey_0593	龙语	Skill_Draconic	3	93070	gkey_0676|gkey_3022	每点力量额外增加xxx_1|6点攻击	1000	0	
+20961	gkey_0594	龙语Ⅰ	Skill_Draconic	3	93071	gkey_0676|gkey_3023	每点力量额外增加xxx_1|8点攻击	1200	0	
+20962	gkey_0595	龙语Ⅱ	Skill_Draconic	3	93072	gkey_0676|gkey_3024	每点力量额外增加xxx_1|10点攻击	1400	0	
+20963	gkey_0596	龙语Ⅲ	Skill_Draconic	3	93073	gkey_0676|gkey_3025	每点力量额外增加xxx_1|12点攻击	1600	0	
+20964	gkey_0597	龙语Ⅳ	Skill_Draconic	3	93074	gkey_0676|gkey_3026	每点力量额外增加xxx_1|15点攻击	1800	0	
+20965	gkey_0598	龙语Ⅴ	Skill_Draconic	3	93075	gkey_0676|gkey_3027	每点力量额外增加xxx_1|20点攻击	2000	0	
+20966	gkey_0599	龙语Ⅵ	Skill_Draconic	3	93076	gkey_0676|gkey_3028	每点力量额外增加xxx_1|25点攻击	2500	0	
+20967	gkey_0600	龙语VII	Skill_Draconic	3	930760	gkey_0676|gkey_3029	每点力量额外增加xxx_1|30点攻击	3000	0	
+20968	gkey_0601	龙语X	Skill_Draconic	4	930761	gkey_0676|gkey_3030	每点力量额外增加xxx_1|35点攻击	4000	0	
+2097	gkey_0602	一键三连	Skill_blindfold	3	93077	gkey_0677|gkey_3031	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.1%	1000	0	
+20971	gkey_0603	一键三连Ⅰ	Skill_blindfold	3	93078	gkey_0677|gkey_3032	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.2%	1200	0	
+20972	gkey_0604	一键三连Ⅱ	Skill_blindfold	3	93079	gkey_0677|gkey_3033	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.3%	1400	0	
+20973	gkey_0605	一键三连Ⅲ	Skill_blindfold	3	93080	gkey_0677|gkey_3034	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.4%	1600	0	
+20974	gkey_0606	一键三连Ⅳ	Skill_blindfold	3	93081	gkey_0677|gkey_3035	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.5%	1800	0	
+20975	gkey_0607	一键三连Ⅴ	Skill_blindfold	3	93082	gkey_0677|gkey_3036	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.6%	2000	0	
+20976	gkey_0608	一键三连Ⅵ	Skill_blindfold	3	93083	gkey_0677|gkey_3037	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.7%	2500	0	
+20977	gkey_0609	一键三连Ⅶ	Skill_blindfold	3	930830	gkey_0677|gkey_3038	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.8%	3000	0	
+20978	gkey_0610	一键三连Ⅷ	Skill_blindfold	4	930831	gkey_0677|gkey_3039	每次攻击有10%概率触发一次连击，每10点速度提高xxx_1概率|0.9%	4000	0	
+2098	gkey_4926	谈判终结者	Skill_Terminator	3	93084	gkey_4935|gkey_3031	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.1%	1000	0	
+20981	gkey_4927	谈判终结者Ⅰ	Skill_Terminator	3	93085	gkey_4935|gkey_3032	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.2%	1200	0	
+20982	gkey_4928	谈判终结者Ⅱ	Skill_Terminator	3	93086	gkey_4935|gkey_3033	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.3%	1400	0	
+20983	gkey_4929	谈判终结者Ⅲ	Skill_Terminator	3	93087	gkey_4935|gkey_3034	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.4%	1600	0	
+20984	gkey_4930	谈判终结者Ⅳ	Skill_Terminator	3	93088	gkey_4935|gkey_3035	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.5%	1800	0	
+20985	gkey_4931	谈判终结者Ⅴ	Skill_Terminator	3	93089	gkey_4935|gkey_3036	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.6%	2000	0	
+20986	gkey_4932	谈判终结者Ⅵ	Skill_Terminator	3	93090	gkey_4935|gkey_3037	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.7%	2500	0	
+20987	gkey_4933	谈判终结者Ⅶ	Skill_Terminator	3	930901	gkey_4935|gkey_3038	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.8%	3000	0	
+20988	gkey_4934	谈判终结者Ⅷ	Skill_Terminator	4	930902	gkey_4935|gkey_3039	每次攻击有概率额外造成目标最大生命5%的伤害,每10点智力提高xxx_1概率|0.9%	4000	0	
+2099	gkey_5866	熊猫之噬	Skill_swordpanda	3	991531	gkey_5875|gkey_2904	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|10%	1000	0	
+20991	gkey_5867	熊猫之噬Ⅰ	Skill_swordpanda	3	991532	gkey_5875|gkey_2908	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|12%	1200	0	
+20992	gkey_5868	熊猫之噬Ⅱ	Skill_swordpanda	3	991533	gkey_5875|gkey_2913	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|14%	1400	0	
+20993	gkey_5869	熊猫之噬Ⅲ	Skill_swordpanda	3	991534	gkey_5875|gkey_2914	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|16%	1600	0	
+20994	gkey_5870	熊猫之噬Ⅳ	Skill_swordpanda	3	991535	gkey_5875|gkey_2911	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|18%	1800	0	
+20995	gkey_5871	熊猫之噬Ⅴ	Skill_swordpanda	3	991541	gkey_5875|gkey_2909	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|20%	2000	0	
+20996	gkey_5872	熊猫之噬Ⅵ	Skill_swordpanda	3	991542	gkey_5875|gkey_2915	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|22%	2500	0	
+20997	gkey_5873	熊猫之噬Ⅶ	Skill_swordpanda	3	991543	gkey_5875|gkey_2916	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|25%	3000	0	
+20998	gkey_5874	熊猫之噬Ⅷ	Skill_swordpanda	4	991544	gkey_5875|gkey_2919	员工谈判时触发暴击后，获得此次伤害xxx_1的吸血效果|28%	4000	0	
+2100	gkey_6238	绘画宣传	Skill_moonfox	3	23|0|300	gkey_6237|gkey_2906	完成订单时金币奖励+xxx_1|3%	1000	0	
+21001	gkey_6239	绘画宣传Ⅰ	Skill_moonfox	3	23|0|600	gkey_6237|gkey_2933	完成订单时金币奖励+xxx_1|6%	1200	0	
+21002	gkey_6240	绘画宣传Ⅱ	Skill_moonfox	3	23|0|900	gkey_6237|gkey_2935	完成订单时金币奖励+xxx_1|9%	1400	0	
+21003	gkey_6241	绘画宣传Ⅲ	Skill_moonfox	3	23|0|1200	gkey_6237|gkey_2908	完成订单时金币奖励+xxx_1|12%	1600	0	
+21004	gkey_6242	绘画宣传Ⅳ	Skill_moonfox	3	23|0|1500	gkey_6237|gkey_2905	完成订单时金币奖励+xxx_1|15%	1800	0	
+21005	gkey_6243	绘画宣传Ⅴ	Skill_moonfox	3	23|0|1800	gkey_6237|gkey_2911	完成订单时金币奖励+xxx_1|18%	2000	0	
+21006	gkey_6244	绘画宣传Ⅵ	Skill_moonfox	3	23|0|2100	gkey_6237|gkey_2972	完成订单时金币奖励+xxx_1|21%	2500	0	
+21007	gkey_6245	绘画宣传Ⅶ	Skill_moonfox	3	23|0|2400	gkey_6237|gkey_2917	完成订单时金币奖励+xxx_1|24%	3000	0	
+21008	gkey_6246	绘画宣传Ⅷ	Skill_moonfox	4	23|0|2700	gkey_6237|gkey_2973	完成订单时金币奖励+xxx_1|27%	4000	0	
+2101	gkey_6257	节奏掌控	Skill_moonturtle	3	42|0|400	gkey_6266|gkey_2948	探险获得特殊材料奖励增加xxx_1|4%	1000	0	
+21011	gkey_6258	节奏掌控Ⅰ	Skill_moonturtle	3	42|0|800	gkey_6266|gkey_2907	探险获得特殊材料奖励增加xxx_1|8%	1200	0	
+21012	gkey_6259	节奏掌控Ⅱ	Skill_moonturtle	3	42|0|1200	gkey_6266|gkey_2908	探险获得特殊材料奖励增加xxx_1|12%	1400	0	
+21013	gkey_6260	节奏掌控Ⅲ	Skill_moonturtle	3	42|0|1600	gkey_6266|gkey_2914	探险获得特殊材料奖励增加xxx_1|16%	1600	0	
+21014	gkey_6261	节奏掌控Ⅳ	Skill_moonturtle	3	42|0|2000	gkey_6266|gkey_2909	探险获得特殊材料奖励增加xxx_1|20%	1800	0	
+21015	gkey_6262	节奏掌控Ⅴ	Skill_moonturtle	3	42|0|2400	gkey_6266|gkey_2917	探险获得特殊材料奖励增加xxx_1|24%	2000	0	
+21016	gkey_6263	节奏掌控Ⅵ	Skill_moonturtle	3	42|0|2700	gkey_6266|gkey_2973	探险获得特殊材料奖励增加xxx_1|27%	2500	0	
+21017	gkey_6264	节奏掌控Ⅶ	Skill_moonturtle	3	42|0|3000	gkey_6266|gkey_2912	探险获得特殊材料奖励增加xxx_1|30%	3000	0	
+21018	gkey_6265	节奏掌控Ⅷ	Skill_moonturtle	4	42|0|3300	gkey_6266|gkey_6267	探险获得特殊材料奖励增加xxx_1|33%	4000	0	
+2102	gkey_6395	学以致用	Skill_moongiraffe	3	43|0|1	gkey_6404|gkey_6133	杂货铺顾客来店间隔减少xxx_1秒|1	1000	0	
+21021	gkey_6396	学以致用Ⅰ	Skill_moongiraffe	3	43|0|2	gkey_6404|gkey_2971	杂货铺顾客来店间隔减少xxx_1秒|2	1200	0	
+21022	gkey_6397	学以致用Ⅱ	Skill_moongiraffe	3	43|0|3	gkey_6404|gkey_2970	杂货铺顾客来店间隔减少xxx_1秒|3	1400	0	
+21023	gkey_6398	学以致用Ⅲ	Skill_moongiraffe	3	43|0|4	gkey_6404|gkey_2969	杂货铺顾客来店间隔减少xxx_1秒|4	1600	0	
+21024	gkey_6399	学以致用Ⅳ	Skill_moongiraffe	3	43|0|6	gkey_6404|gkey_2968	杂货铺顾客来店间隔减少xxx_1秒|6	1800	0	
+21025	gkey_6400	学以致用Ⅴ	Skill_moongiraffe	3	43|0|8	gkey_6404|gkey_2966	杂货铺顾客来店间隔减少xxx_1秒|8	2000	0	
+21026	gkey_6401	学以致用Ⅵ	Skill_moongiraffe	3	43|0|10	gkey_6404|gkey_2900	杂货铺顾客来店间隔减少xxx_1秒|10	2500	0	
+21027	gkey_6402	学以致用Ⅶ	Skill_moongiraffe	3	43|0|12	gkey_6404|gkey_6118	杂货铺顾客来店间隔减少xxx_1秒|12	3000	0	
+21028	gkey_6403	学以致用Ⅷ	Skill_moongiraffe	4	43|0|15	gkey_6404|gkey_2901	杂货铺顾客来店间隔减少xxx_1秒|15	4000	0	

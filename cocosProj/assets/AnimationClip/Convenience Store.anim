@@ -1,0 +1,140 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Convenience Store",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Cat/img_cat_body": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.588,
+                "y": 0.588
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.588,
+                "y": 0.57
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.588,
+                "y": 0.588
+              }
+            }
+          ]
+        }
+      },
+      "Cat/img_cat_head": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.588,
+                "y": 0.588
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.588,
+                "y": 0.57
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.588,
+                "y": 0.588
+              }
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": -10,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.5,
+              "value": -10.362,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": -10
+            }
+          ]
+        }
+      },
+      "Cat/img_cat_righthand": {
+        "props": {
+          "eulerAngles": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 7
+              },
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": -6
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 7
+              },
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

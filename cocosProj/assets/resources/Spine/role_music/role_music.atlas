@@ -1,0 +1,83 @@
+
+role_music.png
+size: 146,183
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: true
+  xy: 2, 2
+  size: 29, 42
+  orig: 29, 42
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 85, 112
+  size: 59, 69
+  orig: 59, 69
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: false
+  xy: 85, 65
+  size: 59, 45
+  orig: 63, 45
+  offset: 4, 0
+  index: -1
+foot_1
+  rotate: true
+  xy: 85, 37
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: true
+  xy: 85, 10
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: false
+  xy: 54, 19
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 2, 68
+  size: 67, 35
+  orig: 67, 35
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 105
+  size: 76, 81
+  orig: 76, 81
+  offset: 0, 0
+  index: -1
+music
+  rotate: false
+  xy: 118, 5
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+music2
+  rotate: true
+  xy: 121, 29
+  size: 34, 21
+  orig: 34, 21
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 2, 33
+  size: 50, 33
+  orig: 50, 33
+  offset: 0, 0
+  index: -1

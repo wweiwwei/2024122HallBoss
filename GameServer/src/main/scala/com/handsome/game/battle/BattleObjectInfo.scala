@@ -1,0 +1,22 @@
+package com.handsome.game.battle
+
+case class BattleObjectInfo(quality: Int,
+                            lv: Int,
+                            img: String,
+                            name: String,
+                            star: Int,
+                            maxLife: Int,
+                            attack: Int,
+                            hit: Int,
+                            agility: Int,
+                            crit: Int,
+                            crit_immune: Int,
+                            crit_damage: Int,
+                            cirt_resistance: Int,
+                            damage_enforce: Int,
+                            defend: Int,
+                            skills: Array[Int],
+                            strength: Int,
+                            wit: Int,
+                            speed: Int,
+                           )

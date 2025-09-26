@@ -1,0 +1,13 @@
+id	tip	target	state	expireType	expireEventTarget	expireEvent	expireRound	dispelImmune
+ID	备注	目标	状态类型	过期方式	过期事件目标	过期事件类型	过期回合数	免疫驱散
+int	string	string	string	string	string	string	int	int
+9001	入场时缴械对方1回合	target	disarm	round			2	0
+9002	入场时缴械对方2回合	target	disarm	round			4	0
+9003	入场时缴械对方3回合	target	disarm	round			6	0
+9004	入场时缴械对方0回合	target	disarm	round			0	0
+9005	入场时缴械对方1回合	target	disarm	round			2	0
+9006	入场时缴械对方0回合	target	disarm	round			0	0
+9007	入场时缴械对方1回合	target	disarm	round			2	0
+9008	入场时缴械对方2回合	target	disarm	round			4	0
+9009	测试21 即死免疫(不可驱散)	target	directKillImmune	event	target	quit		1
+9010	测试34 自身处于永久缴械状态，无法普攻	target	disarm	event	target	battleBegin		1

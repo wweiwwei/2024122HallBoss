@@ -1,0 +1,66 @@
+id	tip	target	property	value	expireType	expireEventTarget	expireEvent	expireRound	maxLayer	dispelImmune
+ID	备注	目标	加成属性	数值（可用公式）	过期方式	过期事件目标	过期事件类型	过期回合数	最大叠加层数	免疫驱散
+int	string	string	string	string	string	string	string	int	int	int
+1001	拍下证据	target	atk	launcher.atk*-0.04	event	launcher	quit		1	0
+1002	拍下证据Ⅰ	target	atk	launcher.atk*-0.06	event	launcher	quit		1	0
+1003	拍下证据Ⅱ	target	atk	launcher.atk*-0.08	event	launcher	quit		1	0
+1004	拍下证据Ⅲ	target	atk	launcher.atk*-0.10	event	launcher	quit		1	0
+1005	拍下证据Ⅳ	target	atk	launcher.atk*-0.12	event	launcher	quit		1	0
+1006	拍下证据Ⅴ	target	atk	launcher.atk*-0.15	event	launcher	quit		1	0
+1007	拍下证据Ⅵ	target	atk	launcher.atk*-0.20	event	launcher	quit		1	0
+1008	拍下证据VII	target	atk	launcher.atk*-0.25	event	launcher	quit		1	0
+1009	拍下证据X	target	atk	launcher.atk*-0.40	event	launcher	quit		1	0
+1010	傲娇公主	target	dod	300	event	launcher	quit		1	0
+1011	傲娇公主Ⅰ	target	dod	600	event	launcher	quit		1	0
+1012	傲娇公主Ⅱ	target	dod	900	event	launcher	quit		1	0
+1013	傲娇公主Ⅲ	target	dod	1200	event	launcher	quit		1	0
+1014	傲娇公主Ⅳ	target	dod	1500	event	launcher	quit		1	0
+1015	傲娇公主Ⅴ	target	dod	1800	event	launcher	quit		1	0
+1016	傲娇公主Ⅵ	target	dod	2200	event	launcher	quit		1	0
+1017	傲娇公主VII	target	dod	2600	event	launcher	quit		1	0
+1018	傲娇公主X	target	dod	3500	event	launcher	quit		1	0
+1019	暴击印记	target	crt	100000	round			0	1	0
+1020	伤害印记	target	atk	launcher.atk*0.05	event	launcher	quit		20	0
+1021	伤害印记Ⅰ	target	atk	launcher.atk*0.06	event	launcher	quit		20	0
+1022	伤害印记Ⅱ	target	atk	launcher.atk*0.07	event	launcher	quit		20	0
+1023	伤害印记Ⅲ	target	atk	launcher.atk*0.08	event	launcher	quit		20	0
+1024	伤害印记Ⅳ	target	atk	launcher.atk*0.09	event	launcher	quit		20	0
+1025	伤害印记Ⅴ	target	atk	launcher.atk*0.10	event	launcher	quit		20	0
+1026	伤害印记Ⅵ	target	atk	launcher.atk*0.11	event	launcher	quit		20	0
+1027	伤害印记VII	target	atk	launcher.atk*0.12	event	launcher	quit		20	0
+1028	伤害印记X	target	atk	launcher.atk*0.14	event	launcher	quit		20	0
+1029	每被攻击3次30%进入无敌状态(+1000%减伤一回合)	target	def	100000	event	launcher	afterBeAttacked		1	0
+1030	被击败后对敌方附加负面BUFF	target	def	-1000	event	target	quit		1	0
+1031	被击败后对敌方附加负面BUFF	target	def	-1300	event	target	quit		1	0
+1032	被击败后对敌方附加负面BUFF	target	def	-1600	event	target	quit		1	0
+1033	被击败后对敌方附加负面BUFF	target	def	-1900	event	target	quit		1	0
+1034	被击败后对敌方附加负面BUFF	target	def	-2200	event	target	quit		1	0
+1035	被击败后对敌方附加负面BUFF	target	def	-2500	event	target	quit		1	0
+1036	被击败后对敌方附加负面BUFF	target	def	-2800	event	target	quit		1	0
+1037	被击败后对敌方附加负面BUFF	target	def	-3200	event	target	quit		1	0
+1038	被击败后对敌方附加负面BUFF	target	def	-5000	event	target	quit		1	0
+1039	10%概率多倍攻击	target	atk	launcher.atk	round			0	1	0
+1040	10%概率多倍攻击	target	atk	launcher.atk*1.4	round			0	1	0
+1041	10%概率多倍攻击	target	atk	launcher.atk*1.8	round			0	1	0
+1042	10%概率多倍攻击	target	atk	launcher.atk*2.2	round			0	1	0
+1043	10%概率多倍攻击	target	atk	launcher.atk*2.6	round			0	1	0
+1044	10%概率多倍攻击	target	atk	launcher.atk*3.0	round			0	1	0
+1045	10%概率多倍攻击	target	atk	launcher.atk*3.4	round			0	1	0
+1046	11%概率多倍攻击	target	atk	launcher.atk*3.4	round			0	1	0
+1047	12%概率多倍攻击	target	atk	launcher.atk*3.4	round			0	1	0
+1048	被击败后对随机三名敌方附加负面BUFF	target	def	-1000	event	target	quit		1	0
+1049	被击败后对随机三名敌方附加负面BUFF	target	def	-1200	event	target	quit		1	0
+1050	被击败后对随机三名敌方附加负面BUFF	target	def	-1400	event	target	quit		1	0
+1051	被击败后对随机三名敌方附加负面BUFF	target	def	-1600	event	target	quit		1	0
+1052	被击败后对随机三名敌方附加负面BUFF	target	def	-1800	event	target	quit		1	0
+1053	被击败后对随机三名敌方附加负面BUFF	target	def	-2000	event	target	quit		1	0
+1054	被击败后对随机三名敌方附加负面BUFF	target	def	-2200	event	target	quit		1	0
+1055	被击败后对随机三名敌方附加负面BUFF	target	def	-2400	event	target	quit		1	0
+1056	被击败后对随机三名敌方附加负面BUFF	target	def	-2600	event	target	quit		1	0
+9001	测试5 每被攻击3次进入无敌状态(+1000%减伤一回合)	target	def	100000	round			0	1	0
+9002	测试6 每攻击2次必定暴击一次（+1000%暴击一回合）	target	crt	100000	round			0	1	0
+9003	测试9 每次攻击增加暴击率	target	crt	500	event	target	quit		20	0
+9004	测试10 每次攻击增加暴击伤害	target	cdm	500	event	target	quit		20	0
+9005	测试12 每次受到攻击后+5%攻击，最多20层	target	atk	launcher.atk*0.05	event	target	quit		20	0
+9006	测试29 生命值低于50%时，附加一个攻击力提升100%的buff，持续到自身退场，只能触发一次	target	atk	launcher.atk	event	target	quit		1	0
+9007	测试30 生命值低于30%时，附加一个buff，生命值每降低1%，攻击力提升10%，只能触发一次	target	atk	launcher.atk*(0.3-launcher.hpr)*10	event	target	quit		1	0

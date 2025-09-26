@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6188b8cc-f980-4fc5-a424-27e17a21f1d5",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "jewel03": {
+      "ver": "1.0.4",
+      "uuid": "ee2d535f-9086-47d4-8646-4249cea95121",
+      "rawTextureUuid": "6188b8cc-f980-4fc5-a424-27e17a21f1d5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 8,
+      "offsetY": -6.5,
+      "trimX": 76,
+      "trimY": 59,
+      "width": 64,
+      "height": 95,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

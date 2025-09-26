@@ -1,0 +1,90 @@
+
+role_Clown.png
+size: 274,155
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: false
+  xy: 193, 118
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: true
+  xy: 219, 5
+  size: 37, 53
+  orig: 37, 53
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 83, 79
+  size: 71, 74
+  orig: 71, 74
+  offset: 0, 0
+  index: -1
+fornt_foot
+  rotate: false
+  xy: 156, 105
+  size: 35, 48
+  orig: 35, 48
+  offset: 0, 0
+  index: -1
+fornt_hand
+  rotate: true
+  xy: 154, 3
+  size: 39, 63
+  orig: 39, 63
+  offset: 0, 0
+  index: -1
+hair
+  rotate: true
+  xy: 94, 2
+  size: 75, 58
+  orig: 75, 58
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 2, 3
+  size: 90, 51
+  orig: 90, 51
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 2, 56
+  size: 97, 79
+  orig: 97, 79
+  offset: 0, 0
+  index: -1
+hong
+  rotate: false
+  xy: 193, 83
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+huang
+  rotate: false
+  xy: 228, 83
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+lan
+  rotate: false
+  xy: 230, 120
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+title
+  rotate: false
+  xy: 154, 44
+  size: 85, 33
+  orig: 85, 33
+  offset: 0, 0
+  index: -1

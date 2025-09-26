@@ -1,0 +1,962 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "PotBig_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.1,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Fire_Big": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": -0.1,
+                "value": {
+                  "__uuid__": "83745a5c-0fff-4970-94a8-8370f2cce83d"
+                }
+              },
+              {
+                "frame": -0.06666666666666667,
+                "value": {
+                  "__uuid__": "dc085aff-674a-48af-8d09-8b57de59ae96"
+                }
+              },
+              {
+                "frame": -0.03333333333333333,
+                "value": {
+                  "__uuid__": "5d43d5de-ba33-4196-8ce1-9839dadf85a4"
+                }
+              },
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "83745a5c-0fff-4970-94a8-8370f2cce83d"
+                }
+              },
+              {
+                "frame": 0.06666666666666667,
+                "value": {
+                  "__uuid__": "dc085aff-674a-48af-8d09-8b57de59ae96"
+                }
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": {
+                  "__uuid__": "5d43d5de-ba33-4196-8ce1-9839dadf85a4"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "910a8dcd-549d-49b2-9b7e-028d30b708c8"
+                }
+              },
+              {
+                "frame": 0.26666666666666666,
+                "value": {
+                  "__uuid__": "c17ed78a-9a40-440d-9dd1-c3ef1fe03056"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "038df52c-9b5e-43ba-b678-7e2e827e53d1"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "618dbbcc-84bb-4d6e-a4bf-4d5e15e4f5f8"
+                }
+              },
+              {
+                "frame": 0.4666666666666667,
+                "value": {
+                  "__uuid__": "97f896a0-2914-4893-b181-5c15674ef383"
+                }
+              },
+              {
+                "frame": 0.5333333333333333,
+                "value": {
+                  "__uuid__": "83745a5c-0fff-4970-94a8-8370f2cce83d"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "dc085aff-674a-48af-8d09-8b57de59ae96"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "5d43d5de-ba33-4196-8ce1-9839dadf85a4"
+                }
+              },
+              {
+                "frame": 0.7333333333333333,
+                "value": {
+                  "__uuid__": "910a8dcd-549d-49b2-9b7e-028d30b708c8"
+                }
+              },
+              {
+                "frame": 0.8,
+                "value": {
+                  "__uuid__": "c17ed78a-9a40-440d-9dd1-c3ef1fe03056"
+                }
+              },
+              {
+                "frame": 0.8666666666666667,
+                "value": {
+                  "__uuid__": "038df52c-9b5e-43ba-b678-7e2e827e53d1"
+                }
+              },
+              {
+                "frame": 0.9333333333333333,
+                "value": {
+                  "__uuid__": "618dbbcc-84bb-4d6e-a4bf-4d5e15e4f5f8"
+                }
+              },
+              {
+                "frame": 1,
+                "value": {
+                  "__uuid__": "97f896a0-2914-4893-b181-5c15674ef383"
+                }
+              },
+              {
+                "frame": 1.0666666666666667,
+                "value": {
+                  "__uuid__": "83745a5c-0fff-4970-94a8-8370f2cce83d"
+                }
+              },
+              {
+                "frame": 1.1333333333333333,
+                "value": {
+                  "__uuid__": "dc085aff-674a-48af-8d09-8b57de59ae96"
+                }
+              },
+              {
+                "frame": 1.2,
+                "value": {
+                  "__uuid__": "5d43d5de-ba33-4196-8ce1-9839dadf85a4"
+                }
+              },
+              {
+                "frame": 1.2666666666666666,
+                "value": {
+                  "__uuid__": "910a8dcd-549d-49b2-9b7e-028d30b708c8"
+                }
+              },
+              {
+                "frame": 1.3333333333333333,
+                "value": {
+                  "__uuid__": "c17ed78a-9a40-440d-9dd1-c3ef1fe03056"
+                }
+              },
+              {
+                "frame": 1.4,
+                "value": {
+                  "__uuid__": "038df52c-9b5e-43ba-b678-7e2e827e53d1"
+                }
+              },
+              {
+                "frame": 1.4666666666666666,
+                "value": {
+                  "__uuid__": "618dbbcc-84bb-4d6e-a4bf-4d5e15e4f5f8"
+                }
+              },
+              {
+                "frame": 1.5333333333333334,
+                "value": {
+                  "__uuid__": "97f896a0-2914-4893-b181-5c15674ef383"
+                }
+              },
+              {
+                "frame": 1.6,
+                "value": {
+                  "__uuid__": "83745a5c-0fff-4970-94a8-8370f2cce83d"
+                }
+              },
+              {
+                "frame": 1.6666666666666667,
+                "value": {
+                  "__uuid__": "dc085aff-674a-48af-8d09-8b57de59ae96"
+                }
+              },
+              {
+                "frame": 1.7333333333333334,
+                "value": {
+                  "__uuid__": "5d43d5de-ba33-4196-8ce1-9839dadf85a4"
+                }
+              },
+              {
+                "frame": 1.8,
+                "value": {
+                  "__uuid__": "910a8dcd-549d-49b2-9b7e-028d30b708c8"
+                }
+              },
+              {
+                "frame": 1.8666666666666667,
+                "value": {
+                  "__uuid__": "c17ed78a-9a40-440d-9dd1-c3ef1fe03056"
+                }
+              },
+              {
+                "frame": 1.9333333333333333,
+                "value": {
+                  "__uuid__": "038df52c-9b5e-43ba-b678-7e2e827e53d1"
+                }
+              },
+              {
+                "frame": 2,
+                "value": {
+                  "__uuid__": "618dbbcc-84bb-4d6e-a4bf-4d5e15e4f5f8"
+                }
+              },
+              {
+                "frame": 2.066666666666667,
+                "value": {
+                  "__uuid__": "97f896a0-2914-4893-b181-5c15674ef383"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Fire_Small": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            }
+          ]
+        }
+      },
+      "img_pot": {
+        "props": {
+          "eulerAngles": [
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 15
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": -15
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 15
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.7666666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": -15
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.9,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              }
+            }
+          ]
+        }
+      },
+      "img_pot/img_potlid": {
+        "props": {
+          "eulerAngles": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": -13.948
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": -13.948
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              }
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                23,
+                78,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": [
+                15.618,
+                121.694,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": [
+                23,
+                78,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                15.618,
+                121.694,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                23,
+                78,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "img_pot_smoke": {
+        "comps": {},
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                49.88,
+                11.11,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                127.307,
+                120.216,
+                0
+              ]
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                127.307,
+                120.216,
+                0
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                49.88,
+                11.11,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.5,
+              "value": [
+                127.307,
+                120.216,
+                0
+              ]
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                127.307,
+                120.216,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.431,
+                "y": 0.431
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.431,
+                "y": 0.431
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "eulerAngles": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 129.31799999999998
+              },
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 129.31799999999998
+              },
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 0.4,
+              "value": 255
+            },
+            {
+              "frame": 0.5666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 255
+            },
+            {
+              "frame": 1.4,
+              "value": 255
+            },
+            {
+              "frame": 1.5666666666666667,
+              "value": 0
+            }
+          ],
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            },
+            {
+              "frame": 0.5666666666666667,
+              "value": false
+            },
+            {
+              "frame": 1,
+              "value": true
+            },
+            {
+              "frame": 1.5666666666666667,
+              "value": false
+            }
+          ]
+        }
+      },
+      "img_pot_smoke2": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.16666666666666666,
+              "value": [
+                -15.539,
+                27.051,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                -101.148,
+                96.367,
+                0
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": [
+                -101.148,
+                96.367,
+                0
+              ]
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": [
+                -15.539,
+                27.051,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                -101.148,
+                96.367,
+                0
+              ]
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": [
+                -101.148,
+                96.367,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.261,
+                "y": 0.261
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.261,
+                "y": 0.261
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "eulerAngles": [
+            {
+              "frame": 0.16666666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 13.68200000000001
+              }
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 91
+              }
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": -164.355
+              },
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 96.065
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.5666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.5666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": 0
+            }
+          ],
+          "active": [
+            {
+              "frame": 0.16666666666666666,
+              "value": true
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": false
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": true
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": false
+            }
+          ]
+        }
+      },
+      "img_pot_smoke3": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.3333333333333333,
+              "value": [
+                39.527,
+                25.382,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": [
+                45.673,
+                152.422,
+                0
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                45.673,
+                152.422,
+                0
+              ]
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": [
+                39.527,
+                25.382,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": [
+                45.673,
+                152.422,
+                0
+              ]
+            },
+            {
+              "frame": 2,
+              "value": [
+                45.673,
+                152.422,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.261,
+                "y": 0.261
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.2,
+                "y": 1.2
+              }
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.261,
+                "y": 0.261
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.419,
+                "y": 1.419
+              }
+            }
+          ],
+          "eulerAngles": [
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 146.924
+              },
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              }
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 146.924
+              },
+              "curve": [
+                0.4,
+                0.4,
+                0.6,
+                0.6
+              ]
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec3",
+                "x": 0,
+                "y": 0,
+                "z": 0
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.7333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 0.9,
+              "value": 0
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": 255
+            },
+            {
+              "frame": 1.9,
+              "value": 0
+            }
+          ],
+          "active": [
+            {
+              "frame": 0.3333333333333333,
+              "value": true
+            },
+            {
+              "frame": 0.9,
+              "value": false
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": true
+            },
+            {
+              "frame": 1.9,
+              "value": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

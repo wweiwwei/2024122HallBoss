@@ -1,0 +1,20 @@
+
+chest05.png
+size: 256,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chest05
+  rotate: false
+  xy: 144, 2
+  size: 110, 148
+  orig: 110, 148
+  offset: 0, 0
+  index: -1
+flash
+  rotate: false
+  xy: 2, 10
+  size: 140, 140
+  orig: 148, 148
+  offset: 3, 3
+  index: -1

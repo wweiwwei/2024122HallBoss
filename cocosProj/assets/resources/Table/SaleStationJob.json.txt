@@ -1,0 +1,7 @@
+id	jobType	propertyRequire	jobBuff	propertyBuff	propertyStep
+主键，可以随便改	职业类型	最低需求属性	任命Buff	属性Buff	属性步长
+int	int	int	int[]	int[]	int
+1001	1	1500	1|1	-1	-1
+1002	2	0	-1	2|100	300
+1003	3	0	-1	3|1000	100
+1004	4	0	-1	4|1000	300

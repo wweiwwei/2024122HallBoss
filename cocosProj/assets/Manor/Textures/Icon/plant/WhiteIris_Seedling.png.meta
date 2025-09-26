@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "032bfbeb-9508-4f48-9298-1432a5082e57",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "WhiteIris_Seedling": {
+      "ver": "1.0.4",
+      "uuid": "0a4e6ec7-b599-447a-9588-f7d5baf8ec92",
+      "rawTextureUuid": "032bfbeb-9508-4f48-9298-1432a5082e57",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -14,
+      "offsetY": -9.5,
+      "trimX": 45,
+      "trimY": 57,
+      "width": 82,
+      "height": 105,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

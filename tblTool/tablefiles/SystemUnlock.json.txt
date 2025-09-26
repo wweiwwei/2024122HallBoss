@@ -1,0 +1,36 @@
+id	type	text1	MissionId	isShow	Title	text2	Node
+ID	功能	功能	解锁任务ID	是否展示	副标题	副标题	节点
+int	string[]	string[]	int[]	int	string	string	string
+9001	gkey_3541|gkey_3542|gkey_3543|gkey_3544	员工订单上限1个|员工订单上限2个|员工订单上限3个|员工订单上限4个	0|220005|220013|220023	0			
+9002	gkey_1957	仓库	0	0			
+9003	gkey_2154	员工招聘	220014	1	gkey_2164	人才休息站开启了，可以招募新的小伙伴啦！	Canvas/MainUI/Bottom/Recruit/Txt
+9004	gkey_1956	探险洞穴		1	gkey_2165	探险玩法开启，派遣员工出差吧！	Canvas/GameScene/Caves/140001
+9005	gkey_2155	古井宝藏		1	gkey_2166	挖矿玩法开启，快去挖掘神秘奖励吧！	Canvas/GameScene/Caves/140016
+9006	gkey_1954	蜗牛骑手	220022	1	gkey_2167	蜗牛骑手来啦，去看看他的需求。	Canvas/GameScene/Caves/140002
+9007	gkey_3545	日常任务	220027	0			
+9008	gkey_2156	老总订单	220050	1	gkey_2168	老总的大订单功能开启，快去完成获得丰厚奖励！	Canvas/GameScene/UI/BossOrder
+9009	gkey_3546	时事新闻	0	0		新闻功能开启，结合时事，趁机赚一把！	Canvas/MainUI/Left/News
+9010	gkey_2157|gkey_5851|gkey_5852	材料商店|商店8格|商店12格	220029|190016|190030	1	gkey_2169	商店功能开启，去看看猫老板的便利店有什么新东西。	Canvas/GameScene/UI/ConvenienceStore
+9011	gkey_3547	科技功能	0	0			
+9012	gkey_3489	每日签到	220017	1	gkey_2170	签到功能开启，记得每天过来签到拿奖励噢！	Canvas/MainUI/Left/SignIn
+9013	gkey_3548	清扫垃圾	220020	0			
+9014	gkey_3549	小偷	220038	0			
+9015	gkey_3550	员工入驻	220012	0			
+9016	gkey_3551|gkey_3562	解锁宝箱第二格|解锁宝箱第三格	890003|890004	0			
+9017	gkey_3552	福利礼包	890001	0			
+9018	gkey_3553	宝箱	400015	0			
+9019	gkey_1962	许愿树	890004	0			
+9020	gkey_3554	投资	890002	0			Canvas/MainUI/Right/Fund
+9021	gkey_3555	领取金币	890002	0			Canvas/MainUI/Top/CionTips
+9022	gkey_2872	月卡	890002	0			
+9023	gkey_3556	商城	890001	0			
+9024	gkey_3557	开发者的报恩	0	0			
+9025	gkey_3558	首充礼包	890001	0			
+9026	gkey_3559	免广告	0	0			
+9027	gkey_3560	积分	890002	0			
+9028	gkey_2158	开服招募	220014	1			
+9029	gkey_3561	竞赛开启	890005	0			
+9030	gkey_2159	关卡挑战开启	220031	1	gkey_2171	关卡挑战开启了	Canvas/MainUI/Bottom/BattleBtn/Txt
+9031	gkey_2160	咸鱼之王开启	890004	1	gkey_2172	咸鱼之王开启了	Canvas/MainUI/Left/yearBeastButton
+9032	gkey_2161	外敌入侵开启	890003	1	gkey_2173	外敌入侵开启了	Canvas/MainUI/Left/EnemyBtn
+9033	gkey_2162	战斗技能开启	220044	1	gkey_2174	战斗技能开启了	

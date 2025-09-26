@@ -1,0 +1,816 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Cattle_10",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Cattle_main/Cattle_body": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -2,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": 2,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": -2
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.96
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "Cattle_main/Cattle_body/Cattle_head": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 2,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": -3,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": 2
+            }
+          ]
+        }
+      },
+      "Cattle_main/Cattle_leftarm": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -1
+            },
+            {
+              "frame": 1,
+              "value": 7.3740000000000006
+            },
+            {
+              "frame": 2,
+              "value": -1
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -47.558,
+                12.254,
+                0
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                -49.917,
+                11.75,
+                0
+              ]
+            },
+            {
+              "frame": 2,
+              "value": [
+                -47.558,
+                12.254,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "Cattle_main/Cattle_leftarm/Cattle_lefthand": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -5.908666666666667
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -7.934,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 5.737,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": -5.908666666666667
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -16.66485185185185,
+                -4.490481481481481,
+                0
+              ]
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": [
+                -16.709,
+                -4.285,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": [
+                -16.411,
+                -5.672,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": [
+                -16.66485185185185,
+                -4.490481481481481,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "Cattle_main/Cattle_body/Cattle_rightarm": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 16.345,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6,
+              "value": -2.1380000000000003,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Cattle_main/Cattle_body/Cattle_rightarm/Cattle_righthand": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -3.972,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -54.914,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.6,
+              "value": 9.444,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": -3.972
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                9.465,
+                -9.465,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": [
+                9.683,
+                -10.23,
+                0
+              ],
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.6,
+              "value": [
+                9.465,
+                -9.465,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.747,
+                "y": 1
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.993,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "Cattle_salt": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0.3,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 255
+            }
+          ],
+          "position": [
+            {
+              "frame": 0.3333333333333333,
+              "value": [
+                -38.99,
+                10.589,
+                0
+              ]
+            },
+            {
+              "frame": 0.6,
+              "value": [
+                -47.516,
+                -22.378,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.731,
+                "y": 0.731
+              }
+            },
+            {
+              "frame": 0.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "img_BuildingAni_Smoke": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 36.610169491525426,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6333333333333333,
+              "value": 54,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": 36.610169491525426
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -63.9285593220339,
+                -17.00677966101695,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6333333333333333,
+              "value": [
+                -62.7,
+                -15.3
+              ],
+              "curve": "constant"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                -66.515,
+                -20.6,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": [
+                -63.9285593220339,
+                -17.00677966101695,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.9365593220338984,
+                "y": 0.9365593220338984
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "constant"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.803,
+                "y": 0.803
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.9365593220338984,
+                "y": 0.9365593220338984
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 110.72413793103453
+            },
+            {
+              "frame": 0.6333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 169
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 169
+            },
+            {
+              "frame": 2,
+              "value": 110.72413793103453
+            }
+          ]
+        }
+      },
+      "img_BuildingAni_Smoke2": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": -14
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -39.105,
+                -25.905,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": [
+                -33.611,
+                -10.179,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.867,
+                "y": 0.867
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 169
+            },
+            {
+              "frame": 1,
+              "value": 169
+            },
+            {
+              "frame": 2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Smoke3": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0.5,
+              "value": -138
+            },
+            {
+              "frame": 1,
+              "value": -258.835
+            }
+          ],
+          "position": [
+            {
+              "frame": 0.5,
+              "value": [
+                -37.92,
+                22.786,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1,
+              "value": [
+                -24.922,
+                31.643,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.25,
+                "y": 0.25
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.307,
+                "y": 0.307
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.4666666666666667,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.5,
+              "value": 255
+            },
+            {
+              "frame": 0.9,
+              "value": 255
+            },
+            {
+              "frame": 1,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Smoke4": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0.5,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 59
+            }
+          ],
+          "position": [
+            {
+              "frame": 0.5,
+              "value": [
+                -51.493,
+                20.255,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1,
+              "value": [
+                -62.304,
+                29.917,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.25,
+                "y": 0.25
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.307,
+                "y": 0.307
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.4666666666666667,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.5,
+              "value": 255
+            },
+            {
+              "frame": 0.9,
+              "value": 255
+            },
+            {
+              "frame": 1,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Cattle_wind": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                105,
+                -12,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                46.766,
+                4.586,
+                0
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                105,
+                -12,
+                0
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                46.766,
+                4.586,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.43,
+                "y": 0.43
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.2,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.43,
+                "y": 0.43
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.2,
+                "y": 1
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 0.5,
+              "value": 255
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.5,
+              "value": 255
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Cattle_flash": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 1,
+              "value": 99
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

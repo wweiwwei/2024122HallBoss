@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "5174375a-850d-4936-a129-9c66d41a83d8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Unlock_food201": {
+      "ver": "1.0.4",
+      "uuid": "26deb1cf-74f3-4a6b-9500-daea0244467f",
+      "rawTextureUuid": "5174375a-850d-4936-a129-9c66d41a83d8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 5,
+      "offsetY": -0.5,
+      "trimX": 48,
+      "trimY": 72,
+      "width": 114,
+      "height": 57,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

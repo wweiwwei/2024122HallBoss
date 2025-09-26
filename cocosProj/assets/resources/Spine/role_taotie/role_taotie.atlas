@@ -1,0 +1,62 @@
+
+role_taotie.png
+size: 293,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: false
+  xy: 257, 5
+  size: 33, 41
+  orig: 33, 41
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: true
+  xy: 191, 3
+  size: 51, 57
+  orig: 51, 57
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 2
+  size: 98, 88
+  orig: 98, 88
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 257, 48
+  size: 34, 42
+  orig: 34, 42
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 191, 56
+  size: 34, 64
+  orig: 34, 64
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 102, 14
+  size: 87, 76
+  orig: 87, 76
+  offset: 0, 0
+  index: -1
+left_xu
+  rotate: true
+  xy: 102, 5
+  size: 7, 21
+  orig: 8, 21
+  offset: 1, 0
+  index: -1
+right_xu
+  rotate: false
+  xy: 250, 30
+  size: 5, 24
+  orig: 5, 24
+  offset: 0, 0
+  index: -1

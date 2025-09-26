@@ -1,0 +1,202 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Skill_Laser",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.2333333333333334,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "img_Laser_ball": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.4,
+                "y": 0.4
+              }
+            },
+            {
+              "frame": 0.4,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.4,
+                "y": 0.4
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.05,
+                "y": 1.05
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.05,
+                "y": 1.05
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ],
+          "x": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 5,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.13333333333333333,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.2,
+              "value": 5,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 5,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.4,
+              "value": 0
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 51
+            },
+            {
+              "frame": 0.4,
+              "value": 255
+            },
+            {
+              "frame": 1,
+              "value": 255,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Laser_1": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0.5666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1.2
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": 1.2
+              }
+            }
+          ]
+        }
+      },
+      "Laser_2": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0.5666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": -1.2
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": -1.2
+              }
+            }
+          ]
+        }
+      },
+      "Particle_Up": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0.6333333333333333,
+                "value": 0
+              },
+              {
+                "frame": 0.7333333333333333,
+                "value": 400
+              },
+              {
+                "frame": 1.1,
+                "value": 0
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

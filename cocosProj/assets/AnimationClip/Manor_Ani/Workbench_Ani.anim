@@ -1,0 +1,294 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "Workbench_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.8,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "chuzi": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -65,
+              "curve": [
+                0.00015957446808511242,
+                0.4956648936170214,
+                0.5002127659574468,
+                0.9966755319148937
+              ]
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": -10,
+              "curve": [
+                0.6958776595744681,
+                2.220446049250313e-16,
+                0.9953457446808509,
+                0.2938829787234043
+              ]
+            },
+            {
+              "frame": 1.4333333333333333,
+              "value": -65
+            },
+            {
+              "frame": 1.5,
+              "value": -65
+            }
+          ]
+        }
+      },
+      "chuzi_effect": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.4,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 1.4333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.5333333333333334,
+              "value": 255
+            },
+            {
+              "frame": 1.7666666666666666,
+              "value": 0
+            }
+          ],
+          "x": [
+            {
+              "frame": 1.4333333333333333,
+              "value": -80,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.7666666666666666,
+              "value": -74
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1.4333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.7666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.172,
+                "y": 1.172
+              }
+            }
+          ]
+        }
+      },
+      "light2": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.829
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "light": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 117,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": 104.225,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.8,
+              "value": 117
+            }
+          ]
+        }
+      },
+      "light/light_effect": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.5,
+              "value": 255,
+              "curve": "constant"
+            },
+            {
+              "frame": 1.5,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.8,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "duck": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.088,
+                "y": 0.888
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.853,
+                "y": 1.058
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.2666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.088,
+                "y": 0.888
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.853,
+                "y": 1.058
+              },
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "y": [
+            {
+              "frame": 0.26666666666666666,
+              "value": 142,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.5,
+              "value": 154,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": 142
+            },
+            {
+              "frame": 1.2666666666666666,
+              "value": 142,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.5,
+              "value": 154,
+              "curve": "cubicIn"
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": 142
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

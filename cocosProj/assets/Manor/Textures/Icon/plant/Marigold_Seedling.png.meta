@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "562a874e-4689-4178-ae7f-18224bf22155",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Marigold_Seedling": {
+      "ver": "1.0.4",
+      "uuid": "27434fdf-aff1-4e70-9bf0-d87adcbcaac2",
+      "rawTextureUuid": "562a874e-4689-4178-ae7f-18224bf22155",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 6.5,
+      "offsetY": -14,
+      "trimX": 67,
+      "trimY": 66,
+      "width": 79,
+      "height": 96,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

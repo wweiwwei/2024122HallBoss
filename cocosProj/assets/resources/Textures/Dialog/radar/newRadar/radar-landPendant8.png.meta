@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "71fe99f4-b5ff-4b65-848d-7236005e2ac3",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 167,
+  "height": 193,
+  "platformSettings": {},
+  "subMetas": {
+    "radar-landPendant8": {
+      "ver": "1.0.4",
+      "uuid": "18931a2b-2ebc-4a9b-805e-25578173cf3a",
+      "rawTextureUuid": "71fe99f4-b5ff-4b65-848d-7236005e2ac3",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -55,
+      "offsetY": 34,
+      "trimX": 8,
+      "trimY": 33,
+      "width": 41,
+      "height": 59,
+      "rawWidth": 167,
+      "rawHeight": 193,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

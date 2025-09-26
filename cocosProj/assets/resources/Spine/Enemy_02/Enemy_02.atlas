@@ -1,0 +1,55 @@
+
+Enemy_02.png
+size: 177,130
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: false
+  xy: 2, 4
+  size: 64, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 85, 41
+  size: 87, 68
+  orig: 87, 68
+  offset: 0, 0
+  index: -1
+foot
+  rotate: true
+  xy: 155, 88
+  size: 40, 20
+  orig: 40, 20
+  offset: 0, 0
+  index: -1
+hair_1
+  rotate: true
+  xy: 68, 5
+  size: 34, 39
+  orig: 34, 39
+  offset: 0, 0
+  index: -1
+hair_2
+  rotate: true
+  xy: 109, 6
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+hand
+  rotate: false
+  xy: 145, 2
+  size: 26, 37
+  orig: 26, 37
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 59
+  size: 81, 69
+  orig: 89, 69
+  offset: 0, 0
+  index: -1

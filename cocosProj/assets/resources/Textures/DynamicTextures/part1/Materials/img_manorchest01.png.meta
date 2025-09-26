@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "4157c6a8-9981-4cc8-ac2a-7ca80d5fcf13",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "img_manorchest01": {
+      "ver": "1.0.4",
+      "uuid": "0327c873-4c06-4626-bfee-ebef6b62e295",
+      "rawTextureUuid": "4157c6a8-9981-4cc8-ac2a-7ca80d5fcf13",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0,
+      "trimX": 3,
+      "trimY": 28,
+      "width": 195,
+      "height": 144,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

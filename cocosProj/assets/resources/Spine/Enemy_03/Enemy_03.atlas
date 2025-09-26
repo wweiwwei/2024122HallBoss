@@ -1,0 +1,41 @@
+
+Enemy_03.png
+size: 257,74
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: false
+  xy: 176, 21
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 3
+  size: 89, 69
+  orig: 89, 69
+  offset: 0, 0
+  index: -1
+foot
+  rotate: false
+  xy: 176, 2
+  size: 38, 17
+  orig: 38, 17
+  offset: 0, 0
+  index: -1
+hand
+  rotate: false
+  xy: 229, 37
+  size: 26, 35
+  orig: 26, 35
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 93, 2
+  size: 81, 70
+  orig: 81, 70
+  offset: 0, 0
+  index: -1

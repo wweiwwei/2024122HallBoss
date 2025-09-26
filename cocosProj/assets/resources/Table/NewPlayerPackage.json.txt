@@ -1,0 +1,11 @@
+id	packName	text	reward	packageId	compatibleMark	showType	img
+ID	礼包名称	礼包名称	奖励物品	充值Id	兼容标记	主图显示类型	图片资源
+int	string	string	int[]	int	string	int	string
+1001	gkey_0108	招聘礼包	30019|5	2135		2	newPlayer_6
+1002	gkey_2740	成长礼包	30010|2000|30013|120	2136		2	newPlayer_12
+1003	gkey_2741	建筑礼包	30011|300|30012|300	2137		2	newPlayer_30
+1004	gkey_2742	小护士礼包	24006|120|30010|1500|30013|240	2019	nurse	1	14006
+1005	gkey_2743	招聘礼盒	30019|60	2138		2	newPlayer_98
+1006	gkey_2744	雪人礼包	1|3840|24013|120|30013|120|30019|20	2069	snowman	1	14013
+1007	gkey_2745	大圣礼包	1|5040|24020|120|30013|120|30019|20	2090	wukong	1	14020
+1008	gkey_2746	厨师长礼包	1|1980|24017|120|30013|240|30019|20	2097	toad	1	14017

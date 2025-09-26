@@ -1,0 +1,97 @@
+
+role_fighting.png
+size: 331,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: true
+  xy: 237, 4
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 282, 21
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+back_hat
+  rotate: true
+  xy: 262, 4
+  size: 29, 12
+  orig: 29, 12
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 2, 4
+  size: 90, 132
+  orig: 90, 132
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: false
+  xy: 136, 36
+  size: 73, 58
+  orig: 73, 58
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 276, 2
+  size: 46, 17
+  orig: 46, 17
+  offset: 0, 0
+  index: -1
+flower1
+  rotate: false
+  xy: 211, 29
+  size: 49, 42
+  orig: 49, 42
+  offset: 0, 0
+  index: -1
+flower1 (2)
+  rotate: true
+  xy: 295, 57
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: false
+  xy: 179, 9
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 136, 6
+  size: 28, 41
+  orig: 28, 41
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 211, 73
+  size: 82, 21
+  orig: 82, 21
+  offset: 0, 0
+  index: -1
+leg
+  rotate: false
+  xy: 262, 35
+  size: 18, 36
+  orig: 18, 36
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 206, 6
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1

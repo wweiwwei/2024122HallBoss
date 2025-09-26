@@ -1,0 +1,23 @@
+id	next	back	tip	text	TriggerCondition	GuideEnd	pending	SaveData	CloseGuideWindow	HideGuide	Node	SpecialDeal	xOffset	yOffset	TipInBottom	UnBlock
+id	下一级引导id	回退任务id	引导文本	引导文本	触发条件	结束条件	等待	是否保存进度不用的字段，改成back实现了	该步骤之后关闭引导窗口	不显示引导	定位节点	特殊处理	水平偏移量	垂直偏移量	提示是否在下方	是否允许通过点击建筑打开建筑详情
+int	int	int	string	string	string[]	string[]	int	int	int	int	string	string	int	int	int	int
+11001	11002	11001	gkey_5681	点击建造按钮	2|20036	4|ManorBuildWindowOpenClicked	0	1	1	0	Canvas/UI/img_warehouse_build		0	0	0	0
+11002	11003	11001	gkey_5682	找到温室，点击建造	1|0	4|PlotUnlockWindowOpen	0		1	0	Canvas/ManorBuildWindow/content/ScrollView/view/content/ManorBuildItem7000037/BuildBtn		0	0	0	0
+11003	11004	11001	gkey_5683	点击确定	1|0	4|PlotUnlockWindowClose	0		1	0	Canvas/PlotUnlockWindow/Content/enter		0	0	0	0
+11004	11005	11001	gkey_5684	选好位置后，点击确定吧	1|0	4|manorBuildLand	1		0	0	Canvas/Main/map/BuildTempItem/confirm/ok		0	0	0	0
+11005	11006	11005	gkey_5685	点击进入温室	1|0	4|GreenHouseDialogOpen	0		1	0	Canvas/Main/map/GreenHouse		0	0	0	0
+11006	11007	11005	gkey_5686	点击第一个花盆	1|0	4|GreenHouseUnlockWindowOpen	0		1	0	Canvas/GreenHouseDialog/content/flowerpot/vaseParent/GreenHouseVaseItem1		0	0	0	0
+11007	11008	11005	gkey_5687	点击确定，解锁花盆	1|0	4|GreenHouseUnlockWindowClose	0		1	0	Canvas/GreenHouseUnlockWindow/Content/enter		0	0	0	0
+11008	11009	11005	gkey_5688	点击刚解锁的花盆	1|0	4|showGreenHouse	0		1	0	Canvas/GreenHouseDialog/content/flowerpot/vaseParent/GreenHouseVaseItem1		0	0	0	0
+11009	11010	11005	gkey_5689	选择这个神奇种子	1|0	4|showFlowerpot	0		1	0	Canvas/GreenHouseDialog/content/GreenHouse/img_bg2/mask/ItemContent/GreenHouseItem1000016		0	0	0	0
+11010	11011	11009	gkey_5690	点击培育按钮	1|0	4|refreshGreenHouseStorage	0		1	0	Canvas/GreenHouseDialog/content/flowerpot/vaseParent/GreenHouseVaseItem1/img_common_Btn1		0	0	0	0
+11011	11012	11011	gkey_5691	再等会，种子马上就长成幼苗了！	1|0	4|SeedGrowth	1		1	0	Canvas/GreenHouseDialog/content/flowerpot/vaseParent/GreenHouseVaseItem1/img_countdown		0	0	0	0
+11012	11013	11011	gkey_5692	幼苗培育好了，点击按钮收获吧	1|0	4|ManorCongratulationsWindowOpen	0		1	0	Canvas/GreenHouseDialog/content/flowerpot/vaseParent/GreenHouseVaseItem1/img_common_Btn2		0	0	0	0
+11013	11014	11012	gkey_5693	点击领取	1|0	4|ManorCongratulationsWindowClose	0		1	0	Canvas/ManorCongratulationsWindow/Content/New Layout/VideoBtn		0	0	0	0
+11014	11015	11014	gkey_5694	我们现在出去培育幼苗吧！	1|0	4|GreenHouseDialogClose	0		1	0	Canvas/GreenHouseDialog/content/img_common_closeBtn		0	0	0	0
+11015	11016	11015	gkey_5695	再次点击建造按钮	1|0	4|ManorBuildWindowOpenClicked	0		1	0	Canvas/UI/img_warehouse_build		0	0	0	0
+11016	11017	11015	gkey_5696	找到肥沃的土地，点击建造	1|0	4|PlotUnlockWindowOpen	0		1	0	Canvas/ManorBuildWindow/content/ScrollView/view/content/ManorBuildItem7000011/BuildBtn		0	0	0	0
+11017	11018	11015	gkey_5683	点击确定	1|0	4|PlotUnlockWindowClose	0		1	0	Canvas/PlotUnlockWindow/Content/enter		0	0	0	0
+11018	11019	11015	gkey_5698	选择位置，点击确定	1|0	4|manorBuildLand	0		1	0	Canvas/Main/map/BuildTempItem/confirm/ok		0	0	0	0
+11019	11020	11019	gkey_5699	准备培育幼苗，先点击土地	1|0	4|ManorWareHouseOpen	0		1	0	Canvas/Main/map/PlantPrefab		0	0	0	0
+11020	-1	11019	gkey_5700	将幼苗拖动到土地上	1|0	4|ManorPlant	0		1	0	Canvas/UI/ManorWareHouse/img_bg2/mask/ItemContent/WareHouseItem	ManorGuideEnd	0	0	0	0

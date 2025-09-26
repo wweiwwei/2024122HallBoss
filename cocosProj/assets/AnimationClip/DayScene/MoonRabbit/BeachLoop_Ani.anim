@@ -1,0 +1,103 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "BeachLoop_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.5333333333333333,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Beach_0000_01": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "32f27348-36d8-4c77-be4a-bb9cc9a9bdfe"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "95aecd73-8b75-4333-9e06-d6487734bb73"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "628d8984-38b8-4e45-8d9d-61a8e8ac1927"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "811e0e38-8537-4a76-8d3e-6b9e51beb14d"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "81ddcd9d-c1b0-4968-90a7-cdb8925d109f"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "dddf85a4-1e86-4736-96e8-4b4f2241762f"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Beach_0000_02": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "811e0e38-8537-4a76-8d3e-6b9e51beb14d"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "81ddcd9d-c1b0-4968-90a7-cdb8925d109f"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "dddf85a4-1e86-4736-96e8-4b4f2241762f"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "32f27348-36d8-4c77-be4a-bb9cc9a9bdfe"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "95aecd73-8b75-4333-9e06-d6487734bb73"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "628d8984-38b8-4e45-8d9d-61a8e8ac1927"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

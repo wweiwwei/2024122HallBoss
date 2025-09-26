@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "64e149d3-b90e-4b71-95de-78e4a6a28269",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "img_btn_Mayday": {
+      "ver": "1.0.4",
+      "uuid": "aed83897-55f3-4e71-8445-99ed73ccdc33",
+      "rawTextureUuid": "64e149d3-b90e-4b71-95de-78e4a6a28269",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 12,
+      "trimY": 3,
+      "width": 176,
+      "height": 194,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

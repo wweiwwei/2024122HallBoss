@@ -1,0 +1,84 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "ActivityReward_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.6333333333333333,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "_0000_00000": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "4417f060-ea99-4b21-960d-1e5b935c7ab9"
+                }
+              },
+              {
+                "frame": 0.06666666666666667,
+                "value": {
+                  "__uuid__": "c40d542f-5f16-4a09-a6d9-b6469cd9acc9"
+                }
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": {
+                  "__uuid__": "5e2eeab9-a513-4bf7-8778-e970cf04fbc6"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "7530cf41-1f68-44de-97bf-82cd30f39eb8"
+                }
+              },
+              {
+                "frame": 0.26666666666666666,
+                "value": {
+                  "__uuid__": "d2e3fce5-dfaf-48bd-a515-0aaf89a60bbb"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "582250d9-21dd-4ab1-89d3-c08225252cf6"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "a9870fbf-3927-4b3a-8aca-897410ec6668"
+                }
+              },
+              {
+                "frame": 0.4666666666666667,
+                "value": {
+                  "__uuid__": "c16a8b22-4988-4709-9b37-85b2aa910144"
+                }
+              },
+              {
+                "frame": 0.5333333333333333,
+                "value": {
+                  "__uuid__": "a43337cd-ca18-4120-8979-6aaaa91a32bc"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "471940e1-0797-486a-992b-60bdacf24ac2"
+                }
+              }
+            ]
+          }
+        },
+        "props": {}
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,491 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "10006_1",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.3333333333333333,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "1": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.4
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.4
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ]
+        }
+      },
+      "Left_Cat": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            }
+          ]
+        }
+      },
+      "Right_cat/RightCat_hand": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                18,
+                9
+              ],
+              "motionPath": [
+                [
+                  15.91,
+                  8.69,
+                  16.64,
+                  9.06,
+                  15.14,
+                  8.31
+                ]
+              ]
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": [
+                15,
+                7.5
+              ],
+              "motionPath": [
+                [
+                  15.66,
+                  6.36,
+                  14.94,
+                  6.72,
+                  16.44,
+                  5.97
+                ]
+              ]
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": [
+                18,
+                6
+              ],
+              "motionPath": [
+                [
+                  20.22,
+                  6.36,
+                  19.44,
+                  5.96,
+                  20.93,
+                  6.71
+                ]
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                21,
+                7.5
+              ],
+              "motionPath": [
+                [
+                  20.11,
+                  8.75,
+                  20.86,
+                  8.37,
+                  19.36,
+                  9.12
+                ]
+              ]
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                18,
+                9
+              ],
+              "motionPath": [
+                [
+                  15.89,
+                  8.65,
+                  16.6,
+                  9,
+                  15.11,
+                  8.25
+                ]
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": [
+                15,
+                7.5
+              ],
+              "motionPath": [
+                [
+                  15.61,
+                  6.36,
+                  14.94,
+                  6.7,
+                  16.42,
+                  5.95
+                ]
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                18,
+                6
+              ],
+              "motionPath": [
+                [
+                  20.22,
+                  6.41,
+                  19.39,
+                  6,
+                  20.87,
+                  6.73
+                ]
+              ]
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": [
+                21,
+                7.5
+              ],
+              "motionPath": [
+                [
+                  20.19,
+                  8.71,
+                  20.89,
+                  8.36,
+                  19.4,
+                  9.11
+                ]
+              ]
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": [
+                18,
+                9
+              ],
+              "motionPath": []
+            }
+          ]
+        }
+      },
+      "Right_cat/RightCat_arm": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                7,
+                0
+              ],
+              "motionPath": [
+                [
+                  4.93,
+                  -0.34,
+                  5.57,
+                  -0.02,
+                  4.1,
+                  -0.76
+                ]
+              ]
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": [
+                4,
+                -1.5
+              ],
+              "motionPath": [
+                [
+                  4.62,
+                  -2.7,
+                  3.9,
+                  -2.34,
+                  5.4,
+                  -3.09
+                ]
+              ]
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": [
+                7,
+                -3
+              ],
+              "motionPath": [
+                [
+                  9.22,
+                  -2.64,
+                  8.44,
+                  -3.03,
+                  9.94,
+                  -2.28
+                ]
+              ]
+            },
+            {
+              "frame": 0.5,
+              "value": [
+                10,
+                -1.5
+              ],
+              "motionPath": [
+                [
+                  9.26,
+                  -0.31,
+                  10.04,
+                  -0.7,
+                  8.54,
+                  0.05
+                ]
+              ]
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                7,
+                0
+              ],
+              "motionPath": [
+                [
+                  5.03,
+                  -0.32,
+                  5.71,
+                  0.01,
+                  4.22,
+                  -0.73
+                ]
+              ]
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": [
+                4,
+                -1.5
+              ],
+              "motionPath": [
+                [
+                  4.67,
+                  -2.71,
+                  3.92,
+                  -2.33,
+                  5.42,
+                  -3.08
+                ]
+              ]
+            },
+            {
+              "frame": 1,
+              "value": [
+                7,
+                -3
+              ],
+              "motionPath": [
+                [
+                  9.29,
+                  -2.62,
+                  8.47,
+                  -3.03,
+                  9.95,
+                  -2.28
+                ]
+              ]
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": [
+                10,
+                -1.5
+              ],
+              "motionPath": [
+                [
+                  9.3,
+                  -0.37,
+                  10,
+                  -0.71,
+                  8.51,
+                  0.03
+                ]
+              ]
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": [
+                7,
+                0
+              ],
+              "motionPath": []
+            }
+          ]
+        }
+      },
+      "Right_cat/RightCat_head": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.48
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.48
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            }
+          ]
+        }
+      },
+      "Txt/txt_mao": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": true
+            }
+          ]
+        }
+      },
+      "Txt/txt_zhi": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": true
+            }
+          ]
+        }
+      },
+      "Txt/txt_wei": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.5,
+              "value": true
+            }
+          ]
+        }
+      },
+      "Txt/txt_dao": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": true
+            }
+          ]
+        }
+      },
+      "Right_cat": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,49 @@
+id	tip	target	value
+ID	备注	目标	数值（可用公式）
+int	string	string	string
+1001	恢复印记	target	launcher.mhp*0.15
+1002	恢复印记Ⅰ	target	launcher.mhp*0.18
+1003	恢复印记Ⅱ	target	launcher.mhp*0.21
+1004	恢复印记Ⅲ	target	launcher.mhp*0.24
+1005	恢复印记Ⅳ	target	launcher.mhp*0.27
+1006	恢复印记Ⅴ	target	launcher.mhp*0.30
+1007	恢复印记Ⅵ	target	launcher.mhp*0.35
+1008	恢复印记VII	target	launcher.mhp*0.40
+1009	恢复印记X	target	launcher.mhp*0.50
+9001	测试3 自身在场每回合回血5000	target	5000
+9002	测试4 每次攻击后概率回血10%	target	launcher.mhp*0.1
+9003	测试8 击败敌人时回血50%	target	launcher.mhp*0.50
+9004	测试16 生命值低于30%，清除所有状态并回复50%生命，最多发动一次	target	launcher.mhp*0.50
+9005	测试18 入场时标记当前敌人，杀死被标记对象后回复5000点生命值	launcher	5000
+9006	测试31 生命值低于90%时，给自身附加一个持续恢复标记，每回合开始时恢复1000点生命值，只能触发一次	target	1000
+9007	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到10%的生命值恢复，只能触发一次	launcher	target.mhp*0.1
+90071	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到20%的生命值恢复，只能触发一次	launcher	target.mhp*0.2
+90072	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到30%的生命值恢复，只能触发一次	launcher	target.mhp*0.3
+90073	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到40%的生命值恢复，只能触发一次	launcher	target.mhp*0.4
+90074	测试33 为我方攻击最高的角色附加一个标记，附加标记的角色生命值低于30%时可以得到50%的生命值恢复，只能触发一次	launcher	target.mhp*0.5
+9008	测试26 每次受到伤害10%概率回复10000点生命值	target	10000
+9009	测试27 一次性受到50000点以上伤害时，恢复30000点生命值，只能触发一次	target	30000
+90101	角色生命值低于30%时可以得到3%的生命值恢复，只能触发一次	launcher	target.mhp*0.03
+90102	角色生命值低于30%时可以得到6%的生命值恢复，只能触发一次	launcher	target.mhp*0.06
+90103	角色生命值低于30%时可以得到9%的生命值恢复，只能触发一次	launcher	target.mhp*0.09
+90104	角色生命值低于30%时可以得到12%的生命值恢复，只能触发一次	launcher	target.mhp*0.12
+90105	角色生命值低于30%时可以得到15%的生命值恢复，只能触发一次	launcher	target.mhp*0.15
+90111	角色生命值低于30%时可以得到6%的生命值恢复，只能触发一次	launcher	target.mhp*0.05
+90112	角色生命值低于30%时可以得到12%的生命值恢复，只能触发一次	launcher	target.mhp*0.1
+90113	角色生命值低于30%时可以得到18%的生命值恢复，只能触发一次	launcher	target.mhp*0.15
+90114	角色生命值低于30%时可以得到24%的生命值恢复，只能触发一次	launcher	target.mhp*0.2
+90115	角色生命值低于30%时可以得到30%的生命值恢复，只能触发一次	launcher	target.mhp*0.25
+90121	角色生命值低于30%时可以得到10%的生命值恢复，只能触发一次	launcher	target.mhp*0.1
+90122	角色生命值低于30%时可以得到20%的生命值恢复，只能触发一次	launcher	target.mhp*0.2
+90123	角色生命值低于30%时可以得到30%的生命值恢复，只能触发一次	launcher	target.mhp*0.3
+90124	角色生命值低于30%时可以得到40%的生命值恢复，只能触发一次	launcher	target.mhp*0.4
+90125	角色生命值低于30%时可以得到50%的生命值恢复，只能触发一次	launcher	target.mhp*0.5
+90131	暴击后，吸血此次伤害的10%	launcher	launcher.recentDamage*0.1
+90132	暴击后，吸血此次伤害的12%	launcher	launcher.recentDamage*0.12
+90133	暴击后，吸血此次伤害的14%	launcher	launcher.recentDamage*0.14
+90134	暴击后，吸血此次伤害的16%	launcher	launcher.recentDamage*0.16
+90135	暴击后，吸血此次伤害的18%	launcher	launcher.recentDamage*0.18
+90136	暴击后，吸血此次伤害的20%	launcher	launcher.recentDamage*0.20
+90137	暴击后，吸血此次伤害的22%	launcher	launcher.recentDamage*0.22
+90138	暴击后，吸血此次伤害的25%	launcher	launcher.recentDamage*0.25
+90139	暴击后，吸血此次伤害的28%	launcher	launcher.recentDamage*0.28

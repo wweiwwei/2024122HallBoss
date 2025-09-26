@@ -1,0 +1,83 @@
+
+role_warrior.png
+size: 113,217
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: false
+  xy: 80, 173
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1
+body
+  rotate: true
+  xy: 2, 31
+  size: 60, 61
+  orig: 60, 61
+  offset: 0, 0
+  index: -1
+cloth1
+  rotate: true
+  xy: 2, 93
+  size: 21, 64
+  orig: 21, 64
+  offset: 0, 0
+  index: -1
+cloth2
+  rotate: true
+  xy: 2, 116
+  size: 32, 66
+  orig: 34, 66
+  offset: 0, 0
+  index: -1
+foot_1
+  rotate: true
+  xy: 68, 86
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: true
+  xy: 80, 146
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 2, 2
+  size: 27, 48
+  orig: 27, 48
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 150
+  size: 76, 65
+  orig: 76, 65
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: true
+  xy: 65, 58
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: true
+  xy: 70, 114
+  size: 30, 39
+  orig: 30, 39
+  offset: 0, 0
+  index: -1
+trail
+  rotate: true
+  xy: 65, 6
+  size: 50, 33
+  orig: 50, 33
+  offset: 0, 0
+  index: -1

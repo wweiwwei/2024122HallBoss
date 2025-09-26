@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "77853039-52cb-4799-9686-035c3525ba81",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 60,
+  "height": 46,
+  "platformSettings": {},
+  "subMetas": {
+    "neoshop_btn_1": {
+      "ver": "1.0.4",
+      "uuid": "170188d4-a53f-4aff-8549-e9e466b158b5",
+      "rawTextureUuid": "77853039-52cb-4799-9686-035c3525ba81",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 60,
+      "height": 46,
+      "rawWidth": 60,
+      "rawHeight": 46,
+      "borderTop": 24,
+      "borderBottom": 20,
+      "borderLeft": 25,
+      "borderRight": 20,
+      "subMetas": {}
+    }
+  }
+}

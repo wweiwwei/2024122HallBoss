@@ -1,0 +1,24 @@
+{
+  "ver": "1.1.2",
+  "uuid": "40e27a61-1a95-4dc9-b726-dafbc30d740d",
+  "isBundle": false,
+  "bundleName": "",
+  "priority": "1",
+  "compressionType": {
+    "android": "merge_all_json",
+    "wechatgame": "merge_all_json"
+  },
+  "optimizeHotUpdate": {
+    "android": false,
+    "wechatgame": false
+  },
+  "inlineSpriteFrames": {
+    "android": false,
+    "wechatgame": false
+  },
+  "isRemoteBundle": {
+    "android": false,
+    "wechatgame": false
+  },
+  "subMetas": {}
+}

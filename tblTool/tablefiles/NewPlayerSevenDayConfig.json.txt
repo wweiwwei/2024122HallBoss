@@ -1,0 +1,17 @@
+id	activityCode	pointItem	type	fundTime	title	text1	desc	text2	entrance	theme
+主键	活动编号	活动积分物品id	类型	活动时间	标题	标题	描述	描述	入口图标	外观预制体
+int	int	int	string	string[]	string	string	string	string	string	string
+1001	2	30072	time	1657728000000|1658332799000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1002	1	30072	newPlayer		gkey_3504	新手七天乐	gkey_3507	完成任务，即可获得丰厚奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1003	3	30072	time	1659888000000|1660492799000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1004	4	30072	time	1662912000000|1663516799000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1005	5	30072	time	1664553600000|1665158399000	gkey_3505	国庆七天乐	gkey_3508	完成国庆七天乐任务，即可获得奖励！！	img_btn_guoqing	NationalDayTheme
+1006	6	30072	time	1665417600000|1666022399000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1007	7	30072	time	1668096000000|1668700799000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1008	8	30072	time	1670688000000|1671292799000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1009	9	30072	time	1673366400000|1673971199000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1010	10	30072	time	1665417600000|1666022399000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1011	11	30072	time	1665417600000|1666022399000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1012	12	30072	time	1665417600000|1666022399000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1013	13	30072	time	1676044800000|1676649599000	gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow
+1014	1001	30072	fix		gkey_2881	七天乐	gkey_3506	完成七天乐任务，即可获得奖励！！	img_main_btn_sevenDayMission	NewPlayerSevenDayWindow

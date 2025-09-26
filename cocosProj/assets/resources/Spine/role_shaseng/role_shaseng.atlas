@@ -1,0 +1,97 @@
+
+role_shaseng.png
+size: 522,510
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: false
+  xy: 216, 4
+  size: 31, 29
+  orig: 31, 29
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: false
+  xy: 450, 41
+  size: 32, 54
+  orig: 32, 54
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 411, 134
+  size: 79, 77
+  orig: 79, 77
+  offset: 0, 0
+  index: -1
+effect_1
+  rotate: false
+  xy: 2, 6
+  size: 178, 206
+  orig: 239, 316
+  offset: 45, 54
+  index: -1
+effect_2
+  rotate: false
+  xy: 2, 214
+  size: 226, 294
+  orig: 239, 316
+  offset: 6, 15
+  index: -1
+effect_3
+  rotate: false
+  xy: 230, 201
+  size: 150, 307
+  orig: 239, 316
+  offset: 61, 4
+  index: -1
+effect_4
+  rotate: false
+  xy: 382, 309
+  size: 138, 199
+  orig: 239, 316
+  offset: 62, 49
+  index: -1
+front_foot
+  rotate: false
+  xy: 182, 2
+  size: 32, 31
+  orig: 32, 31
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: false
+  xy: 411, 40
+  size: 37, 55
+  orig: 37, 55
+  offset: 0, 0
+  index: -1
+gun
+  rotate: true
+  xy: 342, 40
+  size: 159, 67
+  orig: 159, 67
+  offset: 0, 0
+  index: -1
+gun2
+  rotate: false
+  xy: 182, 35
+  size: 158, 164
+  orig: 171, 172
+  offset: 1, 0
+  index: -1
+head
+  rotate: false
+  xy: 382, 213
+  size: 117, 94
+  orig: 117, 94
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 411, 97
+  size: 78, 35
+  orig: 78, 35
+  offset: 0, 0
+  index: -1

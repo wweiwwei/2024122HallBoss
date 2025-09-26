@@ -1,0 +1,8 @@
+id	tip	field	config	isNumber	isArray
+主键，可以随便改	配置说明	装填字段	配置值	是否数字	是否数组
+int	string	string	string[]	int	int
+1001	初始可用菜品id	initialAvailableComboFormula	31004|32004|33004|34004|35004|36004	1	1
+1002	初始收银时间（毫秒）	initialCashierTimeCost	60000	1	0
+1003	初始顾客进入时间间隔（毫秒）	initialCustomerInterval	120000	1	0
+1004	初始套餐等级上限	initialComboLvLimit	10	1	0
+1005	初始商品上架数量	initialStorageLimit	1000	1	0

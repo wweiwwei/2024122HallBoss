@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "d2be03d7-166f-47a1-a71a-5c946257026b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 107,
+  "height": 107,
+  "platformSettings": {},
+  "subMetas": {
+    "Skill_Icon": {
+      "ver": "1.0.4",
+      "uuid": "145f0491-8207-4d5c-a5a5-dee462fadf2e",
+      "rawTextureUuid": "d2be03d7-166f-47a1-a71a-5c946257026b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1.5,
+      "offsetY": 3,
+      "trimX": 5,
+      "trimY": 15,
+      "width": 94,
+      "height": 71,
+      "rawWidth": 107,
+      "rawHeight": 107,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

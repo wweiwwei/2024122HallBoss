@@ -1,0 +1,1127 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "PlanteLoop_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 3,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "Plante/3/water": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 1.3333333333333333,
+                "value": {
+                  "__uuid__": "3e034488-5fcb-420a-9ca8-a99b42b0cf16"
+                }
+              },
+              {
+                "frame": 1.4,
+                "value": {
+                  "__uuid__": "fad19585-71d4-4860-a802-869450a677e4"
+                }
+              },
+              {
+                "frame": 1.4666666666666666,
+                "value": {
+                  "__uuid__": "60af40ac-8e4f-421f-8819-1c5c33acfe24"
+                }
+              },
+              {
+                "frame": 1.5333333333333334,
+                "value": {
+                  "__uuid__": "27fe2813-dfe9-4d37-9bde-b3e4547cf7c5"
+                }
+              },
+              {
+                "frame": 1.6,
+                "value": {
+                  "__uuid__": "2f78376c-469f-47b0-81d9-b8e72444c305"
+                }
+              },
+              {
+                "frame": 1.6666666666666667,
+                "value": {
+                  "__uuid__": "d53a154d-2215-48fd-9d76-b73d14ad8178"
+                }
+              },
+              {
+                "frame": 1.7333333333333334,
+                "value": {
+                  "__uuid__": "5e526c79-c63f-4708-8d94-26eeba2790ab"
+                }
+              },
+              {
+                "frame": 1.8,
+                "value": {
+                  "__uuid__": "30a7724c-2cc1-47c5-a2e8-a16dc132383d"
+                }
+              },
+              {
+                "frame": 1.8666666666666667,
+                "value": {
+                  "__uuid__": "a625d446-93b6-4561-ac56-a2b27ea7c794"
+                }
+              }
+            ]
+          }
+        },
+        "props": {
+          "position": [
+            {
+              "frame": 1.3333333333333333,
+              "value": [
+                23,
+                105,
+                0
+              ]
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": [
+                23,
+                98.14,
+                0
+              ],
+              "curve": "constant"
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": [
+                48.021,
+                49.12,
+                0
+              ]
+            },
+            {
+              "frame": 1.8,
+              "value": [
+                48.021,
+                18.679,
+                0
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.8666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.9333333333333333,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": -0.2,
+                "y": 0.2
+              }
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": -1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "Plante/7/7_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 2.1666666666666665,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 6
+            },
+            {
+              "frame": 2.5,
+              "value": -3
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Plante/7/7_geng": {
+        "comps": {}
+      },
+      "Plante/8/8_geng": {
+        "comps": {}
+      },
+      "Plante/6/6_geng": {
+        "comps": {}
+      },
+      "Plante/5/5_geng": {
+        "comps": {}
+      },
+      "Plante/4/4_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -2.213999999999997
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -6
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 11.036999999999999
+            },
+            {
+              "frame": 3,
+              "value": -2.213999999999997
+            }
+          ]
+        }
+      },
+      "Plante/4/4_geng": {
+        "comps": {}
+      },
+      "Plante/2/2_geng": {
+        "comps": {}
+      },
+      "Plante/3/3_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": -6
+            },
+            {
+              "frame": 2.5,
+              "value": 3
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Plante/3/3_geng": {
+        "comps": {}
+      },
+      "Plante/1/1_geng": {
+        "comps": {}
+      },
+      "Plante/8/8_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 5
+            },
+            {
+              "frame": 0.5,
+              "value": 10
+            },
+            {
+              "frame": 2,
+              "value": -5
+            },
+            {
+              "frame": 3,
+              "value": 5
+            }
+          ]
+        }
+      },
+      "Plante/8": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 1.666666666666666
+            },
+            {
+              "frame": 0.5,
+              "value": 5
+            },
+            {
+              "frame": 2,
+              "value": -5
+            },
+            {
+              "frame": 3,
+              "value": 1.666666666666666
+            }
+          ]
+        }
+      },
+      "Plante/6/6_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -3.333333333333334
+            },
+            {
+              "frame": 1,
+              "value": 6
+            },
+            {
+              "frame": 2.5,
+              "value": -8
+            },
+            {
+              "frame": 3,
+              "value": -3.333333333333334
+            }
+          ]
+        }
+      },
+      "Plante/6": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -6.666666666666667
+            },
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 2.5,
+              "value": -10
+            },
+            {
+              "frame": 3,
+              "value": -6.666666666666667
+            }
+          ]
+        }
+      },
+      "Plante/5/5_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -0.666666666666667
+            },
+            {
+              "frame": 0.5,
+              "value": 10
+            },
+            {
+              "frame": 2,
+              "value": -6
+            },
+            {
+              "frame": 3,
+              "value": -0.666666666666667
+            }
+          ]
+        }
+      },
+      "Plante/5": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -0.666666666666667
+            },
+            {
+              "frame": 0.5,
+              "value": 2
+            },
+            {
+              "frame": 2,
+              "value": -6
+            },
+            {
+              "frame": 3,
+              "value": -0.666666666666667
+            }
+          ]
+        }
+      },
+      "Plante/2/2_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 4
+            },
+            {
+              "frame": 1.5,
+              "value": -10
+            },
+            {
+              "frame": 3,
+              "value": 4
+            }
+          ]
+        }
+      },
+      "Plante/2": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 6
+            },
+            {
+              "frame": 1.5,
+              "value": -6
+            },
+            {
+              "frame": 3,
+              "value": 6
+            }
+          ]
+        }
+      },
+      "Plante/1/1_leaf": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 2.888888888888891
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 10
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": -6
+            },
+            {
+              "frame": 3,
+              "value": 2.888888888888891
+            }
+          ]
+        }
+      },
+      "Plante/1": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -6
+            },
+            {
+              "frame": 1.5,
+              "value": 2
+            },
+            {
+              "frame": 3,
+              "value": -6
+            }
+          ]
+        }
+      },
+      "floor_day": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_8day": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_7day": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -10
+            },
+            {
+              "frame": 1.5,
+              "value": 10
+            },
+            {
+              "frame": 3,
+              "value": -10
+            }
+          ]
+        }
+      },
+      "Grass/img_scene_grass_6day": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_5day": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_4day": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_3day": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_2day": {
+        "comps": {},
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.0800411522633746,
+                "y": 0.9861399176954732
+              }
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.158,
+                "y": 0.944
+              }
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.936,
+                "y": 1.064
+              },
+              "curve": "linear"
+            },
+            {
+              "frame": 3,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.0800411522633746,
+                "y": 0.9861399176954732
+              }
+            }
+          ]
+        }
+      },
+      "Grass/img_scene_grass_1day": {
+        "comps": {},
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0.5555555555555571
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 5
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": -5
+            },
+            {
+              "frame": 3,
+              "value": 0.5555555555555571
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.883
+              }
+            },
+            {
+              "frame": 3,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "Plante/img_scene_grass_2day": {
+        "comps": {}
+      },
+      "Plante/img_scene_grass_1day": {
+        "comps": {},
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.158,
+                "y": 0.944
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.936,
+                "y": 1.064
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.158,
+                "y": 0.944
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.2333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.936,
+                "y": 1.064
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.158,
+                "y": 0.944
+              }
+            }
+          ]
+        }
+      },
+      "shrub/img_scene_shrub04day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -2304.4444444444443
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": -2300
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": -2310
+            },
+            {
+              "frame": 3,
+              "value": -2304.4444444444443
+            }
+          ]
+        }
+      },
+      "shrub/img_scene_shrub03day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -1173
+            },
+            {
+              "frame": 1.5,
+              "value": -1180
+            },
+            {
+              "frame": 3,
+              "value": -1173
+            }
+          ]
+        }
+      },
+      "shrub/img_scene_shrub02day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 242,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5,
+              "value": 220,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3,
+              "value": 242
+            }
+          ]
+        }
+      },
+      "shrub/img_scene_shrub01day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -761
+            },
+            {
+              "frame": 1.5,
+              "value": -753
+            },
+            {
+              "frame": 3,
+              "value": -761
+            }
+          ]
+        }
+      },
+      "floor_night": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_8night": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_7night": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_6night": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_5night": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_4night": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_3night": {
+        "comps": {}
+      },
+      "Grass/img_scene_grass_2night": {
+        "comps": {}
+      },
+      "Plante/img_scene_grass_2night": {
+        "comps": {}
+      },
+      "Plante/img_scene_grass_1night": {
+        "comps": {}
+      },
+      "shrub/img_scene_shrub04night": {
+        "comps": {}
+      },
+      "shrub/img_scene_shrub03night": {
+        "comps": {}
+      },
+      "shrub/img_scene_shrub02night": {
+        "comps": {}
+      },
+      "shrub/img_scene_shrub01night": {
+        "comps": {}
+      },
+      "Plante/7/water": {
+        "props": {
+          "position": [
+            {
+              "frame": 1,
+              "value": [
+                -20,
+                107,
+                0
+              ]
+            },
+            {
+              "frame": 2,
+              "value": [
+                -20,
+                107,
+                0
+              ],
+              "curve": [
+                0.7969194312796208,
+                -0.002962085308056972,
+                1.0035545023696681,
+                0.1949052132701422
+              ]
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": [
+                -20,
+                98.883,
+                0
+              ],
+              "curve": "constant"
+            },
+            {
+              "frame": 2.4,
+              "value": [
+                -39.5,
+                73.793,
+                0
+              ],
+              "curve": "constant"
+            },
+            {
+              "frame": 2.466666666666667,
+              "value": [
+                -39.5,
+                46.062,
+                0
+              ],
+              "curve": "constant"
+            },
+            {
+              "frame": 2.533333333333333,
+              "value": [
+                -39.5,
+                25.094,
+                0
+              ],
+              "curve": "constant"
+            },
+            {
+              "frame": 2.6,
+              "value": [
+                -39.5,
+                -3,
+                0
+              ]
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 1,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            },
+            {
+              "frame": 2.6,
+              "value": 255
+            },
+            {
+              "frame": 2.7,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.2,
+                "y": 0.2
+              }
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.63,
+                "y": 0.63
+              }
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 2,
+                "value": {
+                  "__uuid__": "3e034488-5fcb-420a-9ca8-a99b42b0cf16"
+                }
+              },
+              {
+                "frame": 2.066666666666667,
+                "value": {
+                  "__uuid__": "fad19585-71d4-4860-a802-869450a677e4"
+                }
+              },
+              {
+                "frame": 2.1333333333333333,
+                "value": {
+                  "__uuid__": "60af40ac-8e4f-421f-8819-1c5c33acfe24"
+                }
+              },
+              {
+                "frame": 2.2,
+                "value": {
+                  "__uuid__": "27fe2813-dfe9-4d37-9bde-b3e4547cf7c5"
+                }
+              },
+              {
+                "frame": 2.2666666666666666,
+                "value": {
+                  "__uuid__": "2f78376c-469f-47b0-81d9-b8e72444c305"
+                }
+              },
+              {
+                "frame": 2.3333333333333335,
+                "value": {
+                  "__uuid__": "d53a154d-2215-48fd-9d76-b73d14ad8178"
+                }
+              },
+              {
+                "frame": 2.4,
+                "value": {
+                  "__uuid__": "5e526c79-c63f-4708-8d94-26eeba2790ab"
+                }
+              },
+              {
+                "frame": 2.466666666666667,
+                "value": {
+                  "__uuid__": "30a7724c-2cc1-47c5-a2e8-a16dc132383d"
+                }
+              },
+              {
+                "frame": 2.533333333333333,
+                "value": {
+                  "__uuid__": "949472d1-3375-48f5-ba00-8f21b72bf9bb"
+                }
+              },
+              {
+                "frame": 2.6,
+                "value": {
+                  "__uuid__": "a625d446-93b6-4561-ac56-a2b27ea7c794"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Plante/4/4_leaf/water": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 2.8666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 3,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.5,
+                "y": 0.5
+              }
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.4,
+                "y": 1.4
+              }
+            }
+          ]
+        },
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 2,
+                "value": {
+                  "__uuid__": "819c368a-01c0-4cda-947b-994c718625ea"
+                }
+              },
+              {
+                "frame": 2.066666666666667,
+                "value": {
+                  "__uuid__": "d539743b-bc72-4625-a92d-99c1a3ec75b9"
+                }
+              },
+              {
+                "frame": 2.1333333333333333,
+                "value": {
+                  "__uuid__": "c48f4b8f-66b5-4201-bff6-3294fe076b49"
+                }
+              },
+              {
+                "frame": 2.2,
+                "value": {
+                  "__uuid__": "b4076cb2-7115-48b8-9a09-882dd2c42b12"
+                }
+              },
+              {
+                "frame": 2.2666666666666666,
+                "value": {
+                  "__uuid__": "ca7ce091-3c31-48b6-bd43-c8b48d5a0051"
+                }
+              },
+              {
+                "frame": 2.3333333333333335,
+                "value": {
+                  "__uuid__": "16675f94-7649-4605-acab-23e74cc9261d"
+                }
+              },
+              {
+                "frame": 2.4,
+                "value": {
+                  "__uuid__": "cb3dc674-eadc-40bb-88c6-d384ca49a2ec"
+                }
+              },
+              {
+                "frame": 2.466666666666667,
+                "value": {
+                  "__uuid__": "18794487-2386-4dbc-b623-518bcf8778d7"
+                }
+              },
+              {
+                "frame": 2.533333333333333,
+                "value": {
+                  "__uuid__": "4064799b-5f6e-4b34-814c-f39a9cebb05a"
+                }
+              },
+              {
+                "frame": 2.6,
+                "value": {
+                  "__uuid__": "a337aa50-3573-4183-bcbf-a2d388096412"
+                }
+              },
+              {
+                "frame": 2.6666666666666665,
+                "value": {
+                  "__uuid__": "35b72cbb-e904-4654-afb0-ee8ff93ec84e"
+                }
+              },
+              {
+                "frame": 2.7333333333333334,
+                "value": {
+                  "__uuid__": "b6a5c67a-50dd-4bd0-982a-bc664b07632d"
+                }
+              },
+              {
+                "frame": 2.8,
+                "value": {
+                  "__uuid__": "0c015538-f81e-4a8b-b493-a1490d3bffcb"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Plante/4": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 1.3333333333333348
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 6
+            },
+            {
+              "frame": 3,
+              "value": 1.3333333333333348
+            }
+          ]
+        }
+      },
+      "Plante/3": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5,
+              "value": 3,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 3,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Plante/7": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 6.2222222222222205
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 8
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 3,
+              "value": 6.2222222222222205
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "930e2517-6299-4dc7-9f38-b2ef27953547",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Tulip_Seedling": {
+      "ver": "1.0.4",
+      "uuid": "6db9697b-1861-444b-98f0-e9ad822c048f",
+      "rawTextureUuid": "930e2517-6299-4dc7-9f38-b2ef27953547",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -6,
+      "trimX": 58,
+      "trimY": 56,
+      "width": 84,
+      "height": 100,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

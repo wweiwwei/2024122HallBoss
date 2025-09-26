@@ -1,0 +1,289 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "CloudLoop_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 20,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "img_scene_yun_3day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -542.1786310517527
+            },
+            {
+              "frame": 5.966666666666667,
+              "value": -1355,
+              "curve": "constant"
+            },
+            {
+              "frame": 6,
+              "value": 1365
+            },
+            {
+              "frame": 20,
+              "value": -542.1786310517527
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 5,
+              "value": 255
+            },
+            {
+              "frame": 5.966666666666667,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 6,
+              "value": 255
+            },
+            {
+              "frame": 20,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "img_scene_yun_5day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 1092.54590984975
+            },
+            {
+              "frame": 17.966666666666665,
+              "value": -1355,
+              "curve": "constant"
+            },
+            {
+              "frame": 18,
+              "value": 1365
+            },
+            {
+              "frame": 20,
+              "value": 1092.54590984975
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 17,
+              "value": 255
+            },
+            {
+              "frame": 17.966666666666665,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 18,
+              "value": 255
+            },
+            {
+              "frame": 20,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "img_scene_yun_2day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -911.0601001669452
+            },
+            {
+              "frame": 3.966666666666667,
+              "value": -1515,
+              "curve": "constant"
+            },
+            {
+              "frame": 4,
+              "value": 1525
+            },
+            {
+              "frame": 20,
+              "value": -911.0601001669452
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 3,
+              "value": 255
+            },
+            {
+              "frame": 3.966666666666667,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 4,
+              "value": 255
+            },
+            {
+              "frame": 20,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "img_scene_yun_1day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 1365
+            },
+            {
+              "frame": 19.966666666666665,
+              "value": -1355,
+              "curve": "constant"
+            },
+            {
+              "frame": 20,
+              "value": 1365
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 19,
+              "value": 255
+            },
+            {
+              "frame": 19.966666666666665,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 20,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "img_scene_yun_4day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 411.41068447412374
+            },
+            {
+              "frame": 12.966666666666667,
+              "value": -1355,
+              "curve": "constant"
+            },
+            {
+              "frame": 13,
+              "value": 1365
+            },
+            {
+              "frame": 20,
+              "value": 411.41068447412374
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 12,
+              "value": 255
+            },
+            {
+              "frame": 12.966666666666667,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 13,
+              "value": 255
+            },
+            {
+              "frame": 20,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "img_scene_yun_6day": {
+        "comps": {},
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 2.4624373956594354
+            },
+            {
+              "frame": 9.966666666666667,
+              "value": -1515,
+              "curve": "constant"
+            },
+            {
+              "frame": 10,
+              "value": 1525
+            },
+            {
+              "frame": 20,
+              "value": 2.4624373956594354
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 255
+            },
+            {
+              "frame": 9,
+              "value": 255
+            },
+            {
+              "frame": 9.966666666666667,
+              "value": 0,
+              "curve": "constant"
+            },
+            {
+              "frame": 10,
+              "value": 255
+            },
+            {
+              "frame": 20,
+              "value": 255
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

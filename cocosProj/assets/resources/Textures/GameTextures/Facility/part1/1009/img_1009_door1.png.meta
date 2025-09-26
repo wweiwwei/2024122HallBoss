@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "20d87d53-0554-47c9-99c8-1353b4a4a7fd",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 41,
+  "height": 40,
+  "platformSettings": {},
+  "subMetas": {
+    "img_1009_door1": {
+      "ver": "1.0.4",
+      "uuid": "7a8443d5-f9ef-4cc9-9d5e-b41774d02e5e",
+      "rawTextureUuid": "20d87d53-0554-47c9-99c8-1353b4a4a7fd",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 41,
+      "height": 40,
+      "rawWidth": 41,
+      "rawHeight": 40,
+      "borderTop": 7,
+      "borderBottom": 31,
+      "borderLeft": 16,
+      "borderRight": 18,
+      "subMetas": {}
+    }
+  }
+}

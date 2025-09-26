@@ -1,0 +1,5 @@
+id	Type	RewardId	Count	Limit	Price	condition	costId	coin
+ID	物品类型	物品ID	物品数量	每日可兑换次数	单价（竞速币）	开启条件（称号等级）	消耗ID	单个价值
+int	int	int	int	int	int	int	int	int
+20001	1	24012	5	5	200	7	30016	40
+20002	1	30963	5	5	200	7	30016	40

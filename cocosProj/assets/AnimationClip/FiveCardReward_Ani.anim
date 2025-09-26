@@ -1,0 +1,1295 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "FiveCardReward_Ani",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.8333333333333335,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "Bg/item_02": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -790,
+                -280
+              ],
+              "curve": "cubicOut",
+              "motionPath": [
+                [
+                  -253,
+                  171,
+                  -551,
+                  4,
+                  -3,
+                  312
+                ]
+              ]
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": [
+                315,
+                340
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0,
+              "value": 40,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": -5
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1.0333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.522,
+                "y": 2
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 2,
+                "y": 2
+              },
+              "curve": [
+                0.7897550111358576,
+                0,
+                1.0066815144766146,
+                0.19654788418708247
+              ]
+            },
+            {
+              "frame": 1.5,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              }
+            }
+          ]
+        }
+      },
+      "Bg/item_05": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.1,
+              "value": [
+                -790,
+                -590
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.7,
+              "value": [
+                315,
+                -235
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.1,
+              "value": 40,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.7,
+              "value": -5
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1.5333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.522,
+                "y": 2
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 2,
+                "y": 2
+              },
+              "curve": [
+                0.7897550111358576,
+                0,
+                1.0066815144766146,
+                0.19654788418708247
+              ]
+            },
+            {
+              "frame": 2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              }
+            }
+          ]
+        }
+      },
+      "Bg/item_03": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.23333333333333334,
+              "value": [
+                -800,
+                -265
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": [
+                0,
+                55
+              ]
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.23333333333333334,
+              "value": 50,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.7333333333333333,
+              "value": 0
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1.2,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.522,
+                "y": 2
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.4,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 2,
+                "y": 2
+              },
+              "curve": [
+                0.7897550111358576,
+                0,
+                1.0066815144766146,
+                0.19654788418708247
+              ]
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              }
+            }
+          ]
+        }
+      },
+      "Bg/item_01": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.4,
+              "value": [
+                -810,
+                15
+              ],
+              "curve": "cubicOut",
+              "motionPath": [
+                [
+                  -587,
+                  232,
+                  -711,
+                  150,
+                  -464,
+                  313
+                ]
+              ]
+            },
+            {
+              "frame": 0.7666666666666667,
+              "value": [
+                -315,
+                340
+              ],
+              "motionPath": []
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.4,
+              "value": 50,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.7666666666666667,
+              "value": 5
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0.8666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.522,
+                "y": 2
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 2,
+                "y": 2
+              },
+              "curve": [
+                0.6956431535269709,
+                0.005186721991701226,
+                0.9927385892116183,
+                0.30809128630705396
+              ]
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              }
+            }
+          ]
+        }
+      },
+      "Bg/item_04": {
+        "props": {
+          "position": [
+            {
+              "frame": 0.4666666666666667,
+              "value": [
+                -845,
+                -740
+              ],
+              "motionPath": [
+                [
+                  -624,
+                  -433,
+                  -757,
+                  -559,
+                  -492,
+                  -307
+                ]
+              ],
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.8666666666666667,
+              "value": [
+                -315,
+                -235
+              ],
+              "motionPath": []
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.4666666666666667,
+              "value": 50,
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 0.8666666666666667,
+              "value": 5
+            }
+          ],
+          "scale": [
+            {
+              "frame": 1.3666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.4666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.522,
+                "y": 2
+              },
+              "curve": "cubicOut"
+            },
+            {
+              "frame": 1.5666666666666667,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 2,
+                "y": 2
+              },
+              "curve": [
+                0.7897550111358576,
+                0,
+                1.0066815144766146,
+                0.19654788418708247
+              ]
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.7,
+                "y": 1.7
+              }
+            }
+          ]
+        }
+      },
+      "Bg/item_01/img_lucky_reward_bg_gold ": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0.9333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 0.9666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_01/img_lucky_card_back": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0.9333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 0.9666666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_01/Icon": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0.9666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/Frag": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0.9666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 1.0666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/Bg/img_lucky_reward_guang": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.0666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/nameLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.0666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/progress": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/NewEmployee": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/img_chest_new": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3333333333333333,
+              "value": 0,
+              "curve": "linear"
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/Bg/bubble": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_01/countLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/countLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.5,
+              "value": 0
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/nameLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.2333333333333334,
+              "value": 0
+            },
+            {
+              "frame": 1.5,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/progress": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.5,
+              "value": 0
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/Bg/bubble": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.5,
+              "value": 0
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/img_chest_new": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.5,
+              "value": 0
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/Bg/bubble": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.5,
+              "value": 0
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/countLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.5,
+              "value": 0
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/progress": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/img_chest_new": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.8333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/NewEmployee": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.8333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/Bg/bubble": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/countLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/progress": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/img_chest_new": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/NewEmployee": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 2,
+              "value": 0
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/Bg/bubble": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/countLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/img_chest_new": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/NewEmployee": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6666666666666667,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/progress": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/Bg/img_lucky_reward_guang": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.2333333333333334,
+              "value": 0
+            },
+            {
+              "frame": 1.5,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/Bg/img_lucky_reward_guang": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.2333333333333334,
+              "value": 0
+            },
+            {
+              "frame": 1.5,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/Bg/img_lucky_reward_guang": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.7333333333333334,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/Bg/img_lucky_reward_guang": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.4,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/Icon": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.1333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/Frag": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.1333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/Icon": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.1333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_04/Frag": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.1333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/Icon": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/Frag": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/Icon": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3,
+              "value": 0
+            },
+            {
+              "frame": 1.4,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/Frag": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.3,
+              "value": 0
+            },
+            {
+              "frame": 1.4,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_02/img_lucky_card_back": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.1,
+              "value": 255
+            },
+            {
+              "frame": 1.1333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_04/img_lucky_card_back": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.4333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.4666666666666666,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_05/img_lucky_card_back": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6,
+              "value": 255
+            },
+            {
+              "frame": 1.6333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_03/img_lucky_card_back": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.2666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 1.3,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_02/img_lucky_reward_bg_gold ": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.1,
+              "value": 0
+            },
+            {
+              "frame": 1.1333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.2333333333333334,
+              "value": 255
+            },
+            {
+              "frame": 1.5,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_04/img_lucky_reward_bg_gold ": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.4333333333333333,
+              "value": 0
+            },
+            {
+              "frame": 1.4666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 1.5666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 1.8333333333333333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_05/img_lucky_reward_bg_gold ": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.6,
+              "value": 0
+            },
+            {
+              "frame": 1.6333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.7333333333333334,
+              "value": 255
+            },
+            {
+              "frame": 2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_03/img_lucky_reward_bg_gold ": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.2666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 1.3,
+              "value": 255
+            },
+            {
+              "frame": 1.4,
+              "value": 255
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "Bg/item_04/nameLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.2333333333333334,
+              "value": 0
+            },
+            {
+              "frame": 1.5,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_05/nameLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.7333333333333334,
+              "value": 0
+            },
+            {
+              "frame": 2,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/item_03/nameLbl": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 1.4,
+              "value": 0
+            },
+            {
+              "frame": 1.6666666666666667,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/UpgradeBtn": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 2.3333333333333335,
+              "value": 0
+            },
+            {
+              "frame": 2.8333333333333335,
+              "value": 255
+            }
+          ]
+        }
+      },
+      "Bg/TitleBg": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0.6666666666666666,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": 0.68
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.9,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.821,
+                "y": 0.615
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.615,
+                "y": 0.934
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.1,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.68,
+                "y": 0.68
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "frame": 0.9333333333333333,
+      "func": "playEffect",
+      "params": []
+    },
+    {
+      "frame": 1.1,
+      "func": "playEffect",
+      "params": []
+    },
+    {
+      "frame": 1.2666666666666666,
+      "func": "playEffect",
+      "params": []
+    },
+    {
+      "frame": 1.4333333333333333,
+      "func": "playEffect",
+      "params": []
+    },
+    {
+      "frame": 1.6,
+      "func": "playEffect",
+      "params": []
+    }
+  ]
+}

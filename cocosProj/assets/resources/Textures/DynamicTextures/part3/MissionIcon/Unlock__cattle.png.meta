@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b985c3c5-a341-4652-a58b-923994079eeb",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Unlock__cattle": {
+      "ver": "1.0.4",
+      "uuid": "a8ac16a3-0b08-47fb-b713-dbd2a3ffbeb7",
+      "rawTextureUuid": "b985c3c5-a341-4652-a58b-923994079eeb",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 4.5,
+      "offsetY": -4,
+      "trimX": 65,
+      "trimY": 65,
+      "width": 79,
+      "height": 78,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,125 @@
+
+role_travel.png
+size: 450,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_hand
+  rotate: true
+  xy: 337, 13
+  size: 30, 44
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+bag
+  rotate: true
+  xy: 217, 47
+  size: 29, 60
+  orig: 29, 60
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 80, 7
+  size: 60, 69
+  orig: 60, 69
+  offset: 0, 0
+  index: -1
+camera
+  rotate: false
+  xy: 142, 13
+  size: 36, 63
+  orig: 36, 63
+  offset: 0, 0
+  index: -1
+cloth1
+  rotate: true
+  xy: 180, 6
+  size: 17, 51
+  orig: 17, 51
+  offset: 0, 0
+  index: -1
+cloth2
+  rotate: false
+  xy: 180, 25
+  size: 35, 51
+  orig: 35, 51
+  offset: 0, 0
+  index: -1
+cloth3
+  rotate: false
+  xy: 383, 2
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+flag_1
+  rotate: true
+  xy: 217, 33
+  size: 12, 59
+  orig: 12, 59
+  offset: 0, 0
+  index: -1
+flag_2
+  rotate: false
+  xy: 279, 42
+  size: 50, 34
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+foot_1
+  rotate: false
+  xy: 421, 40
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+foot_2
+  rotate: true
+  xy: 383, 18
+  size: 27, 33
+  orig: 27, 33
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: true
+  xy: 331, 45
+  size: 31, 48
+  orig: 31, 48
+  offset: 0, 0
+  index: -1
+hat
+  rotate: false
+  xy: 233, 3
+  size: 52, 28
+  orig: 52, 28
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 12
+  size: 76, 64
+  orig: 76, 64
+  offset: 0, 0
+  index: -1
+left_ear
+  rotate: false
+  xy: 418, 4
+  size: 25, 34
+  orig: 25, 34
+  offset: 0, 0
+  index: -1
+right_ear
+  rotate: true
+  xy: 381, 47
+  size: 29, 38
+  orig: 29, 38
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 287, 7
+  size: 48, 33
+  orig: 48, 33
+  offset: 0, 0
+  index: -1

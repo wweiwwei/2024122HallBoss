@@ -1,0 +1,528 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "10011_Lv4",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 1.6,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "G_1": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.86
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ],
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -23,
+                -41,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                -20.093,
+                -41,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                -23,
+                -41,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "G_2": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                16,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                14,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                16,
+                -43,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1.1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "G_3": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                50,
+                -43,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                50,
+                -44,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                50,
+                -43,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 0.86
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "G_4": {
+        "props": {
+          "position": [
+            {
+              "frame": 0,
+              "value": [
+                -43,
+                -44,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": [
+                -45,
+                -43.263,
+                0
+              ],
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": [
+                -43,
+                -44,
+                0
+              ]
+            }
+          ],
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1.06
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0,
+                "y": 0
+              }
+            }
+          ]
+        }
+      },
+      "Water_Particle2": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0.03333333333333333,
+                "value": 100
+              }
+            ]
+          }
+        }
+      },
+      "Water_Particle": {
+        "comps": {
+          "cc.ParticleSystem": {
+            "totalParticles": [
+              {
+                "frame": 0.03333333333333333,
+                "value": 50
+              }
+            ]
+          }
+        }
+      },
+      "G_Lamp": {
+        "props": {
+          "scale": [],
+          "opacity": []
+        }
+      },
+      "Light": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.7,
+                "y": 0.7
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.9,
+                "y": 0.9
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 0.7,
+                "y": 0.7
+              }
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 175,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": 255,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": 175,
+              "curve": "cubicInOut"
+            }
+          ]
+        }
+      },
+      "G_leaf": {
+        "props": {
+          "scale": [
+            {
+              "frame": 0,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 0.8,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1.024,
+                "y": 0.912
+              },
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.6,
+              "value": {
+                "__type__": "cc.Vec2",
+                "x": 1,
+                "y": 1
+              }
+            }
+          ]
+        }
+      },
+      "Fire": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "5bcaa3e1-de17-41d6-841a-c272add92696"
+                }
+              },
+              {
+                "frame": 0.06666666666666667,
+                "value": {
+                  "__uuid__": "a16ac249-5f6e-4f64-bcb0-ae4b3b51a736"
+                }
+              },
+              {
+                "frame": 0.13333333333333333,
+                "value": {
+                  "__uuid__": "7bb90ba9-f785-4570-8acc-e367c5026a89"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "354f354e-fbc4-44ea-a879-85e64fad0e57"
+                }
+              },
+              {
+                "frame": 0.26666666666666666,
+                "value": {
+                  "__uuid__": "0cf4deb2-00bb-4804-bd94-f1e938f448cc"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "a400bba9-9ab3-48b8-a0e5-721a93ecf07d"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "74116bef-236e-4391-a623-edce6d84d474"
+                }
+              },
+              {
+                "frame": 0.4666666666666667,
+                "value": {
+                  "__uuid__": "67ceca6b-5f9a-4510-b16d-0f043acc847d"
+                }
+              },
+              {
+                "frame": 0.5333333333333333,
+                "value": {
+                  "__uuid__": "5bcaa3e1-de17-41d6-841a-c272add92696"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "a16ac249-5f6e-4f64-bcb0-ae4b3b51a736"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "7bb90ba9-f785-4570-8acc-e367c5026a89"
+                }
+              },
+              {
+                "frame": 0.7333333333333333,
+                "value": {
+                  "__uuid__": "354f354e-fbc4-44ea-a879-85e64fad0e57"
+                }
+              },
+              {
+                "frame": 0.8,
+                "value": {
+                  "__uuid__": "0cf4deb2-00bb-4804-bd94-f1e938f448cc"
+                }
+              },
+              {
+                "frame": 0.8666666666666667,
+                "value": {
+                  "__uuid__": "a400bba9-9ab3-48b8-a0e5-721a93ecf07d"
+                }
+              },
+              {
+                "frame": 0.9333333333333333,
+                "value": {
+                  "__uuid__": "74116bef-236e-4391-a623-edce6d84d474"
+                }
+              },
+              {
+                "frame": 1,
+                "value": {
+                  "__uuid__": "67ceca6b-5f9a-4510-b16d-0f043acc847d"
+                }
+              },
+              {
+                "frame": 1.0666666666666667,
+                "value": {
+                  "__uuid__": "5bcaa3e1-de17-41d6-841a-c272add92696"
+                }
+              },
+              {
+                "frame": 1.1333333333333333,
+                "value": {
+                  "__uuid__": "a16ac249-5f6e-4f64-bcb0-ae4b3b51a736"
+                }
+              },
+              {
+                "frame": 1.2,
+                "value": {
+                  "__uuid__": "7bb90ba9-f785-4570-8acc-e367c5026a89"
+                }
+              },
+              {
+                "frame": 1.2666666666666666,
+                "value": {
+                  "__uuid__": "354f354e-fbc4-44ea-a879-85e64fad0e57"
+                }
+              },
+              {
+                "frame": 1.3333333333333333,
+                "value": {
+                  "__uuid__": "0cf4deb2-00bb-4804-bd94-f1e938f448cc"
+                }
+              },
+              {
+                "frame": 1.4,
+                "value": {
+                  "__uuid__": "a400bba9-9ab3-48b8-a0e5-721a93ecf07d"
+                }
+              },
+              {
+                "frame": 1.4666666666666666,
+                "value": {
+                  "__uuid__": "74116bef-236e-4391-a623-edce6d84d474"
+                }
+              },
+              {
+                "frame": 1.5333333333333334,
+                "value": {
+                  "__uuid__": "67ceca6b-5f9a-4510-b16d-0f043acc847d"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "UpGrade": {
+        "props": {
+          "active": [
+            {
+              "frame": 0,
+              "value": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

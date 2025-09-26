@@ -1,0 +1,287 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "WishTree",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.6666666666666665,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "1": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": -9
+            }
+          ]
+        }
+      },
+      "2": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -8.8671875
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.5,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": -8.8671875
+            }
+          ]
+        }
+      },
+      "3": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 7.225437500000002
+            },
+            {
+              "frame": 1.0333333333333334,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.3666666666666667,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 7.225437500000002
+            }
+          ]
+        }
+      },
+      "4": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 8,
+              "curve": "cubicInOut"
+            }
+          ]
+        }
+      },
+      "5": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": -9
+            }
+          ]
+        }
+      },
+      "6": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.5,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "7": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -6.665687499999997
+            },
+            {
+              "frame": 0.43333333333333335,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.7666666666666666,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": -6.665687499999997
+            }
+          ]
+        }
+      },
+      "8": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.3333333333333333,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": -9
+            }
+          ]
+        }
+      },
+      "9": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 6.937500000000002
+            },
+            {
+              "frame": 1,
+              "value": -9,
+              "curve": "linear"
+            },
+            {
+              "frame": 2.3333333333333335,
+              "value": 8,
+              "curve": "linear"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 6.937500000000002
+            }
+          ]
+        }
+      },
+      "10": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -0.5000000000000036
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.1666666666666665,
+              "value": -9
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": -0.5000000000000036
+            }
+          ]
+        }
+      },
+      "11": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": -9,
+              "curve": "linear"
+            },
+            {
+              "frame": 2.5,
+              "value": 8,
+              "curve": "linear"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "12": {
+        "props": {
+          "angle": [
+            {
+              "frame": 0,
+              "value": -6.665687499999997
+            },
+            {
+              "frame": 0.43333333333333335,
+              "value": -9,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 1.7666666666666666,
+              "value": 8,
+              "curve": "cubicInOut"
+            },
+            {
+              "frame": 2.6666666666666665,
+              "value": -6.665687499999997
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

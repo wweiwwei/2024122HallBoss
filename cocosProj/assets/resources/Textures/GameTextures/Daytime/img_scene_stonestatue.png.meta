@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "97f9a7eb-b6b5-4074-9c8a-e98c771be7f9",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 110,
+  "height": 160,
+  "platformSettings": {},
+  "subMetas": {
+    "img_scene_stonestatue": {
+      "ver": "1.0.4",
+      "uuid": "fd6c8af3-937e-4d9d-a469-edd8885cc0be",
+      "rawTextureUuid": "97f9a7eb-b6b5-4074-9c8a-e98c771be7f9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -6,
+      "offsetY": 0,
+      "trimX": 13,
+      "trimY": 0,
+      "width": 72,
+      "height": 160,
+      "rawWidth": 110,
+      "rawHeight": 160,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "cb5e87cb-6ca7-472b-9b2f-b7a02c3bcab5",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 125,
+  "height": 266,
+  "platformSettings": {},
+  "subMetas": {
+    "role_musicduck": {
+      "ver": "1.0.4",
+      "uuid": "35fb5ffe-4f1e-4f3a-867b-d31ce10c2e24",
+      "rawTextureUuid": "cb5e87cb-6ca7-472b-9b2f-b7a02c3bcab5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 121,
+      "height": 262,
+      "rawWidth": 125,
+      "rawHeight": 266,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "caf4da70-1157-4657-9f86-e4b01a6907c8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 289,
+  "height": 50,
+  "platformSettings": {},
+  "subMetas": {
+    "img_primitive_roof": {
+      "ver": "1.0.4",
+      "uuid": "dcd1d985-edf2-49c3-b9ff-de0313237ea5",
+      "rawTextureUuid": "caf4da70-1157-4657-9f86-e4b01a6907c8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 289,
+      "height": 50,
+      "rawWidth": 289,
+      "rawHeight": 50,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

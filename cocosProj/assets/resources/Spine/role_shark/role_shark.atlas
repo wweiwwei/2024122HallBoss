@@ -1,0 +1,76 @@
+
+role_shark.png
+size: 398,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_foot
+  rotate: false
+  xy: 344, 34
+  size: 36, 58
+  orig: 36, 58
+  offset: 0, 0
+  index: -1
+back_hand
+  rotate: true
+  xy: 312, 2
+  size: 28, 38
+  orig: 28, 38
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 279, 32
+  size: 63, 60
+  orig: 63, 60
+  offset: 0, 0
+  index: -1
+cloth
+  rotate: false
+  xy: 112, 48
+  size: 96, 44
+  orig: 96, 44
+  offset: 0, 0
+  index: -1
+cloth2
+  rotate: false
+  xy: 112, 4
+  size: 83, 42
+  orig: 83, 42
+  offset: 0, 0
+  index: -1
+front_foot
+  rotate: true
+  xy: 197, 4
+  size: 36, 58
+  orig: 36, 58
+  offset: 0, 0
+  index: -1
+front_hand
+  rotate: false
+  xy: 352, 2
+  size: 44, 30
+  orig: 44, 30
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 2, 4
+  size: 108, 88
+  orig: 108, 88
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 257, 4
+  size: 53, 26
+  orig: 53, 26
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 210, 42
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "b5725eba-6ade-48f5-9952-b526681d5f62",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 200,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "Marcasite": {
+      "ver": "1.0.4",
+      "uuid": "42b707d0-ab73-4d2d-97f9-5e162d11f2e8",
+      "rawTextureUuid": "b5725eba-6ade-48f5-9952-b526681d5f62",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -7.5,
+      "trimX": 40,
+      "trimY": 55,
+      "width": 121,
+      "height": 105,
+      "rawWidth": 200,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
